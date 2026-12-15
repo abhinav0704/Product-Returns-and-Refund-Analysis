@@ -1,7 +1,8 @@
 # Product Returns and Refund Analysis
 
-**Author:** Abhinav Yadav (B.Tech 2nd Year — Data Analytics)  
-**Organization Context:** VeloCart Retail Pvt. Ltd. *(Synthetic E-Commerce & Reverse-Logistics Dataset, `SEED = 42`)*
+**Author:** Abhinav Yadav | **Roll No.:** `2500320100038` (B.Tech 2nd Year — Data Analytics)  
+**Organization Context:** VeloCart Retail Pvt. Ltd. *(Synthetic E-Commerce & Reverse-Logistics Dataset, `SEED = 42`)*  
+**Academic Record:** [docs/project_record.md](docs/project_record.md)
 
 ---
 
@@ -73,13 +74,15 @@ Product-Returns-and-Refund-Analysis/
 │   ├── er_diagram.mmd
 │   ├── star_schema.md
 │   ├── insights.md
-│   └── presentation_outline.md
+│   ├── presentation_outline.md
+│   └── project_record.md
 ├── notebooks/
 │   └── Product_Returns_and_Refund_Analysis.ipynb
 ├── powerbi/
 │   ├── dim_date.csv
 │   ├── measures.dax
-│   └── powerbi_guide.md
+│   ├── powerbi_guide.md
+│   └── velokart_theme.json
 ├── reports/
 │   ├── charts/               # 7 Matplotlib/Seaborn PNG visualizations
 │   ├── kpis.json
@@ -169,6 +172,7 @@ streamlit run app/streamlit_app.py
 
 Power BI Desktop is not installed in the current build environment, so no `.pbix` binary is included or claimed. All supporting artifacts are ready in `powerbi/`:
 - **Clean Data Tables:** `data/clean/*.csv` + `powerbi/dim_date.csv`
+- **Custom Theme JSON:** `powerbi/velokart_theme.json`
 - **DAX Measure Library:** `powerbi/measures.dax`
 - **Step-by-Step Build & 3-Page Blueprint:** `powerbi/powerbi_guide.md`
 

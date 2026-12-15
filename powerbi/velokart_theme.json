@@ -1,0 +1,44 @@
+{
+  "name": "VeloCart Reverse Logistics Theme",
+  "dataColors": [
+    "#1B365D",
+    "#008080",
+    "#E05A47",
+    "#E69F00",
+    "#5C6B73",
+    "#3B82F6",
+    "#10B981",
+    "#8B5CF6"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1B365D",
+  "good": "#008080",
+  "neutral": "#E69F00",
+  "bad": "#E05A47",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#1B365D" } },
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}

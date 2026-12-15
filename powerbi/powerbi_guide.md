@@ -34,7 +34,7 @@ Import these 8 tables into Power BI Desktop via **Get Data -> Text/CSV**:
 
 ## 2. Theme & Global Slicers (Consistent Across All 3 Pages)
 
-- **Color Palette:** Primary Navy `#1B365D`, Teal `#008080`, Alert Coral `#E05A47`, Amber `#E69F00`, Background `#F8FAFC`.
+- **Color Palette:** Import `powerbi/velokart_theme.json` via **View -> Themes -> Browse for themes** (Primary Navy `#1B365D`, Teal `#008080`, Alert Coral `#E05A47`, Amber `#E69F00`, Background `#F8FAFC`).
 - **Global Synced Slicers (Left/Top Filter Bar):**
   1. `DIM_DATE[full_date]` (Between / Relative Date slicer)
   2. `DIM_PRODUCT[category]` (Dropdown / Multi-select)
