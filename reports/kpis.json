@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "dataset": "VeloCart Retail Synthetic Reverse-Logistics Dataset (SEED=42)",
+    "period": "2024-01-01 to 2025-12-31",
+    "currency": "INR"
+  },
+  "core_kpis": {
+    "total_ordered_line_items": 18122,
+    "delivered_order_items": 16584,
+    "total_returned_items": 3642,
+    "overall_return_rate_pct": 21.96,
+    "gross_sales_revenue_inr": 79898409.78,
+    "total_completed_refund_amount_inr": 13894562.29,
+    "refund_rate_of_revenue_pct": 17.39,
+    "avg_refund_amount_inr": 4789.58,
+    "median_refund_amount_inr": 3042.88,
+    "net_return_financial_loss_inr": 14122121.99,
+    "total_reverse_shipping_cost_inr": 480688.47,
+    "total_restocking_fee_recovered_inr": 205030.16,
+    "avg_refund_turnaround_days": 4.69,
+    "median_refund_turnaround_days": 5.0,
+    "preventable_return_count": 2945,
+    "preventable_return_share_pct": 80.86,
+    "refund_approval_rate_pct": 88.82,
+    "completed_refund_count": 2901,
+    "pending_refund_count": 364,
+    "rejected_refund_count": 365
+  },
+  "category_highlights": {
+    "top_category_by_return_volume": "Apparel & Footwear",
+    "top_category_return_share_pct": 42.78,
+    "top_category_return_rate_pct": 32.59,
+    "breakdown": [
+      {
+        "category": "Apparel & Footwear",
+        "delivered_items": 4781,
+        "returned_items": 1558.0,
+        "gross_sales_inr": 12047160.49,
+        "net_loss_inr": 3160916.41,
+        "return_rate_pct": 32.59,
+        "return_share_pct": 42.78
+      },
+      {
+        "category": "Electronics",
+        "delivered_items": 3622,
+        "returned_items": 832.0,
+        "gross_sales_inr": 38466690.83,
+        "net_loss_inr": 6933270.33,
+        "return_rate_pct": 22.97,
+        "return_share_pct": 22.84
+      },
+      {
+        "category": "Home & Kitchen",
+        "delivered_items": 3191,
+        "returned_items": 549.0,
+        "gross_sales_inr": 12754419.1,
+        "net_loss_inr": 1674347.86,
+        "return_rate_pct": 17.2,
+        "return_share_pct": 15.07
+      },
+      {
+        "category": "Sports & Fitness",
+        "delivered_items": 1889,
+        "returned_items": 366.0,
+        "gross_sales_inr": 11846171.48,
+        "net_loss_inr": 1910595.85,
+        "return_rate_pct": 19.38,
+        "return_share_pct": 10.05
+      },
+      {
+        "category": "Beauty & Personal Care",
+        "delivered_items": 3101,
+        "returned_items": 337.0,
+        "gross_sales_inr": 4783967.88,
+        "net_loss_inr": 442991.54,
+        "return_rate_pct": 10.87,
+        "return_share_pct": 9.25
+      }
+    ]
+  },
+  "trend_and_mom": {
+    "latest_month": "2025-12",
+    "previous_month": "2025-11",
+    "latest_month_return_rate_pct": 24.19,
+    "latest_mom_return_rate_diff_pp": -2.02,
+    "latest_mom_refund_pct_change": -51.22,
+    "peak_return_rate_month": "2025-07",
+    "peak_return_rate_pct": 26.89
+  },
+  "concentration_and_drivers": {
+    "top_20_pct_returning_customers_share_pct": 38.39,
+    "payment_method_rates": {
+      "Cash on Delivery": {
+        "delivered": 4421,
+        "returned": 1274.0,
+        "return_rate_pct": 28.82
+      },
+      "Credit Card": {
+        "delivered": 2977,
+        "returned": 605.0,
+        "return_rate_pct": 20.32
+      },
+      "Debit Card": {
+        "delivered": 1869,
+        "returned": 402.0,
+        "return_rate_pct": 21.51
+      },
+      "UPI": {
+        "delivered": 5955,
+        "returned": 1104.0,
+        "return_rate_pct": 18.54
+      },
+      "Unknown": {
+        "delivered": 16,
+        "returned": 3.0,
+        "return_rate_pct": 18.75
+      },
+      "Wallet": {
+        "delivered": 1346,
+        "returned": 254.0,
+        "return_rate_pct": 18.87
+      }
+    },
+    "delivery_delay_rates": {
+      "1-2 Days Late": {
+        "delivered": 6835,
+        "returned": 1534.0,
+        "return_rate_pct": 22.44
+      },
+      "3+ Days Late": {
+        "delivered": 2487,
+        "returned": 734.0,
+        "return_rate_pct": 29.51
+      },
+      "On-Time / Early": {
+        "delivered": 7262,
+        "returned": 1374.0,
+        "return_rate_pct": 18.92
+      }
+    }
+  },
+  "fairness_monitoring_aggregate": {
+    "note": "Aggregated purely for fairness monitoring; never used for individual scoring or decisions.",
+    "refund_rejection_by_gender": {
+      "Female": {
+        "resolved": 1533,
+        "rejected": 172,
+        "rejection_rate_pct": 11.22
+      },
+      "Male": {
+        "resolved": 1606,
+        "rejected": 176,
+        "rejection_rate_pct": 10.96
+      },
+      "Non-Binary": {
+        "resolved": 66,
+        "rejected": 11,
+        "rejection_rate_pct": 16.67
+      },
+      "Prefer Not to Say": {
+        "resolved": 61,
+        "rejected": 6,
+        "rejection_rate_pct": 9.84
+      }
+    }
+  }
+}

@@ -1,0 +1,2501 @@
+customer_id,customer_segment,region,city_tier,age_group,gender,signup_date,account_tenure_months
+CUST-00001,New,North,Tier 1,25-34,Male,2025-07-25,5
+CUST-00002,Regular,West,Tier 2,35-44,Male,2024-09-05,15
+CUST-00003,New,Central,Tier 2,18-24,Female,2025-09-11,3
+CUST-00004,Prime/VIP,West,Tier 1,25-34,Female,2021-05-27,55
+CUST-00005,Regular,South,Tier 1,25-34,Female,2021-10-06,50
+CUST-00006,Frequent Returner,North,,35-44,Female,2022-03-19,45
+CUST-00007,New,Central,Tier 2,55+,Female,2025-09-28,3
+CUST-00008,New,Central,Tier 2,45-54,Non-Binary,2025-09-28,3
+CUST-00009,Regular,East,Tier 2,35-44,Female,2021-08-07,52
+CUST-00010,Regular,East,Tier 1,25-34,Female,2023-11-19,25
+CUST-00011,Regular,South,Tier 1,35-44,Male,2022-09-26,39
+CUST-00012,New,South,Tier 2,25-34,Male,2025-09-23,3
+CUST-00013,Prime/VIP,North,Tier 1,18-24,Female,2024-02-05,22
+CUST-00014,New,North,Tier 2,35-44,Female,2025-07-24,5
+CUST-00015,Regular,North,Tier 1,35-44,Male,2025-10-18,2
+CUST-00016,Regular,West,Tier 1,25-34,Female,2023-07-14,29
+CUST-00017,Prime/VIP,North,Tier 2,45-54,Male,2022-08-17,40
+CUST-00018,Regular,North,Tier 2,35-44,Male,2025-04-09,8
+CUST-00019,New,East,Tier 2,25-34,Female,2025-08-12,4
+CUST-00020,Prime/VIP,North,Tier 1,18-24,Male,2024-05-30,19
+CUST-00021,New,North,Tier 3,18-24,Female,2025-12-15,0
+CUST-00022,Regular,East,Tier 3,25-34,Female,2021-01-09,59
+CUST-00023,Frequent Returner,South,Tier 3,25-34,Female,2025-08-16,4
+CUST-00024,New,East,Tier 2,18-24,Prefer Not to Say,2025-09-27,3
+CUST-00025,New,Central,Tier 2,18-24,Female,2025-11-10,1
+CUST-00026,Regular,North,Tier 2,25-34,Female,2022-04-16,44
+CUST-00027,Regular,Central,Tier 1,35-44,Male,2021-09-21,51
+CUST-00028,Regular,Central,Tier 1,35-44,Female,2024-07-05,17
+CUST-00029,Regular,West,Tier 2,25-34,Male,2023-05-30,31
+CUST-00030,Prime/VIP,East,Tier 1,18-24,Male,2023-07-19,29
+CUST-00031,New,East,Tier 1,18-24,Male,2025-12-02,0
+CUST-00032,Frequent Returner,East,Tier 3,18-24,Male,2024-09-26,15
+CUST-00033,Regular,West,Tier 1,25-34,Male,2025-10-30,2
+CUST-00034,Regular,North,Tier 2,18-24,Female,2023-07-25,29
+CUST-00035,Regular,Central,Tier 2,25-34,Prefer Not to Say,2021-10-11,50
+CUST-00036,Regular,East,Tier 1,55+,Male,2022-08-21,40
+CUST-00037,Regular,West,Tier 3,25-34,Male,2023-06-25,30
+CUST-00038,Regular,South,Tier 1,35-44,Male,2021-07-09,53
+CUST-00039,Regular,North,Tier 3,18-24,Male,2022-02-23,46
+CUST-00040,Prime/VIP,South,Tier 2,25-34,Male,2022-01-05,47
+CUST-00041,Regular,South,Tier 1,55+,Female,2025-11-11,1
+CUST-00042,New,South,Tier 1,25-34,Male,2025-07-29,5
+CUST-00043,Prime/VIP,South,Tier 1,35-44,Male,2025-05-24,7
+CUST-00044,Regular,North,Tier 1,55+,Male,2023-10-04,26
+CUST-00045,New,East,Tier 1,25-34,Female,2025-07-30,5
+CUST-00046,New,South,Tier 3,25-34,Female,2025-07-15,5
+CUST-00047,Regular,Central,Tier 1,25-34,Male,2024-06-16,18
+CUST-00048,Regular,North,Tier 3,18-24,Female,2022-03-14,45
+CUST-00049,Prime/VIP,South,Tier 1,18-24,Non-Binary,2022-05-30,43
+CUST-00050,Regular,South,Tier 3,18-24,Male,2024-04-30,20
+CUST-00051,Regular,East,Tier 1,45-54,Female,2021-01-05,59
+CUST-00052,Regular,South,Tier 1,35-44,Female,2021-10-06,50
+CUST-00053,New,East,Tier 2,25-34,Male,2025-10-22,2
+CUST-00054,Prime/VIP,Central,Tier 1,25-34,Female,2024-07-26,17
+CUST-00055,Prime/VIP,South,Tier 3,35-44,Male,2023-03-17,33
+CUST-00056,New,West,Tier 1,45-54,Female,2025-10-16,2
+CUST-00057,Regular,North,Tier 2,25-34,Female,2024-09-15,15
+CUST-00058,Prime/VIP,South,Tier 2,25-34,Female,2024-04-12,20
+CUST-00059,Regular,South,Tier 2,45-54,Male,2024-08-04,16
+CUST-00060,Regular,North,Tier 1,45-54,Non-Binary,2021-10-25,50
+CUST-00061,Prime/VIP,East,Tier 1,45-54,Male,2025-05-16,7
+CUST-00062,Regular,West,Tier 1,25-34,Male,2021-11-26,49
+CUST-00063,Prime/VIP,West,Tier 1,18-24,Male,2023-11-08,25
+CUST-00064,New,East,Tier 1,25-34,Female,2025-08-13,4
+CUST-00065,Prime/VIP,East,Tier 3,25-34,Male,2022-02-04,46
+CUST-00066,Prime/VIP,South,Tier 2,45-54,Male,2022-11-17,37
+CUST-00067,Prime/VIP,North,Tier 2,18-24,Female,2021-04-06,56
+CUST-00068,Regular,North,Tier 1,35-44,Non-Binary,2023-05-11,31
+CUST-00069,Regular,East,Tier 1,45-54,Female,2024-05-20,19
+CUST-00070,Regular,Central,Tier 2,55+,Female,2022-07-18,41
+CUST-00071,Regular,North,Tier 1,35-44,Male,2023-09-09,27
+CUST-00072,Regular,East,Tier 1,55+,Male,2025-10-07,2
+CUST-00073,New,West,Tier 1,18-24,Female,2025-11-27,1
+CUST-00074,Regular,West,Tier 2,25-34,Male,2022-06-15,42
+CUST-00075,Regular,East,Tier 3,18-24,Female,2021-08-07,52
+CUST-00076,Regular,East,Tier 1,55+,Male,2023-09-17,27
+CUST-00077,Regular,West,Tier 2,45-54,Male,2022-01-08,47
+CUST-00078,Prime/VIP,West,Tier 1,18-24,Female,2025-04-09,8
+CUST-00079,Prime/VIP,North,Tier 1,18-24,Male,2022-06-15,42
+CUST-00080,New,Central,Tier 2,25-34,Male,2025-12-22,0
+CUST-00081,Prime/VIP,North,Tier 1,25-34,Male,2021-12-12,48
+CUST-00082,Regular,West,Tier 2,45-54,Female,2022-08-13,40
+CUST-00083,New,North,Tier 1,18-24,Female,2025-10-17,2
+CUST-00084,Regular,North,Tier 1,35-44,Male,2023-10-06,26
+CUST-00085,Regular,North,Tier 3,25-34,Male,2021-02-20,58
+CUST-00086,Regular,South,Tier 1,25-34,Male,2021-06-01,54
+CUST-00087,Prime/VIP,South,Tier 2,18-24,Male,2023-07-05,29
+CUST-00088,Regular,North,Tier 1,55+,Male,2023-09-23,27
+CUST-00089,Regular,South,Tier 3,35-44,Female,2022-08-25,40
+CUST-00090,Prime/VIP,South,Tier 1,25-34,Male,2023-02-27,34
+CUST-00091,Regular,West,Tier 1,25-34,Male,2023-01-31,35
+CUST-00092,Prime/VIP,West,Tier 2,45-54,Female,2024-10-15,14
+CUST-00093,Regular,East,Tier 1,35-44,Female,2023-03-26,33
+CUST-00094,Regular,North,,35-44,Male,2025-03-28,9
+CUST-00095,Regular,South,Tier 3,35-44,Male,2022-02-01,46
+CUST-00096,Prime/VIP,Central,Tier 2,45-54,Male,2021-12-31,48
+CUST-00097,Regular,North,Tier 2,25-34,Female,2023-01-07,35
+CUST-00098,Regular,South,Tier 2,35-44,Non-Binary,2021-05-29,55
+CUST-00099,Regular,Central,Tier 3,25-34,Female,2024-05-09,19
+CUST-00100,Frequent Returner,Central,Tier 3,25-34,Female,2022-12-14,36
+CUST-00101,New,South,Tier 2,55+,Non-Binary,2025-09-09,3
+CUST-00102,Prime/VIP,West,Tier 1,55+,Male,2023-09-02,27
+CUST-00103,Regular,South,Tier 1,25-34,Male,2021-05-30,55
+CUST-00104,Frequent Returner,West,Tier 2,25-34,Male,2022-11-19,37
+CUST-00105,New,North,Tier 3,45-54,Male,2025-10-10,2
+CUST-00106,Prime/VIP,North,Tier 1,55+,Female,2024-02-22,22
+CUST-00107,Regular,East,Tier 1,35-44,Female,2023-11-14,25
+CUST-00108,Regular,North,Tier 1,18-24,Male,2023-07-12,29
+CUST-00109,Regular,West,Tier 2,25-34,Male,2023-05-06,31
+CUST-00110,New,South,Tier 3,45-54,Female,2025-11-23,1
+CUST-00111,Regular,West,Tier 1,35-44,Female,2025-08-25,4
+CUST-00112,Regular,West,Tier 2,35-44,Female,2023-01-18,35
+CUST-00113,Regular,South,Tier 2,35-44,Female,2025-08-15,4
+CUST-00114,Prime/VIP,West,Tier 3,25-34,Male,2021-05-31,55
+CUST-00115,Regular,South,Tier 1,25-34,Female,2022-08-07,40
+CUST-00116,New,South,Tier 3,35-44,Female,2025-09-29,3
+CUST-00117,New,North,Tier 2,25-34,Male,2025-07-15,5
+CUST-00118,Prime/VIP,West,Tier 2,35-44,Male,2024-01-11,23
+CUST-00119,Regular,West,Tier 1,35-44,Female,2023-05-13,31
+CUST-00120,Prime/VIP,Central,Tier 2,45-54,Female,2022-04-13,44
+CUST-00121,Prime/VIP,West,Tier 2,25-34,Female,2023-07-15,29
+CUST-00122,Prime/VIP,Central,Tier 1,35-44,Female,2022-05-06,43
+CUST-00123,Regular,North,Tier 1,18-24,Female,2023-06-27,30
+CUST-00124,Regular,Central,Tier 2,18-24,Female,2022-09-12,39
+CUST-00125,Regular,East,Tier 2,25-34,Female,2025-06-10,6
+CUST-00126,Regular,South,Tier 1,18-24,Female,2024-09-23,15
+CUST-00127,Regular,East,Tier 1,55+,Female,2021-11-16,49
+CUST-00128,Regular,South,Tier 1,45-54,Male,2025-09-12,3
+CUST-00129,Regular,South,Tier 3,18-24,Female,2024-04-17,20
+CUST-00130,Prime/VIP,North,Tier 3,45-54,Female,2022-10-02,38
+CUST-00131,Regular,North,Tier 1,25-34,Male,2023-08-27,28
+CUST-00132,New,South,Tier 1,35-44,Female,2025-11-12,1
+CUST-00133,Prime/VIP,West,Tier 1,45-54,Male,2021-03-27,57
+CUST-00134,Regular,East,Tier 2,25-34,Male,2023-02-07,34
+CUST-00135,Prime/VIP,East,Tier 3,18-24,Male,2024-11-28,13
+CUST-00136,Regular,South,Tier 2,18-24,Female,2022-10-05,38
+CUST-00137,Frequent Returner,South,Tier 1,25-34,Male,2022-12-03,36
+CUST-00138,Regular,North,Tier 1,55+,Male,2025-12-12,0
+CUST-00139,New,West,Tier 1,25-34,Female,2025-10-20,2
+CUST-00140,Regular,North,Tier 3,25-34,Female,2023-04-27,32
+CUST-00141,Regular,West,Tier 2,18-24,Female,2021-03-22,57
+CUST-00142,Regular,West,Tier 2,45-54,Male,2024-05-24,19
+CUST-00143,Frequent Returner,Mars,Tier 1,25-34,Female,2024-07-28,17
+CUST-00144,Prime/VIP,West,Tier 3,35-44,Female,2025-07-26,5
+CUST-00145,Regular,South,Tier 1,35-44,Male,2025-09-27,3
+CUST-00146,Regular,West,Tier 3,25-34,Male,2024-02-23,22
+CUST-00147,Regular,West,Tier 3,18-24,Female,2021-07-15,53
+CUST-00148,Prime/VIP,West,Tier 2,25-34,Female,2022-04-01,44
+CUST-00149,Regular,West,Tier 3,25-34,Female,2024-07-31,17
+CUST-00150,Regular,West,Tier 1,35-44,Male,2024-01-14,23
+CUST-00151,New,Central,Tier 2,35-44,Female,2025-11-05,1
+CUST-00152,New,South,Tier 1,25-34,Male,2025-11-09,1
+CUST-00153,Regular,West,Tier 2,25-34,Female,2024-07-18,17
+CUST-00154,Prime/VIP,West,Tier 1,18-24,Female,2023-02-10,34
+CUST-00155,Regular,South,Tier 1,18-24,Female,2021-10-10,50
+CUST-00156,Prime/VIP,Central,Tier 1,35-44,Female,2025-11-23,1
+CUST-00157,Regular,South,Tier 1,35-44,Male,2022-09-30,39
+CUST-00158,Prime/VIP,East,Tier 2,35-44,Male,2022-05-24,43
+CUST-00159,Prime/VIP,North,Tier 1,18-24,Female,2021-05-07,55
+CUST-00160,New,North,Tier 1,25-34,Male,2025-09-04,3
+CUST-00161,Regular,West,Tier 3,25-34,Female,2025-12-05,0
+CUST-00162,New,South,Tier 3,55+,Male,2025-10-25,2
+CUST-00163,Regular,South,Tier 1,35-44,Female,2022-03-23,45
+CUST-00164,Regular,North,Tier 1,45-54,Male,2021-11-22,49
+CUST-00165,Prime/VIP,South,Tier 2,18-24,Female,2021-06-21,54
+CUST-00166,Regular,West,Tier 2,25-34,Male,2024-01-07,23
+CUST-00167,New,West,Tier 1,35-44,Male,2025-09-11,3
+CUST-00168,New,North,Tier 2,25-34,Male,2025-12-28,0
+CUST-00169,Regular,East,Tier 1,35-44,Male,2023-01-02,35
+CUST-00170,Frequent Returner,South,tier-1,25-34,Female,2024-03-07,21
+CUST-00171,Regular,East,Tier 2,55+,Male,2021-06-13,54
+CUST-00172,Prime/VIP,South,Tier 2,18-24,Female,2022-08-24,40
+CUST-00173,Regular,South,Tier 3,45-54,Male,2023-01-26,35
+CUST-00174,Frequent Returner,South,Tier 1,25-34,Female,2021-04-19,56
+CUST-00175,Regular,East,Tier 1,25-34,Female,2023-02-05,34
+CUST-00176,Regular,South,Tier 1,25-34,Male,2023-05-09,31
+CUST-00177,Regular,South,Tier 1,25-34,Female,2023-01-08,35
+CUST-00178,Frequent Returner,West,Tier 1,55+,Male,2023-07-10,29
+CUST-00179,New,West,Tier 2,45-54,Female,2025-09-03,3
+CUST-00180,New,South,Tier 2,55+,Male,2025-12-13,0
+CUST-00181,New,West,Tier 2,55+,Male,2025-10-25,2
+CUST-00182,New,West,Tier 1,35-44,Male,2025-07-27,5
+CUST-00183,Prime/VIP,North,Tier 1,25-34,Female,2025-07-08,5
+CUST-00184,Regular,East,Tier 2,45-54,Female,2025-05-10,7
+CUST-00185,New,South,Tier 1,18-24,Female,2025-11-01,1
+CUST-00186,Prime/VIP,West,Tier 3,45-54,Female,2024-11-29,13
+CUST-00187,Regular,North,Tier 1,25-34,Male,2025-01-01,11
+CUST-00188,Regular,West,Tier 2,35-44,Female,2022-10-30,38
+CUST-00189,New,North,Tier 3,25-34,Female,2025-08-28,4
+CUST-00190,Regular,East,Tier 2,25-34,Female,2024-02-28,22
+CUST-00191,Frequent Returner,Central,Tier 2,18-24,Male,2024-10-02,14
+CUST-00192,Regular,South,Tier 2,25-34,Female,2024-09-25,15
+CUST-00193,Regular,West,Tier 1,25-34,Female,2024-11-26,13
+CUST-00194,New,Central,Tier 2,25-34,Female,2025-10-29,2
+CUST-00195,Regular,West,Tier 3,25-34,Female,2025-04-14,8
+CUST-00196,Regular,North,Tier 3,25-34,Male,2023-02-10,34
+CUST-00197,Prime/VIP,West,Tier 1,25-34,Female,2023-10-23,26
+CUST-00198,New,North,Tier 1,45-54,Male,2025-07-22,5
+CUST-00199,Regular,South,Tier 2,18-24,Male,2025-04-13,8
+CUST-00200,Regular,West,Tier 2,25-34,Male,2022-12-18,36
+CUST-00201,New,West,Tier 1,18-24,Male,2025-07-13,5
+CUST-00202,Frequent Returner,East,Tier 1,25-34,Male,2024-09-08,15
+CUST-00203,Prime/VIP,South,Tier 1,25-34,Female,2025-10-08,2
+CUST-00204,Regular,West,tier-1,35-44,Male,2025-07-23,5
+CUST-00205,Regular,West,Tier 1,25-34,Male,2021-09-28,51
+CUST-00206,Regular,South,Tier 1,25-34,Male,2025-08-05,4
+CUST-00207,Regular,West,Tier 1,18-24,Male,2024-12-11,12
+CUST-00208,Prime/VIP,North,Tier 3,25-34,Female,2021-10-14,50
+CUST-00209,Regular,North,Tier 1,25-34,Female,2021-01-12,59
+CUST-00210,Prime/VIP,East,Tier 1,35-44,Female,2022-01-08,47
+CUST-00211,Prime/VIP,Central,Tier 1,25-34,Female,2025-08-24,4
+CUST-00212,Prime/VIP,North,Tier 1,35-44,Female,2024-10-09,14
+CUST-00213,Regular,North,Tier 3,25-34,Female,2023-11-16,25
+CUST-00214,New,North,Tier 3,25-34,Male,2025-07-21,5
+CUST-00215,Prime/VIP,West,Tier 1,25-34,Male,2023-01-25,35
+CUST-00216,New,North,Tier 1,18-24,Male,2025-10-21,2
+CUST-00217,Regular,South,Tier 1,25-34,Male,2021-10-13,50
+CUST-00218,Regular,Central,Tier 1,45-54,Female,2022-07-27,41
+CUST-00219,New,North,Tier 1,35-44,Female,2025-11-04,1
+CUST-00220,Regular,East,Tier 1,25-34,Male,2025-03-28,9
+CUST-00221,Regular,East,Tier 1,18-24,Male,2023-09-13,27
+CUST-00222,Regular,West,Tier 2,45-54,Male,2024-06-01,18
+CUST-00223,Prime/VIP,South,Tier 1,18-24,Male,2025-08-05,4
+CUST-00224,Frequent Returner,South,Tier 1,25-34,Male,2021-12-23,48
+CUST-00225,Regular,North,Tier 2,45-54,Male,2025-10-27,2
+CUST-00226,New,West,Tier 1,25-34,Male,2025-09-13,3
+CUST-00227,Regular,West,Tier 1,18-24,Male,2024-10-08,14
+CUST-00228,Prime/VIP,North,Tier 1,25-34,Female,2024-07-06,17
+CUST-00229,Prime/VIP,South,Tier 1,35-44,Female,2025-02-15,10
+CUST-00230,Regular,West,Tier 1,18-24,Female,2021-10-17,50
+CUST-00231,Regular,North,Tier 3,35-44,Male,2025-10-18,2
+CUST-00232,Regular,South,Tier 3,25-34,Male,2024-12-20,12
+CUST-00233,Frequent Returner,East,Tier 1,25-34,Female,2021-07-21,53
+CUST-00234,Prime/VIP,South,Tier 1,25-34,Female,2023-10-14,26
+CUST-00235,Frequent Returner,South,Tier 2,35-44,Male,2025-01-31,11
+CUST-00236,New,South,Tier 2,25-34,Female,2025-08-06,4
+CUST-00237,Regular,North,Tier 1,35-44,Male,2022-11-27,37
+CUST-00238,New,East,Tier 1,25-34,Female,2025-09-28,3
+CUST-00239,Regular,West,Tier 1,18-24,Female,2023-07-31,29
+CUST-00240,Regular,East,Tier 2,25-34,Female,2025-12-01,0
+CUST-00241,New,North,Tier 1,25-34,Female,2025-08-21,4
+CUST-00242,New,West,Tier 1,25-34,Female,2025-07-27,5
+CUST-00243,Regular,North,Tier 1,35-44,Female,2024-11-23,13
+CUST-00244,Prime/VIP,West,Tier 1,45-54,Female,2024-11-20,13
+CUST-00245,Prime/VIP,South,Tier 2,35-44,Female,2023-01-01,35
+CUST-00246,New,West,Tier 2,25-34,Male,2025-08-18,4
+CUST-00247,Prime/VIP,North,Tier 2,25-34,Female,2022-08-22,40
+CUST-00248,Regular,North,Tier 1,35-44,Female,2023-12-02,24
+CUST-00249,Regular,South,Tier 1,25-34,Female,2022-07-06,41
+CUST-00250,Regular,North,Tier 3,35-44,Male,2025-09-11,3
+CUST-00251,Prime/VIP,North,Tier 2,45-54,Male,2024-08-25,16
+CUST-00252,New,West,Tier 1,25-34,Prefer Not to Say,2025-10-26,2
+CUST-00253,Regular,West,Tier 1,45-54,Male,2023-04-05,32
+CUST-00254,Regular,North,Tier 3,45-54,Female,2023-08-08,28
+CUST-00255,Regular,West,Tier 2,25-34,Male,2024-11-24,13
+CUST-00256,New,West,Tier 3,45-54,Female,2025-11-17,1
+CUST-00257,New,West,Tier 2,18-24,Male,2025-10-14,2
+CUST-00258,Regular,West,Tier 1,18-24,Female,2022-05-30,43
+CUST-00259,Regular,West,Tier 1,25-34,Female,2021-09-16,51
+CUST-00260,Prime/VIP,East,Tier 1,25-34,Male,2024-09-06,15
+CUST-00261,Regular,East,Tier 2,25-34,Male,2024-07-16,17
+CUST-00262,New,Central,Tier 2,55+,Non-Binary,2025-09-19,3
+CUST-00263,Regular,North,Tier 1,25-34,Female,2024-03-30,21
+CUST-00264,Regular,South,Tier 3,25-34,Female,2024-08-22,16
+CUST-00265,New,North,Tier 1,35-44,Female,2025-08-02,4
+CUST-00266,Regular,Central,Tier 1,18-24,Female,2025-10-05,2
+CUST-00267,Regular,South,Tier 1,35-44,Female,2025-04-09,8
+CUST-00268,Regular,West,Tier 3,25-34,Female,2023-03-13,33
+CUST-00269,Regular,West,Tier 3,55+,Male,2022-02-25,46
+CUST-00270,Regular,Central,Tier 2,35-44,Female,2021-06-27,54
+CUST-00271,Regular,North,Tier 3,18-24,Male,2023-11-14,25
+CUST-00272,Regular,West,Tier 3,18-24,Male,2024-05-01,19
+CUST-00273,Regular,West,Tier 3,18-24,Male,2024-06-14,18
+CUST-00274,Prime/VIP,North,Tier 3,55+,Female,2021-01-18,59
+CUST-00275,Prime/VIP,West,Tier 1,35-44,Female,2024-07-03,17
+CUST-00276,Regular,South,Tier 2,25-34,Female,2024-12-07,12
+CUST-00277,Regular,East,Tier 2,18-24,Male,2024-08-10,16
+CUST-00278,Prime/VIP,East,Tier 2,45-54,Female,2023-08-18,28
+CUST-00279,New,North,Tier 1,18-24,Female,2025-11-07,1
+CUST-00280,New,North,Tier 2,35-44,Prefer Not to Say,2025-12-03,0
+CUST-00281,Regular,North,Tier 3,35-44,Male,2024-03-22,21
+CUST-00282,Regular,North,Tier 1,25-34,Male,2023-11-06,25
+CUST-00283,Regular,East,Tier 3,25-34,Female,2023-11-15,25
+CUST-00284,Regular,South,Tier 1,25-34,Male,2023-08-01,28
+CUST-00285,Prime/VIP,North,Tier 1,25-34,Female,2023-10-05,26
+CUST-00286,Regular,West,Tier 1,55+,Female,2022-08-14,40
+CUST-00287,Regular,West,Tier 2,35-44,Male,2024-01-10,23
+CUST-00288,Regular,East,Tier 2,45-54,Male,2022-05-29,43
+CUST-00289,Prime/VIP,Central,Tier 1,25-34,Male,2023-06-16,30
+CUST-00290,Regular,South,Tier 2,25-34,Female,2023-01-28,35
+CUST-00291,New,West,Tier 1,35-44,Female,2025-11-05,1
+CUST-00292,Regular,North,Tier 1,25-34,Male,2025-06-22,6
+CUST-00293,New,West,Tier 3,18-24,Male,2025-09-16,3
+CUST-00294,Regular,Central,Tier 2,25-34,Female,2021-09-05,51
+CUST-00295,New,West,Tier 2,35-44,Female,2025-11-20,1
+CUST-00296,New,East,Tier 2,35-44,Male,2025-10-21,2
+CUST-00297,Frequent Returner,East,Tier 3,25-34,Male,2021-04-01,56
+CUST-00298,New,South,Tier 1,45-54,Female,2025-11-15,1
+CUST-00299,New,West,Tier 1,25-34,Male,2025-07-07,5
+CUST-00300,Prime/VIP,West,Tier 1,25-34,Prefer Not to Say,2023-02-19,34
+CUST-00301,New,Central,Tier 2,18-24,Female,2025-09-30,3
+CUST-00302,Regular,South,Tier 2,35-44,Male,2021-09-01,51
+CUST-00303,Prime/VIP,North,Tier 2,25-34,Male,2024-04-01,20
+CUST-00304,Prime/VIP,East,Tier 1,25-34,Male,2024-10-20,14
+CUST-00305,New,North,Tier 1,25-34,Male,2025-08-24,4
+CUST-00306,Regular,North,Tier 2,35-44,Male,2021-07-08,53
+CUST-00307,Regular,South,Tier 3,35-44,Male,2022-10-10,38
+CUST-00308,Prime/VIP,West,Tier 1,25-34,Female,2024-04-29,20
+CUST-00309,Regular,North,Tier 1,55+,Male,2021-07-28,53
+CUST-00310,Regular,North,Tier 1,18-24,Female,2022-05-04,43
+CUST-00311,Regular,North,Tier 1,18-24,Female,2021-01-04,59
+CUST-00312,Regular,West,Tier 1,25-34,Male,2023-05-12,31
+CUST-00313,Regular,West,Tier 1,35-44,Male,2021-11-08,49
+CUST-00314,Regular,North,Tier 2,25-34,Prefer Not to Say,2021-12-31,48
+CUST-00315,Regular,North,Tier 1,25-34,Male,2021-07-26,53
+CUST-00316,Regular,East,Tier 1,25-34,Male,2024-08-25,16
+CUST-00317,Regular,South,Tier 1,25-34,Female,2023-06-13,30
+CUST-00318,Prime/VIP,East,Tier 3,35-44,Male,2025-09-27,3
+CUST-00319,Regular,South,Tier 1,55+,Non-Binary,2022-12-22,36
+CUST-00320,Frequent Returner,Central,Tier 1,25-34,Female,2022-02-09,46
+CUST-00321,New,South,Tier 1,35-44,Male,2025-09-29,3
+CUST-00322,Regular,West,Tier 2,25-34,Male,2025-10-06,2
+CUST-00323,Regular,Mars,Tier 3,25-34,Female,2023-12-13,24
+CUST-00324,Prime/VIP,Central,Tier 1,25-34,Male,2022-08-17,40
+CUST-00325,New,Central,Tier 1,55+,Female,2025-12-30,0
+CUST-00326,Prime/VIP,West,Tier 1,18-24,Female,2023-10-16,26
+CUST-00327,New,South,Tier 2,35-44,Female,2025-11-14,1
+CUST-00328,Prime/VIP,North,Tier 3,18-24,Female,2024-07-04,17
+CUST-00329,Prime/VIP,West,Tier 1,35-44,Female,2021-08-06,52
+CUST-00330,Regular,West,Tier 1,18-24,Male,2021-12-30,48
+CUST-00331,New,North,Tier 2,55+,Female,2025-08-02,4
+CUST-00332,Regular,South,Tier 2,35-44,Male,2023-03-23,33
+CUST-00333,Prime/VIP,South,Tier 1,18-24,Male,2022-02-10,46
+CUST-00334,New,West,,35-44,Female,2025-09-30,3
+CUST-00335,Regular,West,Tier 1,35-44,Female,2023-12-20,24
+CUST-00336,Prime/VIP,East,Tier 2,25-34,Male,2024-06-26,18
+CUST-00337,Regular,East,Tier 2,25-34,Male,2022-01-06,47
+CUST-00338,Prime/VIP,South,Tier 2,35-44,Male,2023-01-31,35
+CUST-00339,Regular,South,Tier 3,35-44,Female,2022-09-21,39
+CUST-00340,Frequent Returner,North,Tier 1,25-34,Male,2025-06-16,6
+CUST-00341,Regular,West,Tier 1,45-54,Male,2024-12-14,12
+CUST-00342,Frequent Returner,South,Tier 1,25-34,Non-Binary,2022-05-16,43
+CUST-00343,New,South,Tier 3,18-24,Female,2025-08-27,4
+CUST-00344,Prime/VIP,North,Tier 2,25-34,Male,2025-08-13,4
+CUST-00345,New,North,Tier 1,18-24,Female,2025-08-16,4
+CUST-00346,New,East,Tier 1,25-34,Male,2025-09-22,3
+CUST-00347,Frequent Returner,North,Tier 2,25-34,Male,2022-06-29,42
+CUST-00348,Regular,North,Tier 2,25-34,Male,2024-01-13,23
+CUST-00349,Prime/VIP,West,Tier 2,18-24,Female,2025-12-16,0
+CUST-00350,Regular,South,Tier 1,35-44,Male,2022-07-16,41
+CUST-00351,Prime/VIP,South,Tier 3,25-34,Female,2021-04-17,56
+CUST-00352,Regular,South,Tier 2,45-54,Male,2021-11-28,49
+CUST-00353,Prime/VIP,West,Tier 2,25-34,Male,2023-01-23,35
+CUST-00354,Prime/VIP,South,Tier 2,25-34,Male,2021-06-21,54
+CUST-00355,Regular,West,Tier 3,25-34,Female,2021-03-05,57
+CUST-00356,Prime/VIP,Central,Tier 3,35-44,Male,2024-04-11,20
+CUST-00357,New,West,Tier 2,18-24,Male,2025-09-19,3
+CUST-00358,New,South,Tier 1,25-34,Male,2025-11-19,1
+CUST-00359,Regular,West,tier-1,45-54,Male,2023-08-12,28
+CUST-00360,Prime/VIP,South,Tier 3,35-44,Male,2023-11-12,25
+CUST-00361,Frequent Returner,South,Tier 2,35-44,Male,2024-05-03,19
+CUST-00362,Regular,East,Tier 1,18-24,Male,2025-11-23,1
+CUST-00363,Regular,South,Tier 1,18-24,Female,2025-06-04,6
+CUST-00364,Regular,North,Tier 3,25-34,Male,2022-07-31,41
+CUST-00365,Prime/VIP,South,Tier 3,35-44,Female,2025-11-16,1
+CUST-00366,Regular,North,Tier 3,25-34,Female,2021-03-05,57
+CUST-00367,New,South,Tier 1,18-24,Male,2025-11-17,1
+CUST-00368,Prime/VIP,East,Tier 2,18-24,Female,2021-09-18,51
+CUST-00369,Regular,Central,Tier 3,25-34,Male,2021-07-28,53
+CUST-00370,New,North,Tier 1,35-44,Prefer Not to Say,2025-12-05,0
+CUST-00371,New,East,Tier 1,18-24,Female,2025-11-08,1
+CUST-00372,Regular,South,Tier 3,18-24,Female,2023-04-26,32
+CUST-00373,Regular,North,Tier 1,25-34,Female,2024-03-14,21
+CUST-00374,Regular,North,Tier 2,18-24,Female,2024-09-20,15
+CUST-00375,Regular,North,Tier 2,25-34,Male,2021-01-29,59
+CUST-00376,Regular,North,Tier 2,18-24,Male,2022-06-26,42
+CUST-00377,Frequent Returner,South,Tier 1,35-44,Male,2021-08-30,52
+CUST-00378,Regular,South,Tier 2,35-44,Female,2021-09-24,51
+CUST-00379,Regular,East,Tier 1,55+,Male,2024-09-24,15
+CUST-00380,Prime/VIP,North,Tier 3,55+,Female,2024-03-15,21
+CUST-00381,Prime/VIP,North,Tier 1,25-34,Male,2022-01-19,47
+CUST-00382,Frequent Returner,North,Tier 2,18-24,Male,2022-07-04,41
+CUST-00383,New,East,Tier 2,25-34,Female,2025-09-09,3
+CUST-00384,Regular,South,Tier 1,35-44,Male,2023-11-16,25
+CUST-00385,Regular,East,Tier 1,18-24,Male,2022-03-12,45
+CUST-00386,Frequent Returner,North,Tier 2,25-34,Female,2025-09-01,3
+CUST-00387,Prime/VIP,North,Tier 1,25-34,Male,2021-12-29,48
+CUST-00388,Frequent Returner,Central,Tier 1,18-24,Male,2022-06-16,42
+CUST-00389,Regular,North,Tier 1,35-44,Female,2024-06-18,18
+CUST-00390,New,North,Tier 3,35-44,Female,2025-07-17,5
+CUST-00391,Prime/VIP,North,Tier 2,25-34,Male,2021-05-07,55
+CUST-00392,Regular,Central,Tier 1,45-54,Male,2025-01-12,11
+CUST-00393,Prime/VIP,East,Tier 3,18-24,Male,2022-02-21,46
+CUST-00394,Prime/VIP,East,Tier 2,18-24,Male,2024-06-16,18
+CUST-00395,Regular,Central,Tier 1,25-34,Male,2022-09-03,39
+CUST-00396,Regular,North,Tier 1,35-44,Female,2024-10-03,14
+CUST-00397,New,Central,Tier 1,25-34,Female,2025-10-13,2
+CUST-00398,Regular,North,Tier 1,18-24,Female,2024-11-10,13
+CUST-00399,Regular,East,Tier 2,55+,Male,2025-08-09,4
+CUST-00400,Regular,South,Tier 1,25-34,Male,2023-09-13,27
+CUST-00401,Regular,South,Tier 2,25-34,Male,2021-04-29,56
+CUST-00402,New,Central,,35-44,Female,2025-09-14,3
+CUST-00403,New,North,Tier 1,55+,Male,2025-07-29,5
+CUST-00404,Regular,Central,Tier 1,35-44,Male,2024-08-04,16
+CUST-00405,Frequent Returner,South,Tier 2,55+,Female,2022-03-30,45
+CUST-00406,New,East,Tier 2,18-24,Female,2025-09-01,3
+CUST-00407,Regular,Central,Tier 1,35-44,Male,2023-03-18,33
+CUST-00408,New,North,Tier 1,35-44,Male,2025-11-14,1
+CUST-00409,Regular,Central,Tier 1,25-34,Male,2023-02-06,34
+CUST-00410,Frequent Returner,East,Tier 3,25-34,Female,2022-11-29,37
+CUST-00411,Prime/VIP,West,Tier 1,55+,Male,2022-01-27,47
+CUST-00412,Prime/VIP,North,Tier 2,18-24,Female,2025-02-21,10
+CUST-00413,Regular,East,Tier 1,25-34,Female,2021-05-06,55
+CUST-00414,New,West,Tier 1,45-54,Male,2025-11-11,1
+CUST-00415,Regular,South,Tier 2,45-54,Female,2023-02-18,34
+CUST-00416,Regular,North,Tier 2,55+,Non-Binary,2021-10-12,50
+CUST-00417,Regular,North,Tier 1,45-54,Female,2025-08-01,4
+CUST-00418,New,West,Tier 3,18-24,Female,2025-09-08,3
+CUST-00419,Regular,North,Tier 1,45-54,Female,2022-03-19,45
+CUST-00420,New,West,Tier 1,25-34,Male,2025-11-10,1
+CUST-00421,Prime/VIP,Central,Tier 1,35-44,Female,2021-12-16,48
+CUST-00422,Regular,North,Tier 2,25-34,Female,2024-04-25,20
+CUST-00423,Regular,North,Tier 2,35-44,Female,2023-05-29,31
+CUST-00424,Regular,West,Tier 1,25-34,Female,2022-02-26,46
+CUST-00425,Prime/VIP,North,Tier 3,45-54,Male,2025-05-13,7
+CUST-00426,New,East,Tier 2,18-24,Male,2025-11-17,1
+CUST-00427,Regular,West,Tier 3,18-24,Female,2023-01-06,35
+CUST-00428,New,East,Tier 3,25-34,Male,2025-09-16,3
+CUST-00429,Regular,South,Tier 3,18-24,Female,2024-04-12,20
+CUST-00430,New,West,Tier 2,35-44,Male,2025-09-08,3
+CUST-00431,New,East,Tier 1,25-34,Female,2025-11-16,1
+CUST-00432,New,North,Tier 1,25-34,Male,2025-12-23,0
+CUST-00433,Prime/VIP,East,Tier 2,18-24,Female,2021-02-23,58
+CUST-00434,New,West,Tier 1,18-24,Male,2025-08-15,4
+CUST-00435,Regular,West,Tier 2,35-44,Female,2025-05-19,7
+CUST-00436,Regular,South,Tier 1,25-34,Prefer Not to Say,2024-08-30,16
+CUST-00437,Regular,South,Tier 3,18-24,Female,2022-07-17,41
+CUST-00438,Prime/VIP,North,,25-34,Male,2022-12-28,36
+CUST-00439,New,North,Tier 3,18-24,Male,2025-10-22,2
+CUST-00440,Prime/VIP,North,Tier 1,35-44,Female,2022-03-01,45
+CUST-00441,New,Central,Tier 1,18-24,Female,2025-09-09,3
+CUST-00442,Regular,North,Tier 3,25-34,Female,2022-06-23,42
+CUST-00443,New,West,Tier 3,35-44,Prefer Not to Say,2025-11-30,1
+CUST-00444,Regular,North,Tier 2,25-34,Male,2021-06-23,54
+CUST-00445,Regular,South,Tier 3,25-34,Male,2024-06-19,18
+CUST-00446,Prime/VIP,South,Tier 1,25-34,Female,2021-02-15,58
+CUST-00447,Frequent Returner,South,Tier 3,45-54,Male,2025-01-09,11
+CUST-00448,Prime/VIP,West,Tier 1,25-34,Female,2025-11-11,1
+CUST-00449,Regular,Central,Tier 2,25-34,Female,2021-07-22,53
+CUST-00450,Prime/VIP,West,tier-1,45-54,Female,2021-06-25,54
+CUST-00451,Regular,North,Tier 1,35-44,Female,2025-09-02,3
+CUST-00452,New,West,Tier 2,35-44,Male,2025-11-05,1
+CUST-00453,Prime/VIP,North,Tier 2,45-54,Male,2023-01-14,35
+CUST-00454,Regular,Central,Tier 1,18-24,Female,2025-05-09,7
+CUST-00455,Regular,East,Tier 3,45-54,Female,2021-09-11,51
+CUST-00456,Regular,South,Tier 2,35-44,Male,2024-04-25,20
+CUST-00457,Frequent Returner,North,Tier 1,25-34,Male,2022-11-30,37
+CUST-00458,Regular,North,Tier 2,25-34,Female,2023-03-07,33
+CUST-00459,New,North,Tier 1,18-24,Female,2025-09-13,3
+CUST-00460,Prime/VIP,Central,Tier 1,55+,Male,2024-03-30,21
+CUST-00461,Prime/VIP,West,Tier 2,18-24,Non-Binary,2022-08-06,40
+CUST-00462,Regular,Central,Tier 1,25-34,Male,2025-09-03,3
+CUST-00463,Frequent Returner,North,Tier 1,35-44,Female,2023-11-26,25
+CUST-00464,Regular,East,Tier 2,35-44,Male,2021-07-01,53
+CUST-00465,Prime/VIP,North,Tier 1,18-24,Female,2022-12-18,36
+CUST-00466,Prime/VIP,East,Tier 3,35-44,Male,2022-03-21,45
+CUST-00467,Prime/VIP,South,Tier 2,25-34,Female,2024-03-18,21
+CUST-00468,Frequent Returner,South,Tier 1,45-54,Female,2025-04-20,8
+CUST-00469,Regular,East,Tier 2,18-24,Female,2021-03-13,57
+CUST-00470,Prime/VIP,North,tier-1,18-24,Female,2024-11-25,13
+CUST-00471,Regular,South,Tier 2,35-44,Female,2025-07-31,5
+CUST-00472,Regular,East,Tier 1,18-24,Male,2025-12-20,0
+CUST-00473,Regular,North,Tier 3,25-34,Male,2024-04-21,20
+CUST-00474,Regular,Central,Tier 1,18-24,Male,2022-07-27,41
+CUST-00475,Regular,South,Tier 2,35-44,Female,2021-09-23,51
+CUST-00476,Regular,West,tier-1,45-54,Female,2025-09-21,3
+CUST-00477,Regular,East,Tier 1,45-54,Male,2023-01-23,35
+CUST-00478,Prime/VIP,West,Tier 1,55+,Female,2022-09-20,39
+CUST-00479,Prime/VIP,Mars,Tier 2,45-54,Female,2024-09-01,15
+CUST-00480,Regular,West,Tier 3,25-34,Male,2024-07-29,17
+CUST-00481,Regular,East,tier-1,25-34,Non-Binary,2025-01-17,11
+CUST-00482,Regular,South,Tier 1,45-54,Female,2025-05-31,7
+CUST-00483,Prime/VIP,North,Tier 1,45-54,Male,2025-05-20,7
+CUST-00484,Regular,East,Tier 1,55+,Male,2021-11-08,49
+CUST-00485,Regular,North,Tier 3,35-44,Female,2021-11-06,49
+CUST-00486,Regular,North,Tier 3,18-24,Male,2022-01-11,47
+CUST-00487,Regular,North,Tier 3,55+,Female,2024-02-19,22
+CUST-00488,Regular,East,Tier 1,55+,Female,2023-11-27,25
+CUST-00489,Prime/VIP,North,Tier 1,35-44,Prefer Not to Say,2025-04-14,8
+CUST-00490,Prime/VIP,East,Tier 2,45-54,Male,2025-03-20,9
+CUST-00491,Prime/VIP,West,Tier 1,25-34,Female,2025-01-24,11
+CUST-00492,Prime/VIP,West,Tier 2,55+,Female,2021-05-25,55
+CUST-00493,Prime/VIP,South,Tier 1,18-24,Male,2024-06-23,18
+CUST-00494,Regular,East,Tier 1,45-54,Female,2025-04-02,8
+CUST-00495,New,East,Tier 3,18-24,Male,2025-12-09,0
+CUST-00496,Prime/VIP,South,Tier 1,25-34,Male,2022-09-19,39
+CUST-00497,Regular,East,tier-3,18-24,Female,2024-11-18,13
+CUST-00498,Prime/VIP,North,Tier 1,25-34,Male,2023-01-12,35
+CUST-00499,Regular,Central,Tier 1,25-34,Male,2021-10-21,50
+CUST-00500,Prime/VIP,North,Tier 1,55+,Male,2022-09-13,39
+CUST-00501,New,West,Tier 1,25-34,Female,2025-11-04,1
+CUST-00502,New,East,Tier 2,45-54,Female,2025-08-24,4
+CUST-00503,New,North,Tier 1,25-34,Female,2025-08-15,4
+CUST-00504,Prime/VIP,West,Tier 2,18-24,Male,2021-08-27,52
+CUST-00505,Prime/VIP,North,Tier 3,35-44,Male,2023-11-25,25
+CUST-00506,New,West,Tier 1,35-44,Male,2025-10-29,2
+CUST-00507,Regular,East,Tier 1,25-34,Male,2023-10-22,26
+CUST-00508,New,North,Tier 1,35-44,Female,2025-12-11,0
+CUST-00509,Regular,North,Tier 2,45-54,Female,2023-06-29,30
+CUST-00510,Regular,West,Tier 2,25-34,Male,2025-08-22,4
+CUST-00511,Regular,South,Tier 1,55+,Male,2021-06-13,54
+CUST-00512,New,West,Tier 2,35-44,Male,2025-12-27,0
+CUST-00513,Regular,West,Tier 2,35-44,Female,2021-08-18,52
+CUST-00514,Regular,West,tier-1,25-34,Female,2022-03-03,45
+CUST-00515,Regular,South,Tier 1,18-24,Male,2025-06-28,6
+CUST-00516,Regular,West,Tier 3,25-34,Female,2022-06-28,42
+CUST-00517,Regular,Central,Tier 1,35-44,Female,2023-08-12,28
+CUST-00518,New,North,Tier 1,35-44,Male,2025-09-22,3
+CUST-00519,Regular,South,Tier 1,25-34,Male,2024-01-27,23
+CUST-00520,New,North,Tier 2,35-44,Male,2025-08-29,4
+CUST-00521,New,South,Tier 1,18-24,Male,2025-09-16,3
+CUST-00522,Regular,West,Tier 1,25-34,Male,2025-01-31,11
+CUST-00523,Regular,South,Tier 1,55+,Female,2023-10-09,26
+CUST-00524,Prime/VIP,East,Tier 2,25-34,Male,2023-10-28,26
+CUST-00525,Regular,South,Tier 1,25-34,Male,2025-01-10,11
+CUST-00526,Regular,North,Tier 3,25-34,Female,2023-02-21,34
+CUST-00527,Frequent Returner,South,Tier 1,25-34,Non-Binary,2025-02-12,10
+CUST-00528,Frequent Returner,West,Tier 1,35-44,Male,2024-08-05,16
+CUST-00529,New,East,Tier 3,55+,Female,2025-10-20,2
+CUST-00530,Regular,South,Tier 3,25-34,Male,2023-04-16,32
+CUST-00531,Prime/VIP,West,Tier 1,25-34,Male,2023-10-17,26
+CUST-00532,Prime/VIP,North,Tier 3,25-34,Female,2021-08-23,52
+CUST-00533,Regular,North,Tier 2,25-34,Female,2021-07-23,53
+CUST-00534,Prime/VIP,North,Tier 1,25-34,Male,2021-07-16,53
+CUST-00535,Regular,Central,Tier 3,18-24,Female,2024-03-01,21
+CUST-00536,Regular,West,Tier 2,45-54,Female,2022-08-18,40
+CUST-00537,Prime/VIP,East,Tier 1,25-34,Male,2022-06-12,42
+CUST-00538,Regular,North,,25-34,Male,2024-01-06,23
+CUST-00539,Regular,North,Tier 1,18-24,Male,2022-12-29,36
+CUST-00540,New,East,Tier 1,45-54,Male,2025-12-28,0
+CUST-00541,Frequent Returner,South,Tier 3,18-24,Male,2023-10-15,26
+CUST-00542,Prime/VIP,Central,Tier 2,25-34,Female,2023-10-01,26
+CUST-00543,New,West,Tier 2,45-54,Female,2025-11-21,1
+CUST-00544,Frequent Returner,South,Tier 2,25-34,Male,2022-05-08,43
+CUST-00545,Regular,West,Tier 2,45-54,Female,2022-03-10,45
+CUST-00546,Regular,Central,Tier 1,18-24,Male,2024-06-23,18
+CUST-00547,Regular,South,Tier 3,35-44,Male,2022-03-31,45
+CUST-00548,Regular,East,Tier 2,55+,Female,2021-02-21,58
+CUST-00549,New,Central,Tier 2,25-34,Male,2025-12-25,0
+CUST-00550,Regular,North,Tier 1,35-44,Male,2023-05-06,31
+CUST-00551,Regular,West,Tier 1,25-34,Male,2024-11-05,13
+CUST-00552,Regular,North,Tier 1,35-44,Female,2021-04-06,56
+CUST-00553,Regular,East,Tier 1,45-54,Male,2025-05-28,7
+CUST-00554,New,West,Tier 1,35-44,Female,2025-10-09,2
+CUST-00555,Regular,East,Tier 2,45-54,Male,2022-09-18,39
+CUST-00556,Regular,South,Tier 3,25-34,Male,2021-01-29,59
+CUST-00557,Regular,East,Tier 1,25-34,Female,2022-05-20,43
+CUST-00558,Regular,North,Tier 1,25-34,Female,2023-05-07,31
+CUST-00559,Prime/VIP,North,Tier 2,35-44,Male,2024-02-17,22
+CUST-00560,Regular,South,Tier 1,45-54,Male,2024-10-31,14
+CUST-00561,Regular,East,Tier 3,35-44,Female,2023-08-12,28
+CUST-00562,Regular,South,Tier 1,25-34,Male,2021-07-02,53
+CUST-00563,New,North,Tier 1,25-34,Male,2025-11-06,1
+CUST-00564,Prime/VIP,West,Tier 1,35-44,Female,2024-09-03,15
+CUST-00565,Prime/VIP,South,Tier 3,45-54,Male,2024-03-13,21
+CUST-00566,Prime/VIP,South,Tier 1,18-24,Female,2023-12-03,24
+CUST-00567,New,South,Tier 2,18-24,Female,2025-12-19,0
+CUST-00568,Regular,North,Tier 1,25-34,Male,2023-07-10,29
+CUST-00569,Regular,West,Tier 1,18-24,Female,2025-12-18,0
+CUST-00570,Prime/VIP,South,Tier 3,55+,Male,2023-12-31,24
+CUST-00571,Regular,North,Tier 1,25-34,Male,2023-12-26,24
+CUST-00572,New,Central,Tier 1,25-34,Male,2025-09-13,3
+CUST-00573,Regular,West,Tier 2,25-34,Female,2023-06-14,30
+CUST-00574,New,West,Tier 3,25-34,Female,2025-10-26,2
+CUST-00575,New,West,Tier 1,55+,Male,2025-07-11,5
+CUST-00576,Prime/VIP,Central,Tier 1,25-34,Male,2024-11-23,13
+CUST-00577,New,South,Tier 3,18-24,Male,2025-10-17,2
+CUST-00578,Prime/VIP,East,Tier 2,25-34,Female,2024-11-21,13
+CUST-00579,New,East,Tier 3,55+,Female,2025-12-15,0
+CUST-00580,Regular,South,Tier 2,55+,Female,2022-05-07,43
+CUST-00581,Regular,North,Tier 2,18-24,Male,2022-03-20,45
+CUST-00582,Prime/VIP,North,Tier 1,35-44,Female,2024-04-08,20
+CUST-00583,Regular,East,Tier 1,18-24,Male,2024-10-06,14
+CUST-00584,Regular,West,Tier 2,25-34,Female,2021-09-28,51
+CUST-00585,New,West,Tier 2,18-24,Female,2025-08-27,4
+CUST-00586,Prime/VIP,South,Tier 3,35-44,Male,2023-06-24,30
+CUST-00587,Regular,North,Tier 2,45-54,Male,2025-11-03,1
+CUST-00588,Regular,South,Tier 1,18-24,Non-Binary,2021-01-05,59
+CUST-00589,Regular,East,Tier 2,25-34,Female,2025-05-25,7
+CUST-00590,Regular,Central,Tier 2,18-24,Male,2021-12-20,48
+CUST-00591,New,West,tier-1,25-34,Female,2025-08-27,4
+CUST-00592,Regular,Central,Tier 2,18-24,Male,2024-02-27,22
+CUST-00593,Regular,West,Tier 2,25-34,Male,2024-08-23,16
+CUST-00594,Prime/VIP,Central,Tier 1,55+,Female,2025-05-15,7
+CUST-00595,Regular,South,Tier 2,18-24,Male,2021-01-11,59
+CUST-00596,Regular,North,Tier 2,45-54,Female,2021-03-31,57
+CUST-00597,Prime/VIP,North,Tier 3,18-24,Female,2023-05-23,31
+CUST-00598,Prime/VIP,South,Tier 1,25-34,Female,2023-10-17,26
+CUST-00599,Frequent Returner,Mars,Tier 2,25-34,Female,2022-04-22,44
+CUST-00600,Prime/VIP,North,Tier 2,45-54,Male,2024-03-08,21
+CUST-00601,Regular,Central,Tier 2,18-24,Male,2022-04-30,44
+CUST-00602,New,North,Tier 1,18-24,Male,2025-07-17,5
+CUST-00603,New,Central,Tier 3,35-44,Male,2025-08-29,4
+CUST-00604,Prime/VIP,West,Tier 3,35-44,Male,2024-04-10,20
+CUST-00605,Frequent Returner,East,Tier 2,35-44,Female,2023-08-26,28
+CUST-00606,New,West,Tier 2,18-24,Female,2025-10-27,2
+CUST-00607,New,South,Tier 1,25-34,Female,2025-09-02,3
+CUST-00608,Regular,East,Tier 2,45-54,Male,2021-09-25,51
+CUST-00609,New,North,Tier 1,35-44,Male,2025-08-10,4
+CUST-00610,Regular,Central,Tier 2,35-44,Male,2024-03-06,21
+CUST-00611,Prime/VIP,South,Tier 1,25-34,Female,2021-05-12,55
+CUST-00612,Prime/VIP,North,Tier 2,25-34,Female,2022-01-29,47
+CUST-00613,Frequent Returner,West,Tier 1,55+,Male,2022-06-24,42
+CUST-00614,Frequent Returner,East,Tier 2,35-44,Female,2025-08-22,4
+CUST-00615,Regular,South,Tier 2,18-24,Male,2022-02-08,46
+CUST-00616,New,East,Tier 1,45-54,Female,2025-09-30,3
+CUST-00617,New,North,Tier 1,25-34,Female,2025-08-10,4
+CUST-00618,Regular,West,Tier 3,25-34,Male,2025-09-28,3
+CUST-00619,Regular,South,Tier 2,25-34,Male,2025-02-26,10
+CUST-00620,Regular,South,Tier 1,35-44,Male,2022-06-19,42
+CUST-00621,New,North,Tier 1,25-34,Male,2025-07-10,5
+CUST-00622,Regular,South,Tier 1,25-34,Female,2024-08-01,16
+CUST-00623,Frequent Returner,South,Tier 2,35-44,Male,2021-05-24,55
+CUST-00624,Regular,South,Tier 2,18-24,Male,2024-04-25,20
+CUST-00625,Frequent Returner,North,Tier 1,55+,Male,2023-04-19,32
+CUST-00626,Regular,North,Tier 2,25-34,Male,2021-03-06,57
+CUST-00627,New,East,Tier 2,25-34,Female,2025-08-18,4
+CUST-00628,Regular,North,Tier 2,35-44,Female,2022-04-30,44
+CUST-00629,Prime/VIP,West,Tier 1,35-44,Male,2025-05-15,7
+CUST-00630,New,Central,Tier 1,25-34,Male,2025-10-02,2
+CUST-00631,New,South,Tier 1,35-44,Female,2025-10-04,2
+CUST-00632,New,Central,Tier 1,45-54,Female,2025-08-03,4
+CUST-00633,Regular,North,Tier 1,35-44,Prefer Not to Say,2025-06-18,6
+CUST-00634,Regular,North,Tier 1,35-44,Male,2025-10-06,2
+CUST-00635,Regular,West,Tier 1,25-34,Male,2024-11-06,13
+CUST-00636,Regular,West,Tier 2,25-34,Female,2025-03-24,9
+CUST-00637,Prime/VIP,West,Tier 1,25-34,Non-Binary,2024-11-04,13
+CUST-00638,Prime/VIP,North,Tier 2,18-24,Male,2022-06-20,42
+CUST-00639,New,West,Tier 1,35-44,Male,2025-07-27,5
+CUST-00640,New,South,Tier 2,25-34,Female,2025-11-14,1
+CUST-00641,New,South,Tier 1,25-34,Male,2025-12-30,0
+CUST-00642,New,North,Tier 2,25-34,Male,2025-08-08,4
+CUST-00643,Regular,Central,Tier 2,25-34,Male,2024-07-19,17
+CUST-00644,Regular,North,Tier 1,25-34,Non-Binary,2022-05-22,43
+CUST-00645,Prime/VIP,West,Tier 2,35-44,Male,2024-04-06,20
+CUST-00646,New,East,Tier 1,25-34,Female,2025-11-19,1
+CUST-00647,Regular,West,Tier 2,25-34,Male,2024-03-04,21
+CUST-00648,Prime/VIP,West,Tier 1,18-24,Male,2024-03-18,21
+CUST-00649,Prime/VIP,West,tier-1,35-44,Female,2023-08-16,28
+CUST-00650,Regular,North,Tier 1,18-24,Female,2024-04-13,20
+CUST-00651,Regular,North,Tier 3,25-34,Male,2025-12-19,0
+CUST-00652,New,East,Tier 1,25-34,Female,2025-07-05,5
+CUST-00653,Prime/VIP,South,Tier 2,25-34,Male,2023-03-14,33
+CUST-00654,Regular,North,Tier 1,45-54,Female,2025-05-10,7
+CUST-00655,New,North,Tier 1,35-44,Female,2025-12-25,0
+CUST-00656,Regular,South,Tier 1,55+,Female,2021-10-20,50
+CUST-00657,New,North,Tier 3,45-54,Male,2025-07-21,5
+CUST-00658,Regular,North,Tier 2,18-24,Male,2024-09-18,15
+CUST-00659,Prime/VIP,Central,Tier 1,25-34,Female,2023-07-29,29
+CUST-00660,Regular,South,Tier 2,25-34,Female,2021-09-03,51
+CUST-00661,Regular,Central,Tier 1,25-34,Female,2023-05-13,31
+CUST-00662,New,Central,Tier 1,25-34,Male,2025-08-31,4
+CUST-00663,Regular,North,Tier 2,25-34,Prefer Not to Say,2024-09-10,15
+CUST-00664,Regular,West,Tier 1,25-34,Male,2023-07-30,29
+CUST-00665,Regular,East,Tier 1,25-34,Female,2021-09-13,51
+CUST-00666,Prime/VIP,West,Tier 2,35-44,Male,2021-04-01,56
+CUST-00667,New,North,Tier 1,35-44,Female,2025-11-07,1
+CUST-00668,Frequent Returner,North,,55+,Female,2021-10-14,50
+CUST-00669,Regular,North,Tier 2,18-24,Female,2025-05-19,7
+CUST-00670,Regular,East,Tier 3,25-34,Female,2022-05-10,43
+CUST-00671,Regular,Central,Tier 2,55+,Female,2024-03-03,21
+CUST-00672,Prime/VIP,West,Tier 3,35-44,Male,2021-08-21,52
+CUST-00673,Frequent Returner,West,Tier 1,25-34,Female,2023-03-18,33
+CUST-00674,Prime/VIP,Central,Tier 2,25-34,Male,2025-09-01,3
+CUST-00675,Prime/VIP,West,Tier 2,18-24,Male,2024-03-20,21
+CUST-00676,Regular,North,Tier 3,45-54,Male,2022-06-11,42
+CUST-00677,New,West,Tier 1,35-44,Male,2025-12-25,0
+CUST-00678,Regular,South,Tier 2,25-34,Male,2023-07-04,29
+CUST-00679,Regular,North,Tier 2,25-34,Female,2022-03-06,45
+CUST-00680,Regular,South,Tier 1,25-34,Female,2025-12-24,0
+CUST-00681,Regular,Central,Tier 3,25-34,Male,2025-09-08,3
+CUST-00682,Regular,North,Tier 1,35-44,Male,2023-11-01,25
+CUST-00683,Regular,South,Tier 1,25-34,Male,2021-03-02,57
+CUST-00684,Regular,North,Tier 2,18-24,Male,2023-01-21,35
+CUST-00685,Prime/VIP,North,Tier 1,25-34,Male,2023-07-27,29
+CUST-00686,Regular,North,Tier 1,45-54,Male,2025-08-24,4
+CUST-00687,Regular,West,Tier 1,25-34,Male,2024-08-30,16
+CUST-00688,Frequent Returner,West,Tier 1,25-34,Male,2022-02-11,46
+CUST-00689,New,North,Tier 2,35-44,Male,2025-08-01,4
+CUST-00690,Prime/VIP,South,Tier 3,35-44,Prefer Not to Say,2021-11-24,49
+CUST-00691,Regular,North,Tier 2,35-44,Male,2023-05-15,31
+CUST-00692,New,North,Tier 1,45-54,Male,2025-12-10,0
+CUST-00693,Regular,East,Tier 2,18-24,Female,2023-07-20,29
+CUST-00694,Regular,West,Tier 3,45-54,Female,2023-02-19,34
+CUST-00695,New,East,Tier 2,45-54,Male,2025-12-14,0
+CUST-00696,Prime/VIP,South,Tier 1,25-34,Female,2024-12-25,12
+CUST-00697,New,East,Tier 1,35-44,Female,2025-08-11,4
+CUST-00698,Prime/VIP,North,Tier 3,18-24,Male,2021-03-18,57
+CUST-00699,Prime/VIP,North,Tier 3,25-34,Male,2024-09-14,15
+CUST-00700,Regular,Central,Tier 1,18-24,Male,2024-02-02,22
+CUST-00701,Regular,West,Tier 3,18-24,Male,2024-06-23,18
+CUST-00702,Regular,Central,Tier 1,55+,Female,2024-07-20,17
+CUST-00703,Regular,Central,Tier 1,25-34,Female,2021-11-13,49
+CUST-00704,New,East,Tier 2,25-34,Male,2025-09-01,3
+CUST-00705,Regular,Central,Tier 2,25-34,Female,2025-12-13,0
+CUST-00706,Prime/VIP,South,Tier 1,25-34,Male,2021-09-24,51
+CUST-00707,New,North,Tier 3,25-34,Prefer Not to Say,2025-12-09,0
+CUST-00708,New,North,Tier 3,25-34,Male,2025-10-31,2
+CUST-00709,Regular,North,Tier 1,35-44,Male,2025-10-30,2
+CUST-00710,Regular,North,Tier 2,55+,Male,2025-08-29,4
+CUST-00711,Frequent Returner,South,Tier 2,25-34,Male,2022-04-29,44
+CUST-00712,Prime/VIP,West,Tier 2,55+,Female,2024-02-25,22
+CUST-00713,New,West,Tier 3,35-44,Male,2025-09-03,3
+CUST-00714,New,East,Tier 2,35-44,Female,2025-09-04,3
+CUST-00715,New,North,Tier 1,25-34,Male,2025-10-27,2
+CUST-00716,Regular,West,Tier 1,18-24,Female,2021-05-22,55
+CUST-00717,Prime/VIP,South,Tier 3,45-54,Male,2025-03-28,9
+CUST-00718,Regular,North,Tier 3,25-34,Male,2024-12-04,12
+CUST-00719,Prime/VIP,South,Tier 1,25-34,Female,2021-12-03,48
+CUST-00720,Frequent Returner,South,Tier 1,35-44,Male,2023-11-02,25
+CUST-00721,Prime/VIP,South,Tier 2,25-34,Female,2022-01-10,47
+CUST-00722,Regular,West,Tier 1,35-44,Female,2023-10-29,26
+CUST-00723,Regular,West,Tier 1,25-34,Female,2025-06-24,6
+CUST-00724,Frequent Returner,West,Tier 3,45-54,Female,2025-05-25,7
+CUST-00725,Regular,North,Tier 3,25-34,Prefer Not to Say,2025-03-01,9
+CUST-00726,Regular,West,Tier 3,18-24,Prefer Not to Say,2022-03-17,45
+CUST-00727,Regular,West,Tier 2,35-44,Male,2021-12-15,48
+CUST-00728,Regular,North,Tier 1,18-24,Male,2021-10-20,50
+CUST-00729,Regular,East,Tier 3,55+,Male,2021-08-21,52
+CUST-00730,Prime/VIP,South,Tier 1,35-44,Male,2024-01-26,23
+CUST-00731,Regular,South,Tier 1,25-34,Male,2024-04-16,20
+CUST-00732,Regular,North,Tier 3,18-24,Female,2025-05-30,7
+CUST-00733,Regular,East,Tier 2,45-54,Male,2021-06-14,54
+CUST-00734,Regular,North,Tier 3,35-44,Prefer Not to Say,2022-04-30,44
+CUST-00735,Regular,North,Tier 1,45-54,Female,2024-08-21,16
+CUST-00736,Prime/VIP,North,Tier 3,18-24,Female,2024-05-28,19
+CUST-00737,Regular,Central,Tier 2,45-54,Female,2023-02-20,34
+CUST-00738,Regular,South,Tier 2,25-34,Female,2021-10-06,50
+CUST-00739,Regular,South,Tier 3,35-44,Male,2023-06-03,30
+CUST-00740,Regular,South,Tier 1,25-34,Female,2021-11-10,49
+CUST-00741,Regular,West,Tier 2,18-24,Male,2023-09-05,27
+CUST-00742,Regular,East,Tier 2,55+,Male,2025-07-04,5
+CUST-00743,New,Central,Tier 2,55+,Female,2025-10-18,2
+CUST-00744,Regular,South,Tier 3,25-34,Male,2021-08-04,52
+CUST-00745,Prime/VIP,North,Tier 2,55+,Male,2024-09-08,15
+CUST-00746,Regular,East,Tier 1,18-24,Male,2021-02-14,58
+CUST-00747,Regular,South,Tier 1,18-24,Male,2025-11-30,1
+CUST-00748,Regular,West,Tier 3,18-24,Male,2024-11-15,13
+CUST-00749,New,West,Tier 3,25-34,Female,2025-12-17,0
+CUST-00750,New,South,Tier 3,18-24,Female,2025-12-30,0
+CUST-00751,Regular,Central,,25-34,Female,2022-12-08,36
+CUST-00752,Regular,East,Tier 1,18-24,Female,2022-12-25,36
+CUST-00753,Regular,South,Tier 2,35-44,Male,2025-03-13,9
+CUST-00754,Regular,South,Tier 2,45-54,Female,2024-12-30,12
+CUST-00755,Prime/VIP,North,Tier 1,35-44,Male,2022-01-09,47
+CUST-00756,Regular,West,Tier 2,18-24,Female,2021-11-25,49
+CUST-00757,Regular,North,Tier 1,35-44,Male,2023-09-14,27
+CUST-00758,Frequent Returner,South,Tier 2,25-34,Male,2024-04-01,20
+CUST-00759,Regular,East,Tier 1,35-44,Male,2024-08-20,16
+CUST-00760,Regular,North,Tier 1,25-34,Male,2022-07-27,41
+CUST-00761,Prime/VIP,North,Tier 1,25-34,Female,2023-05-31,31
+CUST-00762,Regular,West,Tier 3,18-24,Male,2021-07-10,53
+CUST-00763,Regular,North,Tier 2,35-44,Female,2023-04-12,32
+CUST-00764,Regular,South,Tier 3,45-54,Male,2024-06-08,18
+CUST-00765,New,South,Tier 2,35-44,Male,2025-07-10,5
+CUST-00766,Regular,North,Tier 1,55+,Female,2022-08-05,40
+CUST-00767,Regular,North,Tier 1,45-54,Female,2023-04-24,32
+CUST-00768,Regular,West,Tier 2,18-24,Female,2025-05-01,7
+CUST-00769,Regular,Central,Tier 1,35-44,Male,2024-01-08,23
+CUST-00770,Prime/VIP,North,Tier 2,25-34,Male,2025-08-05,4
+CUST-00771,Regular,Central,Tier 3,25-34,Female,2021-04-23,56
+CUST-00772,Prime/VIP,East,Tier 3,18-24,Female,2025-03-30,9
+CUST-00773,Prime/VIP,East,Tier 1,55+,Female,2021-03-21,57
+CUST-00774,New,West,Tier 2,35-44,Male,2025-11-20,1
+CUST-00775,Regular,West,Tier 1,25-34,Female,2023-02-18,34
+CUST-00776,New,West,Tier 1,25-34,Female,2025-07-18,5
+CUST-00777,Prime/VIP,South,Tier 2,25-34,Male,2025-12-11,0
+CUST-00778,Regular,East,Tier 2,35-44,Female,2025-06-18,6
+CUST-00779,New,South,Tier 2,45-54,Male,2025-12-24,0
+CUST-00780,New,North,Tier 1,25-34,Male,2025-07-06,5
+CUST-00781,Regular,West,Tier 3,25-34,Female,2024-10-22,14
+CUST-00782,New,North,Tier 3,25-34,Male,2025-10-16,2
+CUST-00783,Regular,South,Tier 2,25-34,Female,2023-05-28,31
+CUST-00784,Prime/VIP,North,Tier 3,25-34,Female,2025-02-18,10
+CUST-00785,Frequent Returner,North,Tier 1,18-24,Prefer Not to Say,2021-12-19,48
+CUST-00786,Regular,East,Tier 2,18-24,Male,2022-05-22,43
+CUST-00787,New,East,Tier 3,25-34,Male,2025-08-08,4
+CUST-00788,Regular,South,Tier 3,45-54,Female,2021-08-06,52
+CUST-00789,New,North,Tier 3,25-34,Female,2025-08-02,4
+CUST-00790,Prime/VIP,South,Tier 2,25-34,Female,2024-02-15,22
+CUST-00791,Regular,South,Tier 3,35-44,Male,2025-04-11,8
+CUST-00792,Regular,West,Tier 2,55+,Male,2023-12-14,24
+CUST-00793,Regular,East,Tier 1,25-34,Male,2023-03-24,33
+CUST-00794,Regular,South,Tier 1,18-24,Non-Binary,2022-05-09,43
+CUST-00795,Regular,South,Tier 2,35-44,Female,2021-07-05,53
+CUST-00796,Regular,Central,Tier 2,25-34,Male,2023-12-04,24
+CUST-00797,Regular,West,Tier 2,35-44,Female,2021-09-15,51
+CUST-00798,Regular,South,Tier 3,25-34,Female,2024-12-13,12
+CUST-00799,Prime/VIP,South,Tier 2,18-24,Male,2023-01-17,35
+CUST-00800,Prime/VIP,North,Tier 1,25-34,Male,2022-10-01,38
+CUST-00801,New,Central,Tier 1,35-44,Female,2025-10-29,2
+CUST-00802,Regular,South,Tier 2,25-34,Female,2022-03-19,45
+CUST-00803,New,North,Tier 2,18-24,Male,2025-08-21,4
+CUST-00804,Prime/VIP,Central,Tier 2,25-34,Female,2024-08-16,16
+CUST-00805,Regular,West,,35-44,Male,2023-06-14,30
+CUST-00806,Regular,North,Tier 2,18-24,Male,2024-12-05,12
+CUST-00807,Prime/VIP,North,Tier 2,35-44,Female,2023-10-29,26
+CUST-00808,Regular,North,Tier 3,35-44,Female,2025-10-08,2
+CUST-00809,Prime/VIP,East,Tier 1,25-34,Female,2024-12-01,12
+CUST-00810,Frequent Returner,North,Tier 2,55+,Male,2021-09-27,51
+CUST-00811,Regular,Central,Tier 2,45-54,Female,2021-08-01,52
+CUST-00812,Regular,Central,Tier 1,25-34,Male,2025-06-11,6
+CUST-00813,Frequent Returner,East,Tier 2,18-24,Female,2022-05-07,43
+CUST-00814,Prime/VIP,East,Tier 2,25-34,Male,2024-10-28,14
+CUST-00815,Regular,South,Tier 2,18-24,Female,2024-02-22,22
+CUST-00816,New,North,Tier 2,25-34,Female,2025-11-01,1
+CUST-00817,New,West,Tier 1,45-54,Male,2025-08-11,4
+CUST-00818,Prime/VIP,North,Tier 1,45-54,Male,2022-07-26,41
+CUST-00819,Prime/VIP,North,Tier 1,25-34,Female,2023-10-10,26
+CUST-00820,Regular,South,Tier 1,25-34,Female,2021-02-10,58
+CUST-00821,Regular,North,tier-2,18-24,Male,2022-07-23,41
+CUST-00822,Prime/VIP,South,Tier 3,25-34,Female,2023-07-16,29
+CUST-00823,Regular,West,Tier 2,18-24,Female,2022-01-09,47
+CUST-00824,Prime/VIP,West,Tier 1,45-54,Female,2022-06-06,42
+CUST-00825,New,East,Tier 1,45-54,Female,2025-07-12,5
+CUST-00826,Regular,West,Tier 1,18-24,Male,2022-06-13,42
+CUST-00827,Prime/VIP,South,Tier 2,35-44,Male,2025-07-05,5
+CUST-00828,Regular,West,Tier 1,25-34,Male,2025-08-20,4
+CUST-00829,New,South,Tier 2,35-44,Male,2025-08-08,4
+CUST-00830,Regular,North,Tier 2,25-34,Female,2021-10-07,50
+CUST-00831,Prime/VIP,Central,Tier 2,18-24,Male,2022-01-11,47
+CUST-00832,Prime/VIP,South,Tier 1,35-44,Female,2025-09-01,3
+CUST-00833,Regular,North,Tier 1,18-24,Female,2021-01-03,59
+CUST-00834,Prime/VIP,North,Tier 2,25-34,Male,2023-07-09,29
+CUST-00835,Prime/VIP,South,Tier 2,18-24,Female,2023-12-25,24
+CUST-00836,Prime/VIP,South,Tier 1,35-44,Female,2025-03-10,9
+CUST-00837,New,East,Tier 3,35-44,Female,2025-08-22,4
+CUST-00838,Frequent Returner,West,Tier 2,18-24,Male,2022-06-02,42
+CUST-00839,Regular,South,Tier 2,25-34,Female,2023-07-07,29
+CUST-00840,Prime/VIP,East,Tier 1,35-44,Male,2024-03-02,21
+CUST-00841,Regular,South,Tier 1,18-24,Male,2025-10-28,2
+CUST-00842,New,West,Tier 1,25-34,Male,2025-10-26,2
+CUST-00843,Prime/VIP,North,Tier 1,35-44,Female,2021-08-11,52
+CUST-00844,Regular,North,Tier 2,25-34,Male,2025-08-14,4
+CUST-00845,Regular,South,Tier 2,45-54,Female,2023-07-25,29
+CUST-00846,New,West,Tier 3,25-34,Male,2025-12-12,0
+CUST-00847,Regular,West,Tier 3,35-44,Male,2021-12-14,48
+CUST-00848,Prime/VIP,East,Tier 1,18-24,Female,2022-01-09,47
+CUST-00849,Regular,West,Tier 1,18-24,Male,2024-08-09,16
+CUST-00850,Frequent Returner,Mars,Tier 2,18-24,Male,2025-09-28,3
+CUST-00851,Regular,North,Tier 3,45-54,Female,2023-03-17,33
+CUST-00852,Regular,North,Tier 3,45-54,Female,2021-06-28,54
+CUST-00853,New,North,Tier 1,35-44,Male,2025-10-01,2
+CUST-00854,New,South,Tier 1,18-24,Male,2025-12-08,0
+CUST-00855,Regular,South,Tier 1,25-34,Male,2023-11-08,25
+CUST-00856,Regular,South,Tier 3,35-44,Female,2021-04-21,56
+CUST-00857,New,East,Tier 2,35-44,Male,2025-10-01,2
+CUST-00858,New,South,Tier 2,18-24,Male,2025-07-28,5
+CUST-00859,Regular,West,Tier 2,45-54,Male,2024-01-19,23
+CUST-00860,Prime/VIP,West,Tier 1,18-24,Male,2023-12-26,24
+CUST-00861,New,South,Tier 2,18-24,Female,2025-12-11,0
+CUST-00862,New,South,,45-54,Male,2025-07-22,5
+CUST-00863,New,East,Tier 2,25-34,Female,2025-09-15,3
+CUST-00864,Prime/VIP,East,Tier 2,25-34,Female,2023-11-12,25
+CUST-00865,Regular,South,Tier 2,25-34,Male,2022-10-27,38
+CUST-00866,New,South,Tier 1,55+,Female,2025-12-23,0
+CUST-00867,New,West,Tier 3,18-24,Female,2025-08-24,4
+CUST-00868,New,East,Tier 2,35-44,Female,2025-12-31,0
+CUST-00869,Regular,North,Tier 1,25-34,Male,2021-10-07,50
+CUST-00870,Regular,South,Tier 1,18-24,Non-Binary,2025-12-16,0
+CUST-00871,New,West,Tier 2,25-34,Female,2025-09-13,3
+CUST-00872,Regular,North,Tier 1,25-34,Female,2022-05-19,43
+CUST-00873,Frequent Returner,West,Tier 1,18-24,Male,2022-09-25,39
+CUST-00874,Regular,North,Tier 1,25-34,Female,2022-08-14,40
+CUST-00875,Prime/VIP,South,Tier 1,35-44,Prefer Not to Say,2022-10-05,38
+CUST-00876,New,South,Tier 2,25-34,Male,2025-10-01,2
+CUST-00877,Regular,North,Tier 2,35-44,Female,2023-03-07,33
+CUST-00878,Regular,Central,Tier 1,45-54,Male,2024-10-24,14
+CUST-00879,Prime/VIP,South,Tier 2,25-34,Female,2025-02-19,10
+CUST-00880,Prime/VIP,Central,Tier 1,25-34,Male,2022-09-28,39
+CUST-00881,Regular,South,tier-1,25-34,Female,2022-04-17,44
+CUST-00882,Prime/VIP,West,Tier 1,25-34,Male,2024-05-20,19
+CUST-00883,Frequent Returner,Central,Tier 2,18-24,Male,2021-04-19,56
+CUST-00884,Regular,East,Tier 3,25-34,Male,2023-03-25,33
+CUST-00885,Regular,North,Tier 2,18-24,Male,2022-02-06,46
+CUST-00886,Regular,West,Tier 1,25-34,Female,2024-01-15,23
+CUST-00887,Regular,East,Tier 1,55+,Male,2021-05-23,55
+CUST-00888,Regular,Central,Tier 1,25-34,Male,2025-02-21,10
+CUST-00889,Regular,South,Tier 3,25-34,Female,2022-05-08,43
+CUST-00890,Prime/VIP,South,Tier 1,25-34,Female,2023-07-28,29
+CUST-00891,Regular,North,Tier 3,35-44,Female,2023-11-11,25
+CUST-00892,Frequent Returner,West,Tier 2,25-34,Female,2023-05-18,31
+CUST-00893,Regular,Central,Tier 2,25-34,Male,2023-03-29,33
+CUST-00894,Regular,North,Tier 3,35-44,Female,2022-05-03,43
+CUST-00895,New,West,Tier 1,18-24,Male,2025-08-19,4
+CUST-00896,New,Central,Tier 2,25-34,Non-Binary,2025-10-25,2
+CUST-00897,Regular,North,Tier 1,25-34,Female,2022-01-29,47
+CUST-00898,Regular,North,Tier 3,35-44,Male,2022-04-24,44
+CUST-00899,Regular,West,Tier 2,55+,Female,2023-03-12,33
+CUST-00900,Prime/VIP,East,Tier 1,35-44,Female,2025-03-20,9
+CUST-00901,Regular,North,,25-34,Female,2025-10-21,2
+CUST-00902,Regular,West,Tier 1,18-24,Female,2022-12-11,36
+CUST-00903,Regular,East,Tier 1,25-34,Female,2022-12-23,36
+CUST-00904,Regular,Central,Tier 2,45-54,Female,2021-08-24,52
+CUST-00905,Frequent Returner,West,Tier 2,45-54,Female,2023-09-23,27
+CUST-00906,Prime/VIP,West,Tier 3,35-44,Female,2022-03-14,45
+CUST-00907,Regular,East,Tier 2,18-24,Male,2025-02-04,10
+CUST-00908,Regular,North,Tier 2,35-44,Female,2023-09-03,27
+CUST-00909,Regular,South,Tier 1,45-54,Male,2022-02-09,46
+CUST-00910,Regular,North,Tier 1,35-44,Male,2025-07-31,5
+CUST-00911,New,East,Tier 3,35-44,Male,2025-12-10,0
+CUST-00912,New,North,Tier 1,25-34,Male,2025-10-23,2
+CUST-00913,New,East,Tier 2,35-44,Male,2025-08-16,4
+CUST-00914,Frequent Returner,North,Tier 1,25-34,Male,2022-04-28,44
+CUST-00915,Frequent Returner,South,Tier 1,18-24,Male,2022-11-19,37
+CUST-00916,Frequent Returner,North,Tier 2,35-44,Non-Binary,2023-01-12,35
+CUST-00917,Regular,East,Tier 2,55+,Female,2025-02-09,10
+CUST-00918,Regular,West,Tier 2,45-54,Male,2025-11-02,1
+CUST-00919,Regular,North,Tier 3,25-34,Male,2024-09-25,15
+CUST-00920,Prime/VIP,West,Tier 1,18-24,Female,2025-03-23,9
+CUST-00921,Regular,West,Tier 2,25-34,Male,2021-08-17,52
+CUST-00922,New,South,Tier 1,45-54,Male,2025-07-13,5
+CUST-00923,Prime/VIP,East,Tier 2,35-44,Male,2025-07-16,5
+CUST-00924,Prime/VIP,South,Tier 1,55+,Female,2024-01-26,23
+CUST-00925,Regular,North,Tier 2,25-34,Female,2022-03-07,45
+CUST-00926,Regular,East,Tier 1,25-34,Female,2024-12-16,12
+CUST-00927,Regular,North,,35-44,Male,2021-11-16,49
+CUST-00928,New,West,,25-34,Male,2025-11-24,1
+CUST-00929,Prime/VIP,Central,Tier 3,55+,Male,2025-05-31,7
+CUST-00930,New,West,Tier 1,25-34,Female,2025-10-29,2
+CUST-00931,Regular,East,Tier 3,18-24,Female,2024-04-12,20
+CUST-00932,Regular,East,Tier 1,18-24,Male,2024-08-28,16
+CUST-00933,Regular,Central,Tier 1,45-54,Male,2025-05-26,7
+CUST-00934,New,North,Tier 1,35-44,Male,2025-07-27,5
+CUST-00935,New,North,Tier 1,35-44,Female,2025-11-05,1
+CUST-00936,Regular,East,Tier 2,35-44,Female,2022-01-03,47
+CUST-00937,Frequent Returner,South,Tier 1,25-34,Male,2022-10-11,38
+CUST-00938,Regular,South,Tier 1,35-44,Male,2021-04-13,56
+CUST-00939,New,North,Tier 2,45-54,Female,2025-11-17,1
+CUST-00940,Regular,East,Tier 3,18-24,Male,2022-11-06,37
+CUST-00941,Regular,South,Tier 2,35-44,Male,2024-07-22,17
+CUST-00942,New,North,Tier 2,25-34,Male,2025-08-04,4
+CUST-00943,Regular,North,Tier 1,25-34,Female,2022-08-11,40
+CUST-00944,Regular,South,Tier 3,25-34,Female,2022-12-22,36
+CUST-00945,Regular,West,Tier 1,45-54,Male,2021-06-09,54
+CUST-00946,Regular,South,Tier 1,18-24,Male,2025-02-21,10
+CUST-00947,Prime/VIP,West,Tier 1,25-34,Non-Binary,2023-12-27,24
+CUST-00948,New,West,Tier 2,35-44,Male,2025-10-04,2
+CUST-00949,New,Mars,Tier 1,18-24,Female,2025-09-18,3
+CUST-00950,Regular,West,Tier 2,35-44,Female,2021-03-04,57
+CUST-00951,Prime/VIP,West,Tier 1,55+,Female,2025-04-29,8
+CUST-00952,Regular,East,Tier 1,18-24,Male,2021-05-07,55
+CUST-00953,Regular,North,Tier 1,18-24,Female,2025-05-09,7
+CUST-00954,Regular,North,Tier 1,55+,Male,2024-05-07,19
+CUST-00955,Frequent Returner,Central,Tier 1,18-24,Male,2025-02-04,10
+CUST-00956,New,West,Tier 2,18-24,Non-Binary,2025-10-05,2
+CUST-00957,New,Central,Tier 2,55+,Male,2025-09-14,3
+CUST-00958,Prime/VIP,Central,Tier 1,45-54,Male,2021-09-30,51
+CUST-00959,Regular,North,Tier 2,35-44,Male,2021-08-05,52
+CUST-00960,Prime/VIP,West,Tier 1,25-34,Prefer Not to Say,2025-01-10,11
+CUST-00961,Prime/VIP,South,Tier 1,45-54,Female,2023-09-01,27
+CUST-00962,Regular,West,Tier 1,35-44,Female,2022-01-31,47
+CUST-00963,Regular,North,Tier 2,35-44,Non-Binary,2021-08-16,52
+CUST-00964,Regular,Mars,Tier 1,45-54,Male,2021-05-23,55
+CUST-00965,Frequent Returner,West,Tier 2,35-44,Male,2022-04-17,44
+CUST-00966,Regular,West,Tier 1,25-34,Female,2024-09-29,15
+CUST-00967,Frequent Returner,East,Tier 2,25-34,Male,2025-06-17,6
+CUST-00968,Regular,South,Tier 1,25-34,Male,2024-01-15,23
+CUST-00969,Prime/VIP,South,Tier 2,25-34,Male,2025-12-23,0
+CUST-00970,Regular,Central,Tier 2,25-34,Female,2022-12-21,36
+CUST-00971,Regular,South,Tier 1,25-34,Male,2022-08-30,40
+CUST-00972,Regular,South,Tier 1,35-44,Male,2024-06-18,18
+CUST-00973,Regular,East,Tier 2,25-34,Male,2021-09-03,51
+CUST-00974,New,South,Tier 3,18-24,Female,2025-11-13,1
+CUST-00975,Regular,East,Tier 3,25-34,Male,2024-11-24,13
+CUST-00976,Prime/VIP,South,Tier 1,25-34,Female,2021-03-04,57
+CUST-00977,Regular,West,Tier 2,35-44,Female,2021-12-08,48
+CUST-00978,Regular,Central,Tier 1,25-34,Female,2024-02-20,22
+CUST-00979,Prime/VIP,Central,Tier 1,25-34,Male,2024-09-09,15
+CUST-00980,Regular,East,Tier 2,35-44,Male,2022-02-03,46
+CUST-00981,Frequent Returner,South,Tier 2,18-24,Female,2024-09-25,15
+CUST-00982,New,West,Tier 2,18-24,Female,2025-08-22,4
+CUST-00983,New,West,Tier 3,35-44,Female,2025-10-27,2
+CUST-00984,Regular,East,Tier 1,25-34,Female,2023-02-13,34
+CUST-00985,Regular,West,Tier 2,35-44,Male,2023-04-10,32
+CUST-00986,New,West,Tier 1,45-54,Female,2025-09-28,3
+CUST-00987,Regular,West,Tier 1,55+,Female,2021-10-14,50
+CUST-00988,Regular,West,Tier 1,18-24,Prefer Not to Say,2021-12-14,48
+CUST-00989,Regular,North,Tier 3,35-44,Female,2021-11-03,49
+CUST-00990,New,South,Tier 2,35-44,Male,2025-11-28,1
+CUST-00991,Prime/VIP,East,Tier 1,18-24,Male,2023-02-12,34
+CUST-00992,New,North,Tier 2,45-54,Male,2025-12-29,0
+CUST-00993,New,West,Tier 3,25-34,Male,2025-09-20,3
+CUST-00994,Regular,East,Tier 3,45-54,Female,2025-06-08,6
+CUST-00995,New,North,Tier 2,35-44,Male,2025-12-07,0
+CUST-00996,Regular,West,Tier 1,25-34,Male,2022-10-10,38
+CUST-00997,Prime/VIP,West,Tier 2,18-24,Female,2023-01-22,35
+CUST-00998,Regular,West,Tier 3,45-54,Male,2025-03-13,9
+CUST-00999,Frequent Returner,South,Tier 3,25-34,Male,2024-05-10,19
+CUST-01000,Regular,West,Tier 3,18-24,Male,2023-09-21,27
+CUST-01001,Regular,South,Tier 1,18-24,Male,2022-03-06,45
+CUST-01002,Regular,East,Tier 1,35-44,Female,2022-12-05,36
+CUST-01003,Regular,North,Tier 2,18-24,Male,2021-02-22,58
+CUST-01004,Regular,East,Tier 1,25-34,Non-Binary,2024-07-08,17
+CUST-01005,Prime/VIP,West,Tier 1,35-44,Male,2025-08-04,4
+CUST-01006,Regular,East,Tier 2,25-34,Female,2024-12-06,12
+CUST-01007,New,South,Tier 2,25-34,Male,2025-07-20,5
+CUST-01008,Regular,West,Tier 3,25-34,Male,2023-05-31,31
+CUST-01009,Prime/VIP,West,Tier 2,55+,Female,2025-10-14,2
+CUST-01010,Regular,South,Tier 3,45-54,Male,2023-02-16,34
+CUST-01011,Prime/VIP,Central,Tier 2,25-34,Male,2025-03-12,9
+CUST-01012,Prime/VIP,West,Tier 2,25-34,Male,2023-11-20,25
+CUST-01013,Regular,Central,Tier 1,25-34,Male,2023-06-30,30
+CUST-01014,Frequent Returner,Central,Tier 2,55+,Female,2023-12-04,24
+CUST-01015,Regular,Central,Tier 1,25-34,Non-Binary,2022-02-13,46
+CUST-01016,Regular,West,Tier 1,25-34,Male,2023-02-16,34
+CUST-01017,Prime/VIP,East,Tier 1,45-54,Male,2022-07-10,41
+CUST-01018,New,North,Tier 3,18-24,Female,2025-07-12,5
+CUST-01019,Regular,East,Tier 2,25-34,Female,2024-01-23,23
+CUST-01020,Regular,West,Tier 3,18-24,Male,2022-12-31,36
+CUST-01021,New,East,Tier 3,35-44,Female,2025-11-05,1
+CUST-01022,New,West,Tier 3,25-34,Male,2025-11-10,1
+CUST-01023,Frequent Returner,North,Tier 1,55+,Non-Binary,2025-10-06,2
+CUST-01024,Prime/VIP,South,Tier 3,25-34,Male,2024-01-10,23
+CUST-01025,Prime/VIP,South,Tier 3,18-24,Female,2025-06-05,6
+CUST-01026,Regular,South,Tier 3,45-54,Male,2025-12-06,0
+CUST-01027,Frequent Returner,North,Tier 1,35-44,Female,2022-08-20,40
+CUST-01028,Regular,North,Tier 1,35-44,Male,2022-04-21,44
+CUST-01029,New,West,Tier 3,35-44,Male,2025-10-01,2
+CUST-01030,Regular,South,Tier 1,25-34,Male,2022-02-28,46
+CUST-01031,Prime/VIP,North,Tier 1,35-44,Female,2024-10-04,14
+CUST-01032,Prime/VIP,North,Tier 1,18-24,Female,2021-11-19,49
+CUST-01033,Prime/VIP,South,Tier 1,18-24,Prefer Not to Say,2025-05-07,7
+CUST-01034,New,North,Tier 1,45-54,Male,2025-11-25,1
+CUST-01035,Regular,West,Tier 3,35-44,Male,2023-08-09,28
+CUST-01036,Prime/VIP,West,Tier 3,25-34,Male,2023-03-31,33
+CUST-01037,Regular,North,Tier 3,18-24,Male,2024-03-09,21
+CUST-01038,Regular,East,Tier 1,55+,Female,2022-12-11,36
+CUST-01039,Regular,North,Tier 1,18-24,Male,2022-12-27,36
+CUST-01040,Regular,South,Tier 1,25-34,Male,2022-01-08,47
+CUST-01041,Regular,West,Tier 1,18-24,Non-Binary,2021-10-16,50
+CUST-01042,Prime/VIP,East,Tier 1,18-24,Female,2025-06-15,6
+CUST-01043,Prime/VIP,West,Tier 2,25-34,Male,2024-09-29,15
+CUST-01044,Prime/VIP,North,Tier 3,55+,Female,2023-03-20,33
+CUST-01045,Regular,South,Tier 2,25-34,Male,2025-02-26,10
+CUST-01046,Regular,South,Tier 1,25-34,Male,2024-01-15,23
+CUST-01047,Regular,South,,35-44,Male,2023-12-30,24
+CUST-01048,New,Central,Tier 1,25-34,Female,2025-07-29,5
+CUST-01049,New,North,Tier 1,35-44,Female,2025-12-13,0
+CUST-01050,Regular,West,Tier 2,35-44,Female,2021-07-17,53
+CUST-01051,Prime/VIP,West,Tier 1,35-44,Female,2024-06-02,18
+CUST-01052,Regular,East,Tier 2,35-44,Female,2021-05-03,55
+CUST-01053,Regular,South,Tier 3,35-44,Male,2023-07-28,29
+CUST-01054,Regular,East,Tier 1,35-44,Female,2022-11-02,37
+CUST-01055,Regular,South,Tier 1,35-44,Female,2021-08-27,52
+CUST-01056,Prime/VIP,West,Tier 1,18-24,Male,2023-05-14,31
+CUST-01057,New,South,Tier 1,35-44,Female,2025-10-11,2
+CUST-01058,Regular,Central,Tier 2,35-44,Female,2022-03-23,45
+CUST-01059,Prime/VIP,East,tier-3,25-34,Male,2025-06-13,6
+CUST-01060,Prime/VIP,East,Tier 3,45-54,Female,2022-10-01,38
+CUST-01061,Frequent Returner,West,tier-2,25-34,Female,2023-01-08,35
+CUST-01062,Prime/VIP,South,Tier 1,25-34,Male,2021-01-12,59
+CUST-01063,Regular,Central,Tier 1,45-54,Female,2022-07-03,41
+CUST-01064,Prime/VIP,North,tier-1,25-34,Female,2022-10-03,38
+CUST-01065,Regular,Central,Tier 1,25-34,Female,2024-08-05,16
+CUST-01066,Frequent Returner,West,Tier 3,25-34,Female,2021-08-06,52
+CUST-01067,Regular,West,Tier 2,45-54,Male,2025-08-25,4
+CUST-01068,Prime/VIP,South,Tier 1,25-34,Female,2021-08-23,52
+CUST-01069,Regular,West,Tier 1,35-44,Female,2024-04-06,20
+CUST-01070,Regular,South,Tier 1,35-44,Female,2021-01-09,59
+CUST-01071,New,West,Tier 3,35-44,Non-Binary,2025-11-27,1
+CUST-01072,Prime/VIP,North,Tier 1,55+,Female,2024-06-24,18
+CUST-01073,Regular,South,Tier 1,35-44,Male,2025-03-09,9
+CUST-01074,Frequent Returner,South,Tier 1,25-34,Female,2025-08-27,4
+CUST-01075,New,South,Tier 3,55+,Male,2025-08-04,4
+CUST-01076,Regular,South,Tier 2,25-34,Female,2024-02-09,22
+CUST-01077,Prime/VIP,West,Tier 2,18-24,Female,2025-03-11,9
+CUST-01078,Regular,North,Tier 1,25-34,Male,2021-06-25,54
+CUST-01079,Prime/VIP,West,Tier 1,35-44,Female,2024-03-23,21
+CUST-01080,Regular,North,Tier 3,18-24,Male,2025-12-12,0
+CUST-01081,Regular,West,Tier 1,25-34,Male,2022-11-20,37
+CUST-01082,New,West,Tier 1,25-34,Male,2025-12-06,0
+CUST-01083,New,South,Tier 2,25-34,Female,2025-10-12,2
+CUST-01084,New,West,Tier 1,18-24,Male,2025-08-03,4
+CUST-01085,Frequent Returner,Central,Tier 1,45-54,Female,2022-07-02,41
+CUST-01086,New,West,Tier 3,25-34,Prefer Not to Say,2025-10-13,2
+CUST-01087,New,South,Tier 2,18-24,Male,2025-11-28,1
+CUST-01088,New,South,Tier 1,25-34,Male,2025-12-03,0
+CUST-01089,Regular,West,Tier 1,25-34,Male,2023-01-01,35
+CUST-01090,Regular,South,Tier 2,35-44,Male,2025-10-21,2
+CUST-01091,Regular,West,Tier 1,25-34,Male,2021-12-02,48
+CUST-01092,Prime/VIP,South,Tier 1,18-24,Female,2024-11-22,13
+CUST-01093,Regular,West,Tier 2,45-54,Male,2023-04-06,32
+CUST-01094,Regular,North,Tier 2,25-34,Female,2024-02-14,22
+CUST-01095,Prime/VIP,North,Tier 3,18-24,Female,2021-03-09,57
+CUST-01096,Regular,Central,Tier 1,35-44,Male,2024-01-20,23
+CUST-01097,Regular,West,,35-44,Female,2024-05-24,19
+CUST-01098,New,West,Tier 2,35-44,Male,2025-09-14,3
+CUST-01099,New,Central,Tier 2,25-34,Female,2025-12-09,0
+CUST-01100,Regular,South,Tier 1,25-34,Female,2021-05-14,55
+CUST-01101,Regular,South,tier-2,25-34,Male,2021-04-23,56
+CUST-01102,Regular,North,Tier 1,18-24,Female,2021-09-30,51
+CUST-01103,New,South,Tier 3,25-34,Male,2025-10-29,2
+CUST-01104,New,North,Tier 3,55+,Male,2025-09-12,3
+CUST-01105,Regular,Central,Tier 1,35-44,Male,2021-12-23,48
+CUST-01106,New,North,Tier 3,25-34,Female,2025-10-24,2
+CUST-01107,Regular,North,Tier 3,25-34,Male,2021-02-28,58
+CUST-01108,Regular,North,Tier 1,35-44,Female,2022-12-01,36
+CUST-01109,Frequent Returner,North,Tier 1,25-34,Female,2024-01-07,23
+CUST-01110,Regular,North,Tier 2,18-24,Female,2022-05-29,43
+CUST-01111,Regular,East,Tier 1,18-24,Female,2023-06-24,30
+CUST-01112,Regular,South,Tier 1,35-44,Male,2022-03-21,45
+CUST-01113,Prime/VIP,East,Tier 1,35-44,Female,2024-12-31,12
+CUST-01114,Frequent Returner,West,Tier 3,18-24,Female,2021-02-16,58
+CUST-01115,Frequent Returner,East,Tier 1,18-24,Male,2022-01-02,47
+CUST-01116,Regular,West,Tier 2,35-44,Male,2023-10-31,26
+CUST-01117,Regular,South,Tier 1,25-34,Female,2025-03-18,9
+CUST-01118,New,North,Tier 1,35-44,Female,2025-08-05,4
+CUST-01119,Regular,South,Tier 3,18-24,Female,2021-05-08,55
+CUST-01120,New,Central,Tier 1,35-44,Male,2025-08-30,4
+CUST-01121,Prime/VIP,East,Tier 1,45-54,Male,2022-05-09,43
+CUST-01122,Regular,South,Tier 1,35-44,Male,2022-07-10,41
+CUST-01123,New,South,Tier 2,18-24,Male,2025-12-07,0
+CUST-01124,Regular,West,Tier 1,35-44,Female,2025-09-15,3
+CUST-01125,Regular,West,Tier 1,25-34,Male,2022-04-18,44
+CUST-01126,Prime/VIP,East,Tier 1,18-24,Female,2023-12-16,24
+CUST-01127,Prime/VIP,West,Tier 1,25-34,Female,2023-09-15,27
+CUST-01128,Prime/VIP,West,Tier 1,45-54,Female,2025-10-21,2
+CUST-01129,Prime/VIP,East,Tier 2,25-34,Female,2025-09-23,3
+CUST-01130,Frequent Returner,North,Tier 1,45-54,Male,2022-10-01,38
+CUST-01131,Frequent Returner,North,Tier 1,25-34,Female,2021-02-16,58
+CUST-01132,Prime/VIP,Central,Tier 2,25-34,Female,2021-01-05,59
+CUST-01133,Regular,East,Tier 2,18-24,Female,2021-01-09,59
+CUST-01134,Prime/VIP,South,Tier 1,35-44,Non-Binary,2024-11-26,13
+CUST-01135,Frequent Returner,East,Tier 1,18-24,Male,2024-09-12,15
+CUST-01136,Regular,North,Tier 1,25-34,Male,2025-02-18,10
+CUST-01137,Regular,West,Tier 3,25-34,Male,2021-09-12,51
+CUST-01138,Regular,North,Tier 1,25-34,Male,2021-04-18,56
+CUST-01139,Regular,West,Tier 1,25-34,Female,2021-11-08,49
+CUST-01140,Prime/VIP,East,Tier 1,18-24,Female,2024-02-16,22
+CUST-01141,Regular,South,Tier 1,25-34,Female,2021-01-17,59
+CUST-01142,New,North,Tier 1,55+,Female,2025-08-06,4
+CUST-01143,New,West,Tier 1,18-24,Male,2025-07-21,5
+CUST-01144,New,North,Tier 2,25-34,Female,2025-11-25,1
+CUST-01145,Regular,North,Tier 2,25-34,Female,2024-09-10,15
+CUST-01146,Regular,West,Tier 2,25-34,Male,2023-10-06,26
+CUST-01147,New,South,Tier 2,35-44,Female,2025-10-28,2
+CUST-01148,New,South,Tier 1,25-34,Female,2025-10-21,2
+CUST-01149,Regular,North,Tier 3,25-34,Female,2022-02-19,46
+CUST-01150,New,West,Tier 2,35-44,Male,2025-10-16,2
+CUST-01151,Regular,South,Tier 3,25-34,Female,2024-07-10,17
+CUST-01152,New,North,Tier 2,55+,Female,2025-10-09,2
+CUST-01153,Regular,South,Tier 1,55+,Female,2021-02-04,58
+CUST-01154,Regular,North,Tier 1,18-24,Male,2023-06-17,30
+CUST-01155,Prime/VIP,South,Tier 1,25-34,Female,2024-08-14,16
+CUST-01156,Regular,North,Tier 1,18-24,Female,2024-11-27,13
+CUST-01157,Regular,North,Tier 1,18-24,Male,2025-08-25,4
+CUST-01158,Regular,South,Tier 1,25-34,Male,2024-08-12,16
+CUST-01159,Regular,West,Tier 1,25-34,Female,2025-08-07,4
+CUST-01160,New,North,Tier 3,25-34,Female,2025-07-23,5
+CUST-01161,Regular,North,Tier 2,25-34,Female,2025-08-20,4
+CUST-01162,Prime/VIP,Central,Tier 2,25-34,Male,2023-03-11,33
+CUST-01163,New,West,Tier 1,55+,Female,2025-09-05,3
+CUST-01164,Regular,West,Tier 2,45-54,Male,2023-02-20,34
+CUST-01165,Regular,North,Tier 3,18-24,Male,2025-10-02,2
+CUST-01166,New,South,Tier 2,35-44,Male,2025-07-23,5
+CUST-01167,New,North,Tier 2,25-34,Female,2025-10-29,2
+CUST-01168,Prime/VIP,North,Tier 2,35-44,Male,2024-02-15,22
+CUST-01169,New,South,Tier 1,25-34,Male,2025-09-28,3
+CUST-01170,Regular,East,Tier 2,45-54,Male,2023-06-07,30
+CUST-01171,Regular,South,Tier 3,18-24,Female,2021-12-22,48
+CUST-01172,New,East,Tier 1,25-34,Male,2025-12-12,0
+CUST-01173,Regular,South,Tier 1,55+,Male,2023-03-28,33
+CUST-01174,New,South,Tier 1,18-24,Male,2025-11-12,1
+CUST-01175,Prime/VIP,West,Tier 1,18-24,Male,2021-04-30,56
+CUST-01176,New,West,Tier 3,35-44,Male,2025-09-17,3
+CUST-01177,Regular,South,Tier 2,35-44,Female,2024-10-26,14
+CUST-01178,Regular,East,Tier 1,35-44,Male,2025-04-23,8
+CUST-01179,Regular,South,Tier 1,35-44,Male,2022-06-16,42
+CUST-01180,Regular,North,Tier 1,35-44,Male,2025-02-20,10
+CUST-01181,New,West,Tier 1,18-24,Female,2025-12-01,0
+CUST-01182,Regular,North,Tier 2,35-44,Female,2022-10-03,38
+CUST-01183,Regular,South,Tier 3,35-44,Male,2023-04-04,32
+CUST-01184,Regular,South,Tier 2,45-54,Male,2024-06-13,18
+CUST-01185,Regular,North,Tier 1,25-34,Female,2025-07-18,5
+CUST-01186,New,North,Tier 2,18-24,Female,2025-07-12,5
+CUST-01187,Regular,South,Tier 2,35-44,Male,2022-09-25,39
+CUST-01188,Frequent Returner,Central,Tier 1,25-34,Male,2024-10-20,14
+CUST-01189,Regular,East,Tier 2,18-24,Female,2023-08-17,28
+CUST-01190,Prime/VIP,South,Tier 2,35-44,Female,2022-12-13,36
+CUST-01191,Regular,North,Tier 3,25-34,Female,2023-04-20,32
+CUST-01192,Regular,East,Tier 1,25-34,Female,2023-09-05,27
+CUST-01193,New,North,Tier 1,18-24,Male,2025-11-13,1
+CUST-01194,Frequent Returner,East,Tier 2,18-24,Male,2021-04-16,56
+CUST-01195,New,West,Tier 1,35-44,Male,2025-12-02,0
+CUST-01196,Regular,South,Tier 1,25-34,Male,2021-11-16,49
+CUST-01197,Regular,South,Tier 2,18-24,Female,2023-08-29,28
+CUST-01198,Prime/VIP,North,Tier 1,25-34,Female,2024-11-27,13
+CUST-01199,Regular,North,Tier 1,18-24,Female,2022-01-28,47
+CUST-01200,New,South,Tier 3,18-24,Female,2025-08-13,4
+CUST-01201,Prime/VIP,West,Tier 2,25-34,Male,2025-11-21,1
+CUST-01202,Prime/VIP,North,Tier 2,25-34,Female,2021-03-06,57
+CUST-01203,New,East,Tier 2,18-24,Male,2025-12-15,0
+CUST-01204,Prime/VIP,West,Tier 1,25-34,Female,2021-11-02,49
+CUST-01205,Regular,North,Tier 1,25-34,Female,2025-07-11,5
+CUST-01206,Regular,North,Tier 2,25-34,Female,2023-01-22,35
+CUST-01207,Prime/VIP,South,Tier 1,18-24,Male,2021-01-13,59
+CUST-01208,Regular,West,tier-1,18-24,Male,2024-08-03,16
+CUST-01209,Regular,South,Tier 1,18-24,Male,2021-09-26,51
+CUST-01210,Regular,West,Tier 3,25-34,Female,2022-10-26,38
+CUST-01211,New,West,Tier 1,35-44,Male,2025-11-03,1
+CUST-01212,New,West,Tier 2,18-24,Male,2025-11-26,1
+CUST-01213,Prime/VIP,Central,Tier 1,35-44,Female,2023-02-04,34
+CUST-01214,Regular,West,Tier 2,35-44,Female,2025-04-15,8
+CUST-01215,Regular,West,Tier 1,18-24,Female,2023-05-30,31
+CUST-01216,Prime/VIP,West,Tier 1,18-24,Female,2022-09-15,39
+CUST-01217,Regular,West,Tier 2,18-24,Male,2022-09-08,39
+CUST-01218,Prime/VIP,West,Tier 2,18-24,Female,2024-12-31,12
+CUST-01219,Prime/VIP,Central,Tier 1,25-34,Male,2024-04-28,20
+CUST-01220,Regular,South,Tier 1,18-24,Male,2021-08-20,52
+CUST-01221,Regular,East,Tier 1,35-44,Female,2024-10-01,14
+CUST-01222,Regular,East,Tier 1,25-34,Male,2023-01-28,35
+CUST-01223,New,West,Tier 2,35-44,Female,2025-08-28,4
+CUST-01224,Prime/VIP,South,Tier 1,35-44,Male,2021-06-28,54
+CUST-01225,Regular,West,Tier 2,25-34,Female,2025-12-27,0
+CUST-01226,New,West,Tier 1,45-54,Female,2025-08-02,4
+CUST-01227,Regular,Central,Tier 2,55+,Female,2025-12-24,0
+CUST-01228,Regular,North,Tier 1,25-34,Male,2021-04-28,56
+CUST-01229,Frequent Returner,West,Tier 1,18-24,Male,2023-07-12,29
+CUST-01230,Regular,West,Tier 1,25-34,Male,2021-07-11,53
+CUST-01231,Regular,Central,Tier 3,25-34,Female,2023-06-19,30
+CUST-01232,Prime/VIP,Central,Tier 2,25-34,Prefer Not to Say,2025-03-06,9
+CUST-01233,Regular,East,Tier 3,25-34,Female,2023-12-13,24
+CUST-01234,Prime/VIP,East,Tier 1,25-34,Male,2023-09-20,27
+CUST-01235,Regular,North,Tier 1,35-44,Male,2021-08-06,52
+CUST-01236,Regular,Central,Tier 1,25-34,Male,2025-09-25,3
+CUST-01237,Regular,North,Tier 1,25-34,Female,2022-11-17,37
+CUST-01238,Regular,West,Tier 2,25-34,Male,2023-09-09,27
+CUST-01239,Regular,West,Tier 3,35-44,Male,2025-06-27,6
+CUST-01240,Regular,South,Tier 2,35-44,Female,2024-02-22,22
+CUST-01241,New,North,Tier 2,18-24,Male,2025-11-26,1
+CUST-01242,Regular,North,Tier 1,35-44,Female,2021-12-03,48
+CUST-01243,Regular,West,Tier 1,18-24,Male,2023-04-20,32
+CUST-01244,Regular,East,Tier 2,35-44,Male,2023-09-14,27
+CUST-01245,Regular,North,Tier 1,25-34,Male,2021-11-17,49
+CUST-01246,Regular,West,Tier 1,25-34,Female,2022-12-05,36
+CUST-01247,Prime/VIP,North,Tier 3,35-44,Female,2025-02-26,10
+CUST-01248,Regular,West,Tier 3,45-54,Male,2025-08-27,4
+CUST-01249,New,South,Tier 2,35-44,Female,2025-10-18,2
+CUST-01250,New,North,Tier 1,25-34,Male,2025-10-06,2
+CUST-01251,Regular,North,Tier 3,35-44,Female,2025-12-28,0
+CUST-01252,Regular,East,Tier 1,25-34,Male,2021-12-29,48
+CUST-01253,Regular,South,Tier 1,35-44,Female,2025-04-11,8
+CUST-01254,Prime/VIP,West,Tier 1,35-44,Female,2024-02-06,22
+CUST-01255,Regular,South,Tier 3,18-24,Female,2025-04-17,8
+CUST-01256,New,South,Tier 3,25-34,Female,2025-08-29,4
+CUST-01257,New,South,Tier 2,25-34,Female,2025-10-29,2
+CUST-01258,New,South,Tier 1,18-24,Female,2025-09-28,3
+CUST-01259,Prime/VIP,Central,Tier 2,25-34,Male,2024-10-19,14
+CUST-01260,Frequent Returner,North,Tier 1,18-24,Female,2021-08-15,52
+CUST-01261,Regular,Central,Tier 3,25-34,Male,2023-07-10,29
+CUST-01262,Regular,South,Tier 1,18-24,Male,2024-04-08,20
+CUST-01263,Regular,North,Tier 1,25-34,Male,2023-04-28,32
+CUST-01264,Frequent Returner,North,Tier 2,35-44,Female,2024-12-29,12
+CUST-01265,Prime/VIP,North,Tier 1,25-34,Female,2021-08-20,52
+CUST-01266,New,West,Tier 3,25-34,Female,2025-10-02,2
+CUST-01267,Regular,East,Tier 1,35-44,Male,2025-10-03,2
+CUST-01268,Frequent Returner,South,Tier 3,55+,Male,2023-07-29,29
+CUST-01269,Regular,West,Tier 1,25-34,Female,2021-11-27,49
+CUST-01270,Regular,East,Tier 1,18-24,Female,2021-08-01,52
+CUST-01271,Frequent Returner,Central,Tier 2,18-24,Female,2023-12-19,24
+CUST-01272,Regular,Central,Tier 1,55+,Female,2025-08-26,4
+CUST-01273,Regular,West,Tier 2,35-44,Male,2021-03-31,57
+CUST-01274,Prime/VIP,West,Tier 1,35-44,Female,2021-07-19,53
+CUST-01275,Regular,West,Tier 1,35-44,Female,2022-11-16,37
+CUST-01276,Regular,South,Tier 2,18-24,Female,2022-01-16,47
+CUST-01277,Regular,West,Tier 1,25-34,Female,2021-08-09,52
+CUST-01278,Regular,North,Tier 2,35-44,Female,2022-06-29,42
+CUST-01279,New,West,Tier 2,45-54,Female,2025-12-29,0
+CUST-01280,Prime/VIP,Central,Tier 1,25-34,Female,2025-02-16,10
+CUST-01281,Regular,North,Tier 2,25-34,Female,2022-07-14,41
+CUST-01282,Regular,West,,18-24,Male,2024-07-02,17
+CUST-01283,Regular,Central,Tier 1,55+,Male,2025-02-11,10
+CUST-01284,Prime/VIP,North,Tier 1,25-34,Female,2021-01-13,59
+CUST-01285,New,East,Tier 3,35-44,Male,2025-09-20,3
+CUST-01286,Frequent Returner,Central,Tier 2,25-34,Female,2021-12-01,48
+CUST-01287,Regular,Central,Tier 2,35-44,Non-Binary,2024-06-04,18
+CUST-01288,Regular,North,Tier 3,35-44,Male,2024-10-01,14
+CUST-01289,Regular,South,Tier 1,25-34,Female,2025-03-23,9
+CUST-01290,Prime/VIP,West,Tier 3,35-44,Female,2023-01-07,35
+CUST-01291,Regular,North,Tier 2,45-54,Male,2024-04-18,20
+CUST-01292,Prime/VIP,South,Tier 3,45-54,Female,2021-02-17,58
+CUST-01293,Prime/VIP,North,Tier 3,25-34,Female,2023-03-27,33
+CUST-01294,Regular,North,Tier 3,35-44,Male,2025-10-26,2
+CUST-01295,Regular,East,Tier 1,25-34,Male,2021-10-17,50
+CUST-01296,Regular,East,Tier 2,25-34,Male,2021-10-04,50
+CUST-01297,Regular,East,Tier 3,25-34,Male,2024-07-01,17
+CUST-01298,Regular,West,Tier 2,35-44,Male,2023-07-21,29
+CUST-01299,Prime/VIP,South,Tier 1,18-24,Male,2023-04-11,32
+CUST-01300,Regular,South,Tier 3,25-34,Male,2022-03-30,45
+CUST-01301,Regular,North,Tier 1,18-24,Male,2021-11-09,49
+CUST-01302,Prime/VIP,North,Tier 2,25-34,Prefer Not to Say,2024-09-07,15
+CUST-01303,New,South,Tier 2,18-24,Male,2025-09-20,3
+CUST-01304,Regular,North,Tier 1,18-24,Male,2024-11-18,13
+CUST-01305,New,North,Tier 2,35-44,Male,2025-07-06,5
+CUST-01306,New,North,Tier 1,25-34,Male,2025-10-01,2
+CUST-01307,Prime/VIP,West,Tier 2,18-24,Female,2022-02-24,46
+CUST-01308,Prime/VIP,East,Tier 3,35-44,Male,2024-04-16,20
+CUST-01309,Regular,Central,Tier 1,45-54,Female,2022-06-04,42
+CUST-01310,Frequent Returner,West,Tier 2,45-54,Female,2025-07-18,5
+CUST-01311,Regular,East,Tier 1,35-44,Female,2023-01-16,35
+CUST-01312,New,North,Tier 3,55+,Male,2025-07-23,5
+CUST-01313,Prime/VIP,East,Tier 3,25-34,Male,2023-05-08,31
+CUST-01314,Regular,North,Tier 1,55+,Female,2023-01-28,35
+CUST-01315,Regular,South,Tier 2,55+,Female,2023-04-08,32
+CUST-01316,Prime/VIP,South,Tier 2,25-34,Female,2023-03-17,33
+CUST-01317,Prime/VIP,South,Tier 2,45-54,Female,2023-05-25,31
+CUST-01318,Regular,South,Tier 2,35-44,Female,2025-06-07,6
+CUST-01319,New,West,Tier 2,35-44,Male,2025-10-30,2
+CUST-01320,New,West,Tier 2,45-54,Female,2025-08-28,4
+CUST-01321,Regular,West,Tier 1,25-34,Female,2021-04-17,56
+CUST-01322,Regular,East,Tier 1,25-34,Female,2021-02-11,58
+CUST-01323,Regular,East,Tier 3,35-44,Male,2024-06-14,18
+CUST-01324,New,North,Tier 1,35-44,Male,2025-07-22,5
+CUST-01325,Regular,West,Tier 2,45-54,Female,2022-12-05,36
+CUST-01326,New,East,Tier 1,45-54,Female,2025-12-04,0
+CUST-01327,Regular,South,Tier 3,35-44,Male,2021-08-29,52
+CUST-01328,Prime/VIP,South,Tier 2,55+,Female,2021-10-07,50
+CUST-01329,Regular,Central,Tier 1,18-24,Male,2021-05-25,55
+CUST-01330,Regular,East,Tier 1,55+,Non-Binary,2022-06-05,42
+CUST-01331,New,South,Tier 1,18-24,Male,2025-09-20,3
+CUST-01332,Regular,East,Tier 3,25-34,Male,2024-02-23,22
+CUST-01333,Prime/VIP,South,Tier 2,18-24,Female,2024-09-06,15
+CUST-01334,Frequent Returner,South,Tier 2,25-34,Female,2021-12-03,48
+CUST-01335,Frequent Returner,South,Tier 2,25-34,Female,2023-08-15,28
+CUST-01336,New,South,Tier 1,18-24,Female,2025-07-19,5
+CUST-01337,Regular,West,Tier 1,35-44,Female,2021-05-27,55
+CUST-01338,Prime/VIP,North,Tier 1,35-44,Female,2023-05-03,31
+CUST-01339,New,West,Tier 1,18-24,Male,2025-09-22,3
+CUST-01340,Regular,South,Tier 2,35-44,Female,2022-02-21,46
+CUST-01341,Regular,West,Tier 3,18-24,Male,2024-12-09,12
+CUST-01342,New,East,Tier 3,18-24,Female,2025-07-24,5
+CUST-01343,Regular,East,Tier 3,18-24,Female,2021-04-13,56
+CUST-01344,Prime/VIP,East,Tier 1,25-34,Female,2021-10-26,50
+CUST-01345,Frequent Returner,Central,Tier 1,35-44,Male,2022-06-13,42
+CUST-01346,Prime/VIP,South,Tier 2,25-34,Male,2025-04-01,8
+CUST-01347,Regular,West,Tier 3,35-44,Male,2021-09-17,51
+CUST-01348,Regular,West,Tier 2,25-34,Female,2023-05-08,31
+CUST-01349,Regular,North,Tier 2,35-44,Female,2023-09-08,27
+CUST-01350,Regular,South,Tier 2,55+,Non-Binary,2021-08-24,52
+CUST-01351,New,South,Tier 2,25-34,Female,2025-10-17,2
+CUST-01352,New,South,Tier 3,18-24,Female,2025-07-25,5
+CUST-01353,Regular,South,Tier 2,18-24,Female,2021-04-13,56
+CUST-01354,Regular,South,Tier 1,25-34,Female,2023-07-03,29
+CUST-01355,New,East,Tier 1,25-34,Female,2025-09-09,3
+CUST-01356,Regular,North,Tier 2,18-24,Female,2022-10-08,38
+CUST-01357,Prime/VIP,West,Tier 1,45-54,Male,2022-04-14,44
+CUST-01358,Regular,South,Tier 3,55+,Male,2022-03-05,45
+CUST-01359,Prime/VIP,West,Tier 2,25-34,Female,2025-11-26,1
+CUST-01360,Regular,North,Tier 2,18-24,Female,2025-10-17,2
+CUST-01361,Prime/VIP,South,Tier 1,18-24,Male,2024-03-29,21
+CUST-01362,Regular,North,Tier 2,25-34,Female,2023-04-26,32
+CUST-01363,Prime/VIP,West,,45-54,Male,2021-10-19,50
+CUST-01364,Regular,South,Tier 1,25-34,Female,2025-08-23,4
+CUST-01365,Regular,Central,Tier 3,18-24,Male,2021-01-03,59
+CUST-01366,Prime/VIP,South,Tier 1,25-34,Male,2021-10-27,50
+CUST-01367,Regular,East,Tier 1,18-24,Female,2024-05-23,19
+CUST-01368,Regular,North,Tier 1,25-34,Male,2021-12-01,48
+CUST-01369,Regular,East,Tier 2,25-34,Male,2021-07-17,53
+CUST-01370,Regular,South,tier-2,35-44,Male,2023-12-24,24
+CUST-01371,Regular,South,Tier 3,25-34,Female,2021-02-17,58
+CUST-01372,Frequent Returner,North,Tier 1,45-54,Female,2022-05-08,43
+CUST-01373,Regular,North,Tier 3,18-24,Female,2024-03-18,21
+CUST-01374,New,North,Tier 2,35-44,Non-Binary,2025-10-06,2
+CUST-01375,Frequent Returner,Central,Tier 1,18-24,Female,2024-10-17,14
+CUST-01376,Regular,South,Tier 1,25-34,Female,2021-06-22,54
+CUST-01377,Prime/VIP,North,Tier 1,45-54,Male,2024-01-25,23
+CUST-01378,New,Central,Tier 3,35-44,Female,2025-11-23,1
+CUST-01379,Prime/VIP,North,Tier 1,18-24,Male,2024-08-28,16
+CUST-01380,Regular,South,Tier 2,25-34,Female,2024-10-06,14
+CUST-01381,Regular,West,Tier 2,35-44,Male,2024-12-21,12
+CUST-01382,Regular,Central,Tier 3,45-54,Female,2022-05-30,43
+CUST-01383,Prime/VIP,West,Tier 2,35-44,Female,2022-03-08,45
+CUST-01384,Frequent Returner,South,Tier 2,18-24,Male,2025-11-21,1
+CUST-01385,Frequent Returner,Central,Tier 1,25-34,Female,2024-08-24,16
+CUST-01386,Regular,North,Tier 3,18-24,Female,2021-12-01,48
+CUST-01387,Prime/VIP,Central,Tier 1,18-24,Female,2021-02-23,58
+CUST-01388,Regular,West,Tier 1,25-34,Male,2022-10-09,38
+CUST-01389,New,Central,Tier 3,35-44,Female,2025-12-01,0
+CUST-01390,Regular,North,Tier 1,18-24,Female,2022-11-16,37
+CUST-01391,Frequent Returner,North,Tier 1,35-44,Female,2025-01-14,11
+CUST-01392,New,West,Tier 2,35-44,Female,2025-11-10,1
+CUST-01393,Regular,East,Tier 1,35-44,Male,2025-12-15,0
+CUST-01394,Regular,East,Tier 1,25-34,Female,2025-05-08,7
+CUST-01395,New,Central,Tier 2,25-34,Male,2025-08-18,4
+CUST-01396,Regular,East,Tier 2,18-24,Male,2025-03-04,9
+CUST-01397,Prime/VIP,South,Tier 2,25-34,Male,2023-03-29,33
+CUST-01398,New,South,Tier 1,25-34,Male,2025-10-08,2
+CUST-01399,Prime/VIP,North,Tier 2,25-34,Female,2022-07-17,41
+CUST-01400,Regular,North,Tier 3,18-24,Non-Binary,2023-01-17,35
+CUST-01401,Regular,North,Tier 1,18-24,Male,2025-11-18,1
+CUST-01402,Regular,West,Tier 1,45-54,Male,2025-02-19,10
+CUST-01403,Frequent Returner,West,Tier 1,35-44,Female,2021-09-25,51
+CUST-01404,Regular,East,Tier 2,25-34,Female,2021-01-01,59
+CUST-01405,Regular,South,,55+,Male,2023-08-24,28
+CUST-01406,Regular,West,Tier 2,25-34,Female,2023-09-01,27
+CUST-01407,Frequent Returner,West,Tier 3,25-34,Male,2024-09-04,15
+CUST-01408,Regular,West,Tier 1,35-44,Female,2022-04-19,44
+CUST-01409,New,East,Tier 2,25-34,Male,2025-10-23,2
+CUST-01410,Prime/VIP,West,Tier 1,25-34,Female,2023-01-24,35
+CUST-01411,New,East,Tier 1,25-34,Female,2025-10-08,2
+CUST-01412,Frequent Returner,South,Tier 2,25-34,Female,2023-02-07,34
+CUST-01413,New,West,Tier 1,35-44,Male,2025-10-30,2
+CUST-01414,Frequent Returner,South,Tier 3,25-34,Male,2022-12-16,36
+CUST-01415,Regular,South,Tier 2,25-34,Male,2023-10-21,26
+CUST-01416,New,South,Tier 1,25-34,Male,2025-08-08,4
+CUST-01417,Prime/VIP,East,Tier 1,25-34,Male,2021-02-03,58
+CUST-01418,Prime/VIP,East,Tier 1,18-24,Male,2023-09-07,27
+CUST-01419,New,West,Tier 3,45-54,Male,2025-10-22,2
+CUST-01420,Frequent Returner,South,Tier 2,35-44,Male,2025-07-08,5
+CUST-01421,Prime/VIP,North,Tier 1,25-34,Male,2021-04-23,56
+CUST-01422,Regular,West,Tier 2,35-44,Female,2024-08-19,16
+CUST-01423,Regular,South,Tier 2,18-24,Male,2025-01-04,11
+CUST-01424,Regular,Central,Tier 2,25-34,Female,2022-10-03,38
+CUST-01425,Regular,North,Tier 1,25-34,Female,2024-09-23,15
+CUST-01426,Regular,East,Tier 1,25-34,Male,2023-06-20,30
+CUST-01427,Regular,East,Tier 1,35-44,Male,2024-04-16,20
+CUST-01428,Regular,West,Tier 1,55+,Female,2022-12-13,36
+CUST-01429,New,North,Tier 2,25-34,Female,2025-10-08,2
+CUST-01430,Regular,Central,Tier 1,25-34,Male,2025-02-21,10
+CUST-01431,Frequent Returner,East,Tier 1,35-44,Female,2022-01-31,47
+CUST-01432,Prime/VIP,East,Tier 1,25-34,Female,2021-12-09,48
+CUST-01433,Regular,East,Tier 1,18-24,Male,2025-06-06,6
+CUST-01434,Regular,North,Tier 3,55+,Male,2025-09-05,3
+CUST-01435,Regular,South,Tier 2,35-44,Male,2024-01-18,23
+CUST-01436,Frequent Returner,South,Tier 1,55+,Male,2023-11-26,25
+CUST-01437,Regular,South,Tier 2,18-24,Female,2022-10-21,38
+CUST-01438,Prime/VIP,East,Tier 1,18-24,Female,2024-01-22,23
+CUST-01439,Frequent Returner,South,Tier 3,25-34,Male,2024-01-17,23
+CUST-01440,Frequent Returner,North,Tier 2,45-54,Male,2023-08-02,28
+CUST-01441,Regular,North,Tier 2,18-24,Female,2024-04-10,20
+CUST-01442,Regular,North,Tier 3,18-24,Female,2023-10-09,26
+CUST-01443,Regular,North,Tier 3,18-24,Female,2025-05-24,7
+CUST-01444,Regular,East,Tier 3,35-44,Female,2024-05-03,19
+CUST-01445,Regular,North,Tier 1,35-44,Female,2022-12-05,36
+CUST-01446,Prime/VIP,West,Tier 1,35-44,Female,2024-04-10,20
+CUST-01447,New,North,Tier 2,18-24,Male,2025-09-22,3
+CUST-01448,Prime/VIP,North,Tier 2,35-44,Female,2022-01-26,47
+CUST-01449,Prime/VIP,West,Tier 2,25-34,Male,2025-02-17,10
+CUST-01450,Regular,South,Tier 2,18-24,Male,2023-11-29,25
+CUST-01451,New,South,Tier 1,25-34,Male,2025-09-06,3
+CUST-01452,Prime/VIP,Central,Tier 1,25-34,Non-Binary,2022-10-10,38
+CUST-01453,New,Central,Tier 2,25-34,Female,2025-11-01,1
+CUST-01454,Frequent Returner,West,Tier 1,55+,Female,2024-03-08,21
+CUST-01455,Regular,North,Tier 2,25-34,Male,2025-05-05,7
+CUST-01456,Regular,East,Tier 2,25-34,Female,2023-09-27,27
+CUST-01457,Regular,Central,Tier 2,35-44,Female,2021-03-19,57
+CUST-01458,Regular,Central,Tier 2,35-44,Female,2021-11-24,49
+CUST-01459,Frequent Returner,North,Tier 2,18-24,Male,2021-06-18,54
+CUST-01460,Regular,South,Tier 2,35-44,Female,2024-09-02,15
+CUST-01461,New,South,Tier 1,25-34,Male,2025-12-18,0
+CUST-01462,Prime/VIP,North,Tier 2,25-34,Female,2023-04-15,32
+CUST-01463,Regular,West,Tier 2,35-44,Male,2024-08-15,16
+CUST-01464,Regular,South,Tier 1,25-34,Female,2023-10-04,26
+CUST-01465,Prime/VIP,South,Tier 2,25-34,Male,2024-09-12,15
+CUST-01466,Prime/VIP,North,Tier 3,18-24,Male,2024-05-12,19
+CUST-01467,Regular,South,Tier 1,25-34,Female,2023-04-12,32
+CUST-01468,Regular,North,tier-2,25-34,Female,2024-04-06,20
+CUST-01469,Prime/VIP,South,Tier 3,45-54,Male,2022-08-05,40
+CUST-01470,Regular,North,Tier 3,25-34,Male,2024-09-28,15
+CUST-01471,Frequent Returner,Central,Tier 1,45-54,Female,2025-07-26,5
+CUST-01472,Regular,North,Tier 2,25-34,Female,2022-01-13,47
+CUST-01473,Regular,East,Tier 3,35-44,Female,2024-05-02,19
+CUST-01474,Regular,North,Tier 2,18-24,Female,2021-07-21,53
+CUST-01475,Prime/VIP,North,Tier 1,25-34,Female,2022-11-20,37
+CUST-01476,Prime/VIP,North,Tier 1,18-24,Female,2024-05-06,19
+CUST-01477,Regular,North,Tier 2,18-24,Female,2022-05-22,43
+CUST-01478,Frequent Returner,North,Tier 1,45-54,Male,2022-03-07,45
+CUST-01479,Regular,South,Tier 1,35-44,Male,2022-12-02,36
+CUST-01480,Regular,East,Tier 1,35-44,Male,2021-07-29,53
+CUST-01481,Regular,North,Tier 2,25-34,Male,2024-02-16,22
+CUST-01482,Regular,South,Tier 2,25-34,Male,2021-08-28,52
+CUST-01483,Prime/VIP,East,Tier 3,35-44,Female,2022-09-01,39
+CUST-01484,Regular,North,,35-44,Male,2022-07-25,41
+CUST-01485,Prime/VIP,South,Tier 3,25-34,Female,2025-11-02,1
+CUST-01486,Regular,North,Tier 3,35-44,Male,2025-12-16,0
+CUST-01487,Frequent Returner,North,Tier 1,25-34,Male,2021-05-25,55
+CUST-01488,Regular,South,Tier 2,55+,Male,2021-10-15,50
+CUST-01489,New,Central,Tier 1,18-24,Female,2025-08-29,4
+CUST-01490,Regular,Central,Tier 3,25-34,Male,2022-06-29,42
+CUST-01491,Regular,Central,Tier 1,45-54,Female,2024-03-21,21
+CUST-01492,New,South,Tier 2,18-24,Female,2025-09-22,3
+CUST-01493,Prime/VIP,North,Tier 3,18-24,Female,2021-10-25,50
+CUST-01494,New,South,Tier 1,25-34,Female,2025-09-06,3
+CUST-01495,Regular,North,Tier 3,25-34,Male,2021-04-06,56
+CUST-01496,Prime/VIP,North,Tier 1,45-54,Female,2022-02-22,46
+CUST-01497,New,North,Tier 1,45-54,Female,2025-09-25,3
+CUST-01498,Prime/VIP,South,Tier 2,25-34,Prefer Not to Say,2025-05-26,7
+CUST-01499,Regular,South,Tier 1,55+,Male,2023-10-08,26
+CUST-01500,Prime/VIP,North,Tier 2,35-44,Female,2021-09-11,51
+CUST-01501,Prime/VIP,West,Tier 3,45-54,Male,2022-03-31,45
+CUST-01502,Frequent Returner,South,Tier 1,25-34,Male,2024-10-21,14
+CUST-01503,Regular,West,Tier 2,25-34,Female,2023-10-22,26
+CUST-01504,Regular,North,Tier 3,18-24,Male,2021-01-24,59
+CUST-01505,New,East,Tier 2,18-24,Male,2025-10-01,2
+CUST-01506,Prime/VIP,North,,35-44,Female,2023-01-13,35
+CUST-01507,New,South,Tier 3,18-24,Male,2025-07-14,5
+CUST-01508,Regular,North,Tier 1,25-34,Female,2022-03-28,45
+CUST-01509,Regular,North,Tier 2,35-44,Male,2025-09-03,3
+CUST-01510,New,East,Tier 2,18-24,Female,2025-12-22,0
+CUST-01511,Regular,South,tier-2,25-34,Female,2021-05-10,55
+CUST-01512,Regular,North,Tier 1,35-44,Prefer Not to Say,2021-01-30,59
+CUST-01513,Prime/VIP,Central,Tier 1,45-54,Male,2022-09-24,39
+CUST-01514,New,North,Tier 2,25-34,Female,2025-12-15,0
+CUST-01515,New,East,Tier 1,55+,Female,2025-07-16,5
+CUST-01516,Regular,East,Tier 2,45-54,Female,2024-06-25,18
+CUST-01517,Regular,North,Tier 2,35-44,Prefer Not to Say,2021-11-13,49
+CUST-01518,Frequent Returner,South,Tier 2,25-34,Female,2021-03-27,57
+CUST-01519,Regular,North,Tier 1,35-44,Female,2024-05-12,19
+CUST-01520,Regular,West,Tier 1,35-44,Male,2025-06-26,6
+CUST-01521,Regular,North,Tier 3,25-34,Female,2021-11-03,49
+CUST-01522,Prime/VIP,North,Tier 1,55+,Female,2022-10-22,38
+CUST-01523,New,South,Tier 1,45-54,Male,2025-07-25,5
+CUST-01524,New,Central,Tier 1,25-34,Female,2025-10-18,2
+CUST-01525,Prime/VIP,West,Tier 1,35-44,Male,2025-04-19,8
+CUST-01526,Regular,Central,Tier 3,25-34,Male,2022-02-16,46
+CUST-01527,Regular,East,Tier 1,35-44,Female,2023-08-30,28
+CUST-01528,Regular,West,Tier 1,35-44,Male,2022-09-11,39
+CUST-01529,Regular,South,Tier 2,18-24,Male,2024-05-03,19
+CUST-01530,Regular,Central,Tier 1,18-24,Male,2021-12-29,48
+CUST-01531,Regular,East,,25-34,Male,2021-06-29,54
+CUST-01532,Regular,South,Tier 3,45-54,Female,2023-07-21,29
+CUST-01533,Prime/VIP,East,Tier 2,25-34,Female,2025-04-29,8
+CUST-01534,Prime/VIP,East,Tier 1,45-54,Male,2024-03-01,21
+CUST-01535,Regular,North,Tier 1,25-34,Female,2024-10-10,14
+CUST-01536,Regular,South,Tier 1,25-34,Female,2023-03-03,33
+CUST-01537,New,South,Tier 1,45-54,Male,2025-09-25,3
+CUST-01538,New,West,Tier 2,25-34,Female,2025-10-12,2
+CUST-01539,New,South,Tier 2,25-34,Male,2025-07-05,5
+CUST-01540,Regular,West,Tier 2,18-24,Male,2024-11-27,13
+CUST-01541,New,South,Tier 3,18-24,Male,2025-10-10,2
+CUST-01542,Regular,West,Tier 1,18-24,Female,2022-07-04,41
+CUST-01543,Regular,North,Tier 3,25-34,Female,2023-12-31,24
+CUST-01544,Regular,Central,Tier 2,35-44,Male,2024-02-11,22
+CUST-01545,Regular,South,Tier 1,25-34,Female,2024-04-08,20
+CUST-01546,Regular,North,Tier 3,18-24,Male,2025-06-18,6
+CUST-01547,Regular,North,Tier 1,25-34,Male,2024-05-28,19
+CUST-01548,New,South,Tier 2,25-34,Female,2025-08-17,4
+CUST-01549,Regular,South,Tier 2,55+,Female,2022-02-09,46
+CUST-01550,Regular,West,Tier 1,25-34,Male,2024-02-06,22
+CUST-01551,Regular,Central,Tier 3,18-24,Female,2025-04-30,8
+CUST-01552,Regular,West,Tier 1,25-34,Male,2025-09-27,3
+CUST-01553,Regular,East,Tier 3,45-54,Male,2024-01-18,23
+CUST-01554,Regular,South,Tier 1,35-44,Female,2023-08-25,28
+CUST-01555,Regular,West,Tier 1,45-54,Male,2025-01-29,11
+CUST-01556,New,West,Tier 1,45-54,Female,2025-10-27,2
+CUST-01557,Frequent Returner,South,Tier 3,35-44,Female,2021-02-20,58
+CUST-01558,Regular,Central,Tier 1,55+,Non-Binary,2022-07-20,41
+CUST-01559,Prime/VIP,South,Tier 3,18-24,Male,2022-09-02,39
+CUST-01560,New,West,Tier 1,45-54,Male,2025-10-24,2
+CUST-01561,Frequent Returner,Central,Tier 1,45-54,Male,2022-06-23,42
+CUST-01562,Prime/VIP,West,Tier 1,45-54,Male,2022-07-22,41
+CUST-01563,New,North,Tier 1,25-34,Female,2025-09-01,3
+CUST-01564,New,East,Tier 3,35-44,Female,2025-10-21,2
+CUST-01565,New,North,tier-1,18-24,Female,2025-12-29,0
+CUST-01566,Regular,West,Tier 2,35-44,Female,2025-12-26,0
+CUST-01567,Regular,South,Tier 2,25-34,Female,2022-06-24,42
+CUST-01568,Regular,West,Tier 2,25-34,Male,2022-03-15,45
+CUST-01569,Regular,Central,Tier 2,35-44,Female,2022-04-28,44
+CUST-01570,Regular,North,Tier 3,25-34,Male,2025-11-11,1
+CUST-01571,Regular,South,Tier 2,18-24,Male,2024-04-26,20
+CUST-01572,Prime/VIP,East,Tier 2,25-34,Prefer Not to Say,2024-04-06,20
+CUST-01573,Prime/VIP,South,Tier 2,35-44,Female,2021-12-12,48
+CUST-01574,New,North,Tier 2,35-44,Male,2025-11-30,1
+CUST-01575,Regular,North,Tier 1,35-44,Male,2021-12-26,48
+CUST-01576,Regular,South,Tier 2,18-24,Female,2025-11-01,1
+CUST-01577,New,East,Tier 1,35-44,Female,2025-07-27,5
+CUST-01578,New,East,Tier 2,35-44,Female,2025-10-26,2
+CUST-01579,Frequent Returner,North,Tier 3,18-24,Male,2025-05-04,7
+CUST-01580,New,South,Tier 3,25-34,Male,2025-12-13,0
+CUST-01581,New,South,Tier 3,25-34,Male,2025-07-15,5
+CUST-01582,Regular,South,Tier 2,25-34,Male,2024-11-01,13
+CUST-01583,Regular,West,Tier 2,18-24,Female,2023-12-14,24
+CUST-01584,Regular,South,tier-1,18-24,Female,2023-08-14,28
+CUST-01585,Prime/VIP,East,Tier 2,18-24,Male,2022-09-03,39
+CUST-01586,Frequent Returner,Central,Tier 1,18-24,Non-Binary,2024-04-10,20
+CUST-01587,Regular,East,Tier 1,25-34,Male,2022-05-03,43
+CUST-01588,Prime/VIP,East,Tier 3,35-44,Female,2021-12-21,48
+CUST-01589,Regular,North,Tier 3,25-34,Female,2022-05-18,43
+CUST-01590,Regular,North,Tier 2,25-34,Female,2021-01-21,59
+CUST-01591,Regular,North,Tier 1,35-44,Female,2025-09-01,3
+CUST-01592,Regular,West,Tier 2,25-34,Female,2022-04-14,44
+CUST-01593,Frequent Returner,West,Tier 1,18-24,Male,2024-12-30,12
+CUST-01594,Regular,North,Tier 3,25-34,Male,2023-03-05,33
+CUST-01595,New,North,Tier 3,25-34,Female,2025-07-05,5
+CUST-01596,Prime/VIP,South,Tier 1,25-34,Female,2022-02-21,46
+CUST-01597,Regular,East,Tier 1,25-34,Female,2025-02-06,10
+CUST-01598,Regular,East,Tier 1,25-34,Female,2023-07-28,29
+CUST-01599,New,West,Tier 1,25-34,Male,2025-10-03,2
+CUST-01600,Regular,Central,Tier 1,55+,Female,2024-04-15,20
+CUST-01601,New,South,Tier 1,25-34,Male,2025-09-09,3
+CUST-01602,Regular,East,Tier 1,25-34,Female,2024-04-11,20
+CUST-01603,Prime/VIP,East,Tier 1,25-34,Female,2023-05-04,31
+CUST-01604,New,South,Tier 1,35-44,Prefer Not to Say,2025-08-18,4
+CUST-01605,Regular,Central,Tier 2,35-44,Female,2025-06-23,6
+CUST-01606,Regular,North,Tier 1,35-44,Female,2025-10-30,2
+CUST-01607,Frequent Returner,West,Tier 3,18-24,Male,2021-06-16,54
+CUST-01608,Regular,West,Tier 1,25-34,Female,2025-06-14,6
+CUST-01609,Regular,Central,Tier 1,35-44,Female,2021-12-19,48
+CUST-01610,Regular,East,Tier 1,25-34,Female,2024-02-06,22
+CUST-01611,Regular,South,Tier 2,55+,Female,2024-04-15,20
+CUST-01612,New,West,Tier 1,25-34,Male,2025-12-20,0
+CUST-01613,New,West,Tier 2,25-34,Female,2025-11-08,1
+CUST-01614,Regular,South,Tier 1,25-34,Male,2025-09-18,3
+CUST-01615,New,West,Tier 3,25-34,Male,2025-09-21,3
+CUST-01616,Regular,South,Tier 1,45-54,Female,2021-11-16,49
+CUST-01617,Regular,East,Tier 1,18-24,Female,2024-01-03,23
+CUST-01618,Prime/VIP,West,Tier 3,25-34,Female,2021-10-04,50
+CUST-01619,Frequent Returner,South,Tier 1,35-44,Female,2023-10-31,26
+CUST-01620,Regular,South,Tier 1,45-54,Female,2022-08-03,40
+CUST-01621,Regular,Central,Tier 3,35-44,Male,2024-10-03,14
+CUST-01622,Prime/VIP,West,Tier 1,55+,Female,2023-11-13,25
+CUST-01623,New,West,Tier 1,45-54,Male,2025-09-24,3
+CUST-01624,Regular,South,Tier 1,25-34,Male,2024-05-28,19
+CUST-01625,Regular,Central,Tier 1,45-54,Male,2023-05-19,31
+CUST-01626,New,North,Tier 3,55+,Female,2025-11-02,1
+CUST-01627,Regular,East,Tier 2,25-34,Female,2023-12-24,24
+CUST-01628,Regular,South,Tier 2,35-44,Non-Binary,2024-11-20,13
+CUST-01629,Regular,West,Tier 1,25-34,Female,2023-06-14,30
+CUST-01630,Regular,Central,Tier 2,35-44,Male,2021-11-16,49
+CUST-01631,Regular,West,Tier 2,18-24,Male,2021-01-15,59
+CUST-01632,New,East,Tier 1,35-44,Male,2025-12-31,0
+CUST-01633,Prime/VIP,South,Tier 3,25-34,Female,2024-11-02,13
+CUST-01634,Prime/VIP,East,Tier 2,25-34,Female,2022-08-11,40
+CUST-01635,Frequent Returner,South,Tier 2,18-24,Male,2025-10-11,2
+CUST-01636,Regular,North,Tier 1,35-44,Male,2022-08-30,40
+CUST-01637,Regular,South,Tier 1,25-34,Male,2023-02-20,34
+CUST-01638,New,West,Tier 2,35-44,Male,2025-07-13,5
+CUST-01639,Regular,West,Tier 2,25-34,Male,2024-01-26,23
+CUST-01640,Prime/VIP,West,Tier 1,18-24,Non-Binary,2021-03-16,57
+CUST-01641,New,South,Tier 1,25-34,Male,2025-09-12,3
+CUST-01642,Regular,East,Tier 3,55+,Female,2021-12-25,48
+CUST-01643,Regular,Mars,tier-1,25-34,Female,2025-05-10,7
+CUST-01644,Regular,South,Tier 1,35-44,Male,2021-02-10,58
+CUST-01645,Regular,South,Tier 2,18-24,Male,2021-05-11,55
+CUST-01646,Regular,North,Tier 1,35-44,Female,2024-11-21,13
+CUST-01647,Regular,North,Tier 1,25-34,Male,2024-02-11,22
+CUST-01648,New,West,Tier 1,25-34,Female,2025-08-18,4
+CUST-01649,New,South,Tier 3,25-34,Female,2025-10-14,2
+CUST-01650,New,South,Tier 1,18-24,Male,2025-10-01,2
+CUST-01651,Regular,North,Tier 2,25-34,Female,2021-09-03,51
+CUST-01652,Regular,East,Tier 3,25-34,Male,2023-12-14,24
+CUST-01653,Regular,South,Tier 2,25-34,Male,2021-07-13,53
+CUST-01654,Regular,South,Tier 2,55+,Male,2025-07-16,5
+CUST-01655,Frequent Returner,East,Tier 2,25-34,Female,2023-01-30,35
+CUST-01656,Regular,North,Tier 1,45-54,Male,2022-04-11,44
+CUST-01657,Regular,Central,Tier 2,25-34,Female,2025-12-02,0
+CUST-01658,New,North,Tier 3,18-24,Male,2025-10-12,2
+CUST-01659,Regular,South,Tier 2,25-34,Female,2024-12-30,12
+CUST-01660,Regular,North,Tier 1,25-34,Prefer Not to Say,2023-07-20,29
+CUST-01661,Regular,East,tier-1,25-34,Male,2024-06-08,18
+CUST-01662,Prime/VIP,South,Tier 3,45-54,Female,2022-04-21,44
+CUST-01663,New,West,Tier 1,35-44,Female,2025-10-15,2
+CUST-01664,Regular,South,Tier 3,25-34,Female,2023-04-04,32
+CUST-01665,New,East,Tier 1,25-34,Male,2025-09-02,3
+CUST-01666,New,North,Tier 2,25-34,Male,2025-07-05,5
+CUST-01667,New,North,Tier 3,35-44,Male,2025-08-14,4
+CUST-01668,Regular,South,Tier 2,18-24,Male,2022-08-05,40
+CUST-01669,Regular,East,Tier 1,18-24,Female,2021-09-13,51
+CUST-01670,New,South,,25-34,Male,2025-09-02,3
+CUST-01671,Regular,Central,Tier 1,18-24,Female,2023-05-17,31
+CUST-01672,Prime/VIP,West,Tier 1,35-44,Male,2022-11-25,37
+CUST-01673,New,Central,Tier 2,18-24,Female,2025-12-29,0
+CUST-01674,Regular,South,Tier 1,18-24,Male,2021-07-26,53
+CUST-01675,New,West,Tier 2,45-54,Female,2025-09-30,3
+CUST-01676,Frequent Returner,East,Tier 1,55+,Female,2025-05-01,7
+CUST-01677,Prime/VIP,East,Tier 1,25-34,Female,2021-02-10,58
+CUST-01678,Regular,Central,Tier 3,25-34,Male,2024-07-03,17
+CUST-01679,New,East,Tier 1,35-44,Male,2025-07-12,5
+CUST-01680,Prime/VIP,West,Tier 1,18-24,Female,2021-03-17,57
+CUST-01681,New,West,Tier 2,25-34,Female,2025-10-21,2
+CUST-01682,New,North,Tier 3,18-24,Female,2025-09-24,3
+CUST-01683,New,West,Tier 2,25-34,Male,2025-11-03,1
+CUST-01684,Regular,South,Tier 3,55+,Non-Binary,2021-06-26,54
+CUST-01685,Regular,Central,Tier 1,35-44,Male,2021-09-17,51
+CUST-01686,Regular,West,,55+,Male,2021-04-23,56
+CUST-01687,Prime/VIP,North,Tier 3,35-44,Female,2025-03-18,9
+CUST-01688,Prime/VIP,North,Tier 3,35-44,Female,2021-04-18,56
+CUST-01689,Prime/VIP,North,Tier 2,35-44,Male,2024-10-17,14
+CUST-01690,Regular,South,Tier 2,35-44,Male,2021-10-14,50
+CUST-01691,New,North,Tier 1,25-34,Female,2025-11-27,1
+CUST-01692,New,West,Tier 1,25-34,Male,2025-08-27,4
+CUST-01693,Regular,East,tier-3,25-34,Female,2024-02-23,22
+CUST-01694,New,West,Tier 3,25-34,Female,2025-11-05,1
+CUST-01695,Prime/VIP,South,Tier 1,25-34,Female,2022-06-29,42
+CUST-01696,Prime/VIP,East,Tier 1,18-24,Male,2024-11-30,13
+CUST-01697,Regular,North,Tier 1,25-34,Male,2022-02-09,46
+CUST-01698,New,West,Tier 1,25-34,Male,2025-09-17,3
+CUST-01699,Frequent Returner,North,Tier 2,25-34,Male,2025-08-05,4
+CUST-01700,Prime/VIP,North,Tier 2,25-34,Male,2024-08-13,16
+CUST-01701,New,North,Tier 1,18-24,Female,2025-09-16,3
+CUST-01702,Frequent Returner,West,,55+,Male,2024-09-09,15
+CUST-01703,Regular,North,Tier 3,25-34,Female,2025-06-01,6
+CUST-01704,Prime/VIP,Mars,Tier 1,25-34,Male,2025-06-11,6
+CUST-01705,Regular,West,Tier 1,18-24,Female,2024-09-10,15
+CUST-01706,Frequent Returner,West,Tier 2,45-54,Female,2024-08-29,16
+CUST-01707,Regular,North,Tier 1,35-44,Male,2024-12-03,12
+CUST-01708,Regular,North,Tier 2,25-34,Female,2024-09-06,15
+CUST-01709,New,South,Tier 2,25-34,Female,2025-08-01,4
+CUST-01710,Regular,North,Tier 1,35-44,Male,2025-01-07,11
+CUST-01711,New,West,Tier 1,55+,Male,2025-07-16,5
+CUST-01712,Regular,South,Tier 3,25-34,Female,2023-10-13,26
+CUST-01713,Frequent Returner,South,Tier 1,18-24,Female,2022-09-12,39
+CUST-01714,New,North,Tier 2,18-24,Female,2025-09-23,3
+CUST-01715,Regular,East,Tier 2,18-24,Male,2022-05-30,43
+CUST-01716,New,North,Tier 3,35-44,Male,2025-12-22,0
+CUST-01717,Regular,West,Tier 2,55+,Female,2023-03-14,33
+CUST-01718,Prime/VIP,North,tier-3,55+,Male,2023-02-04,34
+CUST-01719,Prime/VIP,Central,Tier 2,35-44,Male,2023-01-07,35
+CUST-01720,New,West,Tier 1,18-24,Prefer Not to Say,2025-09-18,3
+CUST-01721,Regular,North,Tier 1,55+,Female,2024-01-13,23
+CUST-01722,Regular,North,Tier 1,25-34,Male,2021-11-05,49
+CUST-01723,Prime/VIP,South,Tier 1,25-34,Male,2025-04-12,8
+CUST-01724,Prime/VIP,North,Tier 1,35-44,Female,2021-02-13,58
+CUST-01725,Regular,North,Tier 1,18-24,Female,2021-04-11,56
+CUST-01726,Regular,West,Tier 1,35-44,Female,2022-07-02,41
+CUST-01727,Regular,East,Tier 1,55+,Female,2023-01-15,35
+CUST-01728,New,North,Tier 1,35-44,Male,2025-07-25,5
+CUST-01729,Regular,East,Tier 2,35-44,Male,2023-08-17,28
+CUST-01730,Regular,North,Tier 2,25-34,Female,2022-11-23,37
+CUST-01731,Frequent Returner,Central,Tier 3,18-24,Male,2025-03-09,9
+CUST-01732,Regular,North,Tier 2,35-44,Female,2022-03-16,45
+CUST-01733,New,West,Tier 3,25-34,Non-Binary,2025-10-07,2
+CUST-01734,Regular,West,Tier 2,45-54,Female,2023-01-07,35
+CUST-01735,New,North,Tier 1,18-24,Male,2025-09-21,3
+CUST-01736,New,North,Tier 3,25-34,Male,2025-08-16,4
+CUST-01737,New,South,Tier 1,25-34,Male,2025-10-13,2
+CUST-01738,Regular,West,Tier 2,35-44,Male,2024-05-14,19
+CUST-01739,Prime/VIP,East,Tier 2,35-44,Female,2023-11-20,25
+CUST-01740,New,East,Tier 1,55+,Male,2025-10-18,2
+CUST-01741,Regular,West,Tier 2,25-34,Male,2024-04-04,20
+CUST-01742,Regular,West,Tier 1,25-34,Female,2021-02-19,58
+CUST-01743,Regular,South,Tier 1,18-24,Prefer Not to Say,2025-05-21,7
+CUST-01744,Frequent Returner,South,Tier 1,25-34,Female,2023-07-23,29
+CUST-01745,Prime/VIP,West,Tier 1,25-34,Female,2024-06-15,18
+CUST-01746,Prime/VIP,South,Tier 1,25-34,Male,2021-03-08,57
+CUST-01747,New,West,Tier 2,25-34,Female,2025-10-06,2
+CUST-01748,Prime/VIP,North,Tier 2,25-34,Female,2024-05-21,19
+CUST-01749,Regular,North,Tier 1,35-44,Female,2022-11-04,37
+CUST-01750,Regular,West,Tier 2,35-44,Male,2025-09-04,3
+CUST-01751,Prime/VIP,South,Tier 1,25-34,Male,2024-04-02,20
+CUST-01752,Regular,North,Tier 1,25-34,Female,2025-07-15,5
+CUST-01753,New,North,Tier 2,35-44,Male,2025-07-31,5
+CUST-01754,New,East,Tier 3,35-44,Male,2025-10-05,2
+CUST-01755,Regular,West,Tier 1,35-44,Male,2025-12-24,0
+CUST-01756,Prime/VIP,North,Tier 1,18-24,Male,2024-09-17,15
+CUST-01757,Regular,North,Tier 2,25-34,Male,2021-12-13,48
+CUST-01758,Frequent Returner,South,Tier 3,45-54,Female,2024-12-18,12
+CUST-01759,New,Central,Tier 1,25-34,Female,2025-11-03,1
+CUST-01760,New,South,Tier 1,25-34,Male,2025-09-15,3
+CUST-01761,Regular,Central,Tier 1,55+,Female,2021-11-13,49
+CUST-01762,Regular,West,Tier 2,18-24,Female,2022-04-19,44
+CUST-01763,Regular,South,Tier 3,35-44,Female,2022-09-27,39
+CUST-01764,Regular,West,Tier 2,45-54,Female,2023-04-03,32
+CUST-01765,Regular,West,Tier 1,18-24,Male,2024-02-27,22
+CUST-01766,Regular,East,Tier 2,35-44,Female,2022-02-09,46
+CUST-01767,Frequent Returner,South,Tier 3,25-34,Male,2024-07-11,17
+CUST-01768,Regular,West,tier-2,45-54,Male,2021-02-14,58
+CUST-01769,Regular,West,Tier 3,45-54,Female,2022-08-28,40
+CUST-01770,New,West,Tier 1,45-54,Female,2025-08-29,4
+CUST-01771,Prime/VIP,Central,Tier 1,18-24,Female,2022-04-29,44
+CUST-01772,New,South,Tier 2,35-44,Male,2025-07-20,5
+CUST-01773,Prime/VIP,West,Tier 2,45-54,Female,2024-01-12,23
+CUST-01774,New,West,Tier 3,35-44,Male,2025-07-24,5
+CUST-01775,Prime/VIP,North,Tier 2,35-44,Female,2025-10-26,2
+CUST-01776,Prime/VIP,North,Tier 1,18-24,Female,2025-03-26,9
+CUST-01777,Prime/VIP,South,Tier 1,45-54,Female,2025-11-08,1
+CUST-01778,Regular,West,Tier 2,18-24,Female,2023-06-24,30
+CUST-01779,Regular,South,Tier 1,25-34,Female,2022-09-19,39
+CUST-01780,Regular,West,Tier 2,45-54,Male,2025-12-21,0
+CUST-01781,Regular,North,Tier 1,55+,Female,2024-08-22,16
+CUST-01782,New,South,Tier 1,55+,Male,2025-08-13,4
+CUST-01783,Regular,East,Tier 2,25-34,Male,2021-11-30,49
+CUST-01784,Regular,North,,18-24,Male,2025-05-06,7
+CUST-01785,Regular,West,Tier 2,25-34,Male,2023-08-22,28
+CUST-01786,New,North,Tier 2,18-24,Female,2025-08-15,4
+CUST-01787,Regular,Central,tier-1,45-54,Male,2025-02-14,10
+CUST-01788,Prime/VIP,North,Tier 2,25-34,Female,2021-07-13,53
+CUST-01789,New,Central,Tier 2,25-34,Male,2025-10-12,2
+CUST-01790,Regular,East,Tier 3,18-24,Female,2021-04-29,56
+CUST-01791,New,North,Tier 1,25-34,Male,2025-10-31,2
+CUST-01792,Regular,North,Tier 1,45-54,Male,2025-07-29,5
+CUST-01793,Regular,North,Tier 2,35-44,Male,2021-02-24,58
+CUST-01794,Prime/VIP,East,Tier 2,18-24,Female,2021-09-10,51
+CUST-01795,New,West,Tier 2,18-24,Male,2025-09-21,3
+CUST-01796,Regular,South,Tier 2,25-34,Male,2022-12-15,36
+CUST-01797,Prime/VIP,South,Tier 2,18-24,Male,2021-07-07,53
+CUST-01798,Regular,East,Tier 1,45-54,Female,2024-01-19,23
+CUST-01799,Prime/VIP,East,Tier 2,35-44,Female,2025-07-11,5
+CUST-01800,Prime/VIP,West,Tier 1,18-24,Female,2022-01-22,47
+CUST-01801,Prime/VIP,South,Tier 1,35-44,Male,2021-01-06,59
+CUST-01802,Prime/VIP,West,Tier 2,25-34,Female,2022-02-16,46
+CUST-01803,Regular,Central,Tier 2,25-34,Male,2021-12-03,48
+CUST-01804,Prime/VIP,South,Tier 1,25-34,Male,2023-05-01,31
+CUST-01805,Prime/VIP,North,Tier 3,18-24,Male,2021-07-15,53
+CUST-01806,Prime/VIP,North,Tier 2,25-34,Male,2022-10-21,38
+CUST-01807,Regular,East,Tier 2,45-54,Male,2021-08-06,52
+CUST-01808,Regular,South,Tier 3,45-54,Male,2024-05-19,19
+CUST-01809,Regular,Central,Tier 1,25-34,Female,2023-05-07,31
+CUST-01810,Regular,East,Tier 2,35-44,Male,2021-05-18,55
+CUST-01811,Regular,East,Tier 1,25-34,Non-Binary,2021-03-21,57
+CUST-01812,Regular,West,Tier 1,25-34,Female,2023-06-11,30
+CUST-01813,New,North,Tier 1,25-34,Male,2025-08-26,4
+CUST-01814,Regular,West,Tier 1,25-34,Prefer Not to Say,2021-11-15,49
+CUST-01815,New,North,Tier 2,18-24,Male,2025-09-29,3
+CUST-01816,Prime/VIP,East,Tier 1,55+,Male,2024-01-13,23
+CUST-01817,New,Central,Tier 2,45-54,Male,2025-11-24,1
+CUST-01818,Regular,West,Tier 1,25-34,Female,2021-08-01,52
+CUST-01819,Regular,West,Tier 1,35-44,Female,2022-12-16,36
+CUST-01820,Prime/VIP,South,Tier 3,18-24,Female,2021-12-27,48
+CUST-01821,New,West,Tier 2,35-44,Male,2025-12-29,0
+CUST-01822,Regular,East,Tier 3,25-34,Female,2025-01-07,11
+CUST-01823,Prime/VIP,East,Tier 2,18-24,Male,2022-07-24,41
+CUST-01824,Prime/VIP,North,Tier 1,35-44,Male,2022-03-06,45
+CUST-01825,New,North,Tier 2,25-34,Male,2025-12-21,0
+CUST-01826,Regular,East,Tier 2,25-34,Female,2024-09-07,15
+CUST-01827,Prime/VIP,North,Tier 1,25-34,Female,2025-08-03,4
+CUST-01828,Regular,West,Tier 3,18-24,Female,2022-05-14,43
+CUST-01829,New,West,Tier 2,18-24,Female,2025-10-16,2
+CUST-01830,Regular,Central,tier-2,35-44,Female,2022-03-05,45
+CUST-01831,Regular,North,Tier 2,35-44,Female,2025-08-01,4
+CUST-01832,Frequent Returner,Central,Tier 2,18-24,Female,2022-06-30,42
+CUST-01833,Regular,North,Tier 1,25-34,Male,2021-06-25,54
+CUST-01834,Regular,South,Tier 3,35-44,Female,2025-05-27,7
+CUST-01835,Regular,West,Tier 1,35-44,Female,2025-09-22,3
+CUST-01836,Regular,North,Tier 1,35-44,Male,2022-12-26,36
+CUST-01837,Regular,North,Tier 1,25-34,Male,2025-07-14,5
+CUST-01838,Regular,North,Tier 2,25-34,Male,2022-03-21,45
+CUST-01839,New,East,Tier 3,25-34,Male,2025-08-11,4
+CUST-01840,New,West,Tier 3,25-34,Female,2025-08-11,4
+CUST-01841,Regular,North,Tier 2,18-24,Male,2024-01-01,23
+CUST-01842,Prime/VIP,North,Tier 3,18-24,Male,2022-12-05,36
+CUST-01843,Regular,East,Tier 2,45-54,Male,2024-12-30,12
+CUST-01844,Frequent Returner,North,Tier 1,18-24,Male,2024-12-13,12
+CUST-01845,Regular,West,Tier 2,35-44,Female,2021-08-09,52
+CUST-01846,Prime/VIP,Central,Tier 1,25-34,Male,2025-12-13,0
+CUST-01847,Regular,West,Tier 1,25-34,Male,2021-10-18,50
+CUST-01848,Prime/VIP,West,Tier 1,45-54,Male,2023-08-19,28
+CUST-01849,Regular,East,Tier 1,35-44,Female,2023-02-12,34
+CUST-01850,New,West,Tier 3,18-24,Female,2025-08-08,4
+CUST-01851,Regular,North,Tier 3,35-44,Female,2021-08-23,52
+CUST-01852,New,North,Tier 1,25-34,Female,2025-08-26,4
+CUST-01853,Prime/VIP,East,Tier 2,25-34,Female,2021-02-25,58
+CUST-01854,New,North,Tier 1,35-44,Male,2025-12-27,0
+CUST-01855,New,West,Tier 1,35-44,Female,2025-07-25,5
+CUST-01856,Frequent Returner,West,Tier 1,25-34,Female,2023-06-01,30
+CUST-01857,Regular,Central,Tier 1,55+,Female,2022-01-30,47
+CUST-01858,Regular,South,Tier 1,35-44,Male,2021-11-21,49
+CUST-01859,Regular,South,Tier 1,35-44,Male,2022-12-14,36
+CUST-01860,Regular,West,Tier 1,18-24,Male,2025-11-04,1
+CUST-01861,Prime/VIP,North,Tier 1,25-34,Male,2023-05-23,31
+CUST-01862,Frequent Returner,East,Tier 3,25-34,Prefer Not to Say,2025-10-20,2
+CUST-01863,Frequent Returner,East,Tier 1,35-44,Male,2025-02-18,10
+CUST-01864,Prime/VIP,Central,Tier 1,25-34,Male,2023-03-07,33
+CUST-01865,Prime/VIP,West,Tier 2,35-44,Female,2025-07-03,5
+CUST-01866,New,North,Tier 1,25-34,Male,2025-07-14,5
+CUST-01867,Frequent Returner,South,Tier 2,35-44,Female,2023-07-05,29
+CUST-01868,Regular,East,Tier 1,35-44,Male,2024-05-26,19
+CUST-01869,Prime/VIP,North,Tier 2,35-44,Female,2023-12-12,24
+CUST-01870,New,South,Tier 2,35-44,Female,2025-08-01,4
+CUST-01871,Regular,South,Tier 2,45-54,Female,2021-10-25,50
+CUST-01872,Regular,North,Tier 2,18-24,Male,2023-06-29,30
+CUST-01873,Frequent Returner,East,Tier 1,35-44,Male,2024-04-28,20
+CUST-01874,Frequent Returner,North,Tier 1,55+,Female,2022-08-27,40
+CUST-01875,New,East,Tier 1,25-34,Male,2025-10-12,2
+CUST-01876,New,North,Tier 2,18-24,Female,2025-11-23,1
+CUST-01877,Regular,West,Tier 1,55+,Male,2022-07-04,41
+CUST-01878,Regular,North,Tier 1,18-24,Female,2022-08-20,40
+CUST-01879,Prime/VIP,West,Tier 2,25-34,Female,2024-05-19,19
+CUST-01880,Prime/VIP,North,Tier 1,18-24,Male,2021-08-04,52
+CUST-01881,Prime/VIP,East,Tier 1,25-34,Male,2021-09-18,51
+CUST-01882,Prime/VIP,South,Tier 2,25-34,Male,2024-11-21,13
+CUST-01883,Regular,North,Tier 1,25-34,Male,2022-01-14,47
+CUST-01884,New,South,Tier 3,45-54,Male,2025-07-22,5
+CUST-01885,Regular,West,Tier 3,25-34,Female,2022-04-27,44
+CUST-01886,Regular,Central,Tier 3,25-34,Female,2022-12-28,36
+CUST-01887,Regular,South,Tier 1,45-54,Non-Binary,2021-03-02,57
+CUST-01888,Regular,North,Tier 1,35-44,Female,2025-03-04,9
+CUST-01889,New,West,Tier 2,25-34,Male,2025-11-28,1
+CUST-01890,Regular,East,Tier 2,18-24,Female,2023-01-08,35
+CUST-01891,Regular,North,Tier 2,35-44,Male,2022-01-04,47
+CUST-01892,New,West,Tier 1,45-54,Female,2025-08-12,4
+CUST-01893,Prime/VIP,East,Tier 1,25-34,Male,2021-03-24,57
+CUST-01894,Regular,East,Tier 1,18-24,Male,2025-09-27,3
+CUST-01895,Regular,South,Tier 1,35-44,Female,2025-09-07,3
+CUST-01896,Regular,South,Tier 1,35-44,Female,2021-08-19,52
+CUST-01897,Prime/VIP,North,Tier 3,25-34,Female,2021-12-27,48
+CUST-01898,Regular,West,Tier 1,45-54,Female,2025-06-03,6
+CUST-01899,Regular,North,,35-44,Female,2023-01-28,35
+CUST-01900,Regular,West,Tier 3,35-44,Male,2021-04-24,56
+CUST-01901,Prime/VIP,West,Tier 1,35-44,Female,2021-09-05,51
+CUST-01902,Regular,West,Tier 2,35-44,Female,2023-01-25,35
+CUST-01903,New,North,Tier 2,25-34,Female,2025-07-11,5
+CUST-01904,Regular,South,Tier 1,25-34,Female,2024-02-27,22
+CUST-01905,Prime/VIP,South,Tier 2,35-44,Female,2021-10-07,50
+CUST-01906,Regular,East,Tier 3,35-44,Male,2022-11-07,37
+CUST-01907,Regular,Central,Tier 2,25-34,Male,2022-04-22,44
+CUST-01908,Regular,South,Tier 3,18-24,Male,2023-09-03,27
+CUST-01909,New,West,Tier 3,35-44,Female,2025-07-22,5
+CUST-01910,New,Mars,Tier 1,35-44,Male,2025-09-29,3
+CUST-01911,Regular,South,Tier 2,25-34,Male,2025-01-27,11
+CUST-01912,Regular,North,Tier 2,25-34,Male,2023-11-05,25
+CUST-01913,New,West,Tier 2,25-34,Male,2025-08-03,4
+CUST-01914,Prime/VIP,North,Tier 2,55+,Female,2021-09-03,51
+CUST-01915,Regular,North,Tier 2,45-54,Prefer Not to Say,2021-05-10,55
+CUST-01916,Regular,West,Tier 3,25-34,Male,2024-12-23,12
+CUST-01917,Prime/VIP,East,Tier 1,25-34,Male,2025-11-03,1
+CUST-01918,Prime/VIP,North,Tier 2,35-44,Male,2023-12-02,24
+CUST-01919,Prime/VIP,North,Tier 1,25-34,Prefer Not to Say,2021-03-13,57
+CUST-01920,Frequent Returner,East,Tier 2,55+,Female,2023-05-30,31
+CUST-01921,Regular,South,Tier 2,18-24,Male,2022-05-27,43
+CUST-01922,Regular,North,Tier 2,18-24,Male,2021-04-10,56
+CUST-01923,Regular,East,Tier 1,25-34,Male,2021-09-17,51
+CUST-01924,Regular,North,Tier 2,18-24,Male,2023-07-02,29
+CUST-01925,Regular,East,Tier 1,35-44,Female,2023-02-19,34
+CUST-01926,Regular,South,Tier 1,35-44,Female,2023-10-26,26
+CUST-01927,Regular,North,Tier 1,18-24,Female,2024-06-19,18
+CUST-01928,Prime/VIP,North,Tier 3,25-34,Male,2022-04-30,44
+CUST-01929,Regular,North,Tier 1,35-44,Male,2022-06-07,42
+CUST-01930,Regular,North,Tier 3,45-54,Male,2024-05-21,19
+CUST-01931,Prime/VIP,South,Tier 1,25-34,Male,2021-12-26,48
+CUST-01932,Prime/VIP,Mars,Tier 2,18-24,Male,2021-05-21,55
+CUST-01933,New,West,Tier 2,25-34,Female,2025-08-04,4
+CUST-01934,New,South,Tier 2,25-34,Male,2025-07-09,5
+CUST-01935,Prime/VIP,East,Tier 2,35-44,Male,2021-08-09,52
+CUST-01936,Regular,East,Tier 2,25-34,Male,2024-09-08,15
+CUST-01937,Regular,West,Tier 3,25-34,Male,2023-08-29,28
+CUST-01938,Prime/VIP,North,Tier 2,35-44,Prefer Not to Say,2021-09-26,51
+CUST-01939,Regular,South,Tier 1,25-34,Female,2025-04-02,8
+CUST-01940,Regular,South,Tier 1,18-24,Male,2022-03-25,45
+CUST-01941,Regular,North,Tier 2,25-34,Male,2024-05-18,19
+CUST-01942,Regular,South,Tier 2,55+,Female,2024-04-02,20
+CUST-01943,Regular,West,Tier 2,35-44,Female,2025-02-23,10
+CUST-01944,Regular,Central,Tier 2,25-34,Female,2024-08-23,16
+CUST-01945,New,North,Tier 1,35-44,Female,2025-10-28,2
+CUST-01946,New,South,Tier 2,25-34,Male,2025-09-09,3
+CUST-01947,Regular,South,Tier 2,25-34,Female,2025-09-09,3
+CUST-01948,New,South,Tier 2,25-34,Female,2025-08-06,4
+CUST-01949,Regular,East,Tier 2,25-34,Male,2022-04-08,44
+CUST-01950,New,North,Tier 3,25-34,Female,2025-11-21,1
+CUST-01951,Frequent Returner,West,Tier 2,55+,Male,2022-06-11,42
+CUST-01952,Regular,Central,Tier 3,25-34,Female,2023-12-18,24
+CUST-01953,New,East,Tier 1,35-44,Female,2025-11-21,1
+CUST-01954,Frequent Returner,West,Tier 2,35-44,Prefer Not to Say,2023-04-09,32
+CUST-01955,New,East,tier-2,25-34,Male,2025-10-22,2
+CUST-01956,Frequent Returner,South,Tier 2,18-24,Male,2024-03-26,21
+CUST-01957,Prime/VIP,North,Tier 1,18-24,Male,2023-08-07,28
+CUST-01958,Regular,East,Tier 2,18-24,Female,2024-10-11,14
+CUST-01959,New,North,Tier 1,25-34,Male,2025-10-28,2
+CUST-01960,Prime/VIP,West,Tier 3,55+,Female,2025-09-29,3
+CUST-01961,Prime/VIP,South,Tier 1,45-54,Male,2022-12-17,36
+CUST-01962,Regular,South,Tier 1,18-24,Female,2022-10-01,38
+CUST-01963,Prime/VIP,South,Tier 2,25-34,Male,2023-09-28,27
+CUST-01964,Regular,Central,Tier 1,18-24,Female,2021-10-25,50
+CUST-01965,New,North,Tier 1,55+,Female,2025-08-18,4
+CUST-01966,Regular,North,Tier 2,25-34,Female,2022-04-27,44
+CUST-01967,Prime/VIP,North,Tier 2,18-24,Male,2025-08-20,4
+CUST-01968,New,East,Tier 1,35-44,Female,2025-07-16,5
+CUST-01969,Regular,Central,Tier 2,25-34,Male,2025-04-27,8
+CUST-01970,Prime/VIP,North,Tier 2,25-34,Female,2022-12-21,36
+CUST-01971,Regular,Central,Tier 2,35-44,Male,2024-01-14,23
+CUST-01972,Frequent Returner,South,Tier 1,18-24,Female,2025-05-12,7
+CUST-01973,New,East,Tier 1,18-24,Male,2025-12-03,0
+CUST-01974,Regular,North,,18-24,Female,2022-09-26,39
+CUST-01975,Regular,South,Tier 2,25-34,Female,2025-09-27,3
+CUST-01976,Regular,East,Tier 1,55+,Female,2021-09-29,51
+CUST-01977,Regular,East,Tier 3,25-34,Female,2021-07-07,53
+CUST-01978,Frequent Returner,North,Tier 1,35-44,Female,2023-08-12,28
+CUST-01979,New,West,Tier 2,25-34,Female,2025-11-03,1
+CUST-01980,Regular,Central,Tier 2,35-44,Male,2025-12-16,0
+CUST-01981,New,South,Tier 3,55+,Male,2025-07-17,5
+CUST-01982,Regular,East,Tier 3,25-34,Female,2021-12-10,48
+CUST-01983,New,West,Tier 1,55+,Female,2025-09-15,3
+CUST-01984,Regular,North,Tier 2,35-44,Female,2024-11-20,13
+CUST-01985,Prime/VIP,West,Tier 1,35-44,Female,2023-08-09,28
+CUST-01986,New,South,Tier 2,25-34,Female,2025-11-25,1
+CUST-01987,Regular,West,Tier 2,35-44,Female,2025-11-01,1
+CUST-01988,Prime/VIP,North,Tier 1,25-34,Female,2023-01-03,35
+CUST-01989,Frequent Returner,South,Tier 1,55+,Male,2022-04-09,44
+CUST-01990,Regular,East,Tier 1,45-54,Male,2024-02-05,22
+CUST-01991,Regular,East,Tier 1,25-34,Male,2024-03-04,21
+CUST-01992,Prime/VIP,West,Tier 1,55+,Female,2023-03-01,33
+CUST-01993,Regular,Central,Tier 3,45-54,Male,2022-06-30,42
+CUST-01994,Regular,North,Tier 2,25-34,Female,2022-04-24,44
+CUST-01995,Regular,South,Tier 2,18-24,Female,2023-08-10,28
+CUST-01996,New,South,Tier 3,18-24,Male,2025-09-14,3
+CUST-01997,Regular,South,Tier 2,18-24,Female,2023-04-15,32
+CUST-01998,Regular,South,Tier 1,18-24,Female,2021-06-23,54
+CUST-01999,New,West,Tier 3,55+,Male,2025-07-27,5
+CUST-02000,Prime/VIP,West,Tier 2,18-24,Male,2024-07-14,17
+CUST-02001,New,North,Tier 2,35-44,Male,2025-10-25,2
+CUST-02002,Regular,South,Tier 3,35-44,Female,2025-02-22,10
+CUST-02003,Frequent Returner,East,Tier 2,35-44,Female,2024-02-04,22
+CUST-02004,Prime/VIP,South,Tier 2,18-24,Prefer Not to Say,2022-07-16,41
+CUST-02005,Regular,North,Tier 3,25-34,Female,2024-04-08,20
+CUST-02006,New,South,Tier 1,35-44,Female,2025-10-05,2
+CUST-02007,Regular,South,Tier 3,25-34,Female,2025-08-13,4
+CUST-02008,Regular,North,Tier 1,18-24,Male,2022-02-28,46
+CUST-02009,Regular,West,Tier 1,35-44,Male,2021-02-16,58
+CUST-02010,Prime/VIP,South,Tier 2,18-24,Female,2021-08-21,52
+CUST-02011,Regular,East,Tier 1,25-34,Male,2021-11-16,49
+CUST-02012,Regular,East,Tier 3,25-34,Female,2024-04-26,20
+CUST-02013,Regular,West,Tier 1,25-34,Male,2021-09-25,51
+CUST-02014,Regular,North,Tier 2,35-44,Female,2021-09-02,51
+CUST-02015,Regular,North,Tier 1,18-24,Female,2022-12-26,36
+CUST-02016,Prime/VIP,South,Tier 3,45-54,Female,2024-11-28,13
+CUST-02017,Regular,South,Tier 1,45-54,Prefer Not to Say,2023-02-14,34
+CUST-02018,Regular,South,Tier 1,25-34,Male,2022-05-11,43
+CUST-02019,Prime/VIP,West,Tier 1,25-34,Male,2022-06-04,42
+CUST-02020,Regular,North,Tier 2,18-24,Female,2025-02-02,10
+CUST-02021,Prime/VIP,North,Tier 3,45-54,Female,2023-03-02,33
+CUST-02022,Regular,South,tier-3,35-44,Female,2022-11-04,37
+CUST-02023,Regular,West,Tier 1,18-24,Female,2024-11-12,13
+CUST-02024,Regular,West,Tier 2,25-34,Female,2022-11-05,37
+CUST-02025,Regular,West,Tier 1,18-24,Male,2022-10-14,38
+CUST-02026,Regular,East,Tier 2,25-34,Male,2024-10-01,14
+CUST-02027,New,West,Tier 2,25-34,Male,2025-09-12,3
+CUST-02028,Regular,West,Tier 1,18-24,Female,2023-07-21,29
+CUST-02029,Prime/VIP,North,Tier 2,35-44,Female,2024-04-27,20
+CUST-02030,Prime/VIP,East,Tier 3,25-34,Male,2022-01-02,47
+CUST-02031,Regular,West,Tier 1,25-34,Female,2021-08-23,52
+CUST-02032,Prime/VIP,South,Tier 1,35-44,Male,2025-04-01,8
+CUST-02033,Regular,East,Tier 1,55+,Male,2022-06-27,42
+CUST-02034,Regular,South,Tier 1,25-34,Female,2022-09-13,39
+CUST-02035,Regular,South,Tier 1,45-54,Female,2023-12-13,24
+CUST-02036,New,North,Tier 2,25-34,Male,2025-08-02,4
+CUST-02037,Frequent Returner,West,Tier 1,45-54,Male,2021-03-25,57
+CUST-02038,Regular,West,Tier 2,25-34,Male,2023-01-30,35
+CUST-02039,Prime/VIP,North,Tier 3,35-44,Male,2025-11-03,1
+CUST-02040,New,South,Tier 3,18-24,Male,2025-09-21,3
+CUST-02041,Regular,North,Tier 2,55+,Female,2023-11-22,25
+CUST-02042,New,North,Tier 1,55+,Male,2025-07-12,5
+CUST-02043,Prime/VIP,Central,Tier 1,25-34,Male,2025-04-21,8
+CUST-02044,New,South,Tier 1,25-34,Female,2025-08-18,4
+CUST-02045,Frequent Returner,South,Tier 3,25-34,Female,2021-02-14,58
+CUST-02046,Regular,South,Tier 3,25-34,Male,2023-09-16,27
+CUST-02047,Regular,Central,Tier 1,35-44,Male,2023-09-25,27
+CUST-02048,Prime/VIP,North,Tier 1,35-44,Female,2022-02-13,46
+CUST-02049,Regular,West,Tier 2,25-34,Male,2025-11-15,1
+CUST-02050,Regular,South,Tier 1,18-24,Male,2022-04-23,44
+CUST-02051,Frequent Returner,North,Tier 3,45-54,Male,2025-03-02,9
+CUST-02052,Regular,West,Tier 1,18-24,Female,2021-07-04,53
+CUST-02053,Regular,North,Tier 1,35-44,Female,2024-01-04,23
+CUST-02054,New,West,Tier 1,18-24,Female,2025-10-17,2
+CUST-02055,Regular,North,Tier 1,18-24,Male,2023-07-10,29
+CUST-02056,Regular,West,Tier 1,18-24,Male,2021-07-13,53
+CUST-02057,Frequent Returner,West,Tier 3,25-34,Female,2021-08-15,52
+CUST-02058,Regular,West,Tier 1,35-44,Male,2024-01-11,23
+CUST-02059,Regular,North,Tier 2,25-34,Female,2025-04-24,8
+CUST-02060,Regular,West,Tier 1,35-44,Male,2023-12-26,24
+CUST-02061,Frequent Returner,Central,Tier 1,35-44,Female,2021-07-04,53
+CUST-02062,Regular,North,Tier 1,18-24,Male,2024-12-04,12
+CUST-02063,Prime/VIP,South,Tier 1,18-24,Male,2023-04-19,32
+CUST-02064,Regular,West,Tier 1,35-44,Male,2021-05-17,55
+CUST-02065,Regular,North,Tier 1,35-44,Female,2022-11-03,37
+CUST-02066,Frequent Returner,West,Tier 3,25-34,Female,2022-01-06,47
+CUST-02067,Prime/VIP,West,Tier 2,25-34,Female,2025-12-06,0
+CUST-02068,Frequent Returner,North,Tier 3,35-44,Non-Binary,2025-07-18,5
+CUST-02069,Regular,East,Tier 1,18-24,Female,2021-07-13,53
+CUST-02070,Prime/VIP,East,Tier 2,35-44,Male,2023-11-11,25
+CUST-02071,New,South,Tier 2,18-24,Male,2025-10-05,2
+CUST-02072,Regular,West,Tier 1,35-44,Female,2023-04-16,32
+CUST-02073,Regular,North,Tier 1,25-34,Female,2021-10-12,50
+CUST-02074,New,South,Tier 2,35-44,Female,2025-08-28,4
+CUST-02075,Regular,West,Tier 2,18-24,Male,2021-05-12,55
+CUST-02076,Prime/VIP,North,Tier 2,25-34,Prefer Not to Say,2025-07-06,5
+CUST-02077,Frequent Returner,West,tier-1,18-24,Female,2022-02-26,46
+CUST-02078,Regular,North,Tier 3,35-44,Prefer Not to Say,2022-04-25,44
+CUST-02079,Regular,South,Tier 1,18-24,Female,2025-06-05,6
+CUST-02080,Regular,North,Tier 3,18-24,Female,2025-07-04,5
+CUST-02081,Regular,West,Tier 3,35-44,Male,2021-06-25,54
+CUST-02082,Regular,West,Tier 3,18-24,Male,2021-07-18,53
+CUST-02083,Prime/VIP,West,Tier 2,25-34,Female,2025-04-07,8
+CUST-02084,Regular,Central,Tier 1,35-44,Male,2025-11-20,1
+CUST-02085,Prime/VIP,West,Tier 2,35-44,Male,2023-06-11,30
+CUST-02086,Regular,West,Tier 2,45-54,Male,2021-10-28,50
+CUST-02087,Regular,South,Tier 2,25-34,Male,2021-10-06,50
+CUST-02088,Regular,Central,Tier 1,25-34,Female,2022-05-01,43
+CUST-02089,Prime/VIP,East,Tier 1,35-44,Female,2024-06-04,18
+CUST-02090,Regular,West,Tier 1,18-24,Male,2021-06-26,54
+CUST-02091,Regular,North,Tier 2,35-44,Male,2024-03-16,21
+CUST-02092,New,South,Tier 2,18-24,Female,2025-12-19,0
+CUST-02093,Prime/VIP,West,Tier 3,45-54,Female,2021-09-20,51
+CUST-02094,Regular,North,Tier 2,35-44,Female,2025-12-02,0
+CUST-02095,New,North,Tier 2,25-34,Male,2025-11-21,1
+CUST-02096,Regular,Central,Tier 1,25-34,Female,2022-06-26,42
+CUST-02097,Regular,South,Tier 2,18-24,Female,2021-07-24,53
+CUST-02098,Regular,North,Tier 1,25-34,Female,2022-08-18,40
+CUST-02099,Regular,South,Tier 1,35-44,Male,2022-04-17,44
+CUST-02100,Regular,South,Tier 1,25-34,Male,2022-05-25,43
+CUST-02101,New,East,Tier 1,25-34,Female,2025-11-19,1
+CUST-02102,Regular,Central,Tier 1,18-24,Female,2021-10-10,50
+CUST-02103,New,Central,Tier 2,35-44,Female,2025-08-09,4
+CUST-02104,Frequent Returner,East,Tier 1,25-34,Male,2024-12-08,12
+CUST-02105,Prime/VIP,West,Tier 1,18-24,Male,2021-04-15,56
+CUST-02106,Prime/VIP,South,Tier 1,55+,Male,2021-04-21,56
+CUST-02107,Prime/VIP,West,Tier 2,25-34,Male,2022-07-05,41
+CUST-02108,Frequent Returner,North,Tier 2,25-34,Female,2025-11-02,1
+CUST-02109,Regular,North,Tier 1,55+,Female,2025-03-12,9
+CUST-02110,Regular,Central,Tier 1,25-34,Female,2025-08-20,4
+CUST-02111,Prime/VIP,West,Tier 3,55+,Female,2025-04-26,8
+CUST-02112,Prime/VIP,South,Tier 2,35-44,Female,2021-08-05,52
+CUST-02113,Regular,West,tier-2,35-44,Male,2023-01-02,35
+CUST-02114,Prime/VIP,South,Tier 2,25-34,Female,2023-08-25,28
+CUST-02115,Regular,South,Tier 3,18-24,Male,2021-11-01,49
+CUST-02116,New,South,Tier 3,25-34,Female,2025-08-05,4
+CUST-02117,Regular,North,Tier 1,18-24,Female,2024-01-06,23
+CUST-02118,Regular,East,Tier 2,18-24,Male,2025-04-06,8
+CUST-02119,Regular,South,Tier 1,25-34,Female,2022-04-18,44
+CUST-02120,Regular,East,Tier 2,35-44,Female,2024-07-29,17
+CUST-02121,Regular,North,Tier 1,18-24,Female,2021-07-13,53
+CUST-02122,Regular,Central,Tier 1,35-44,Male,2021-02-10,58
+CUST-02123,Regular,East,Tier 3,55+,Female,2024-03-15,21
+CUST-02124,Regular,West,Tier 3,35-44,Male,2021-05-05,55
+CUST-02125,Regular,North,Tier 1,35-44,Prefer Not to Say,2022-05-20,43
+CUST-02126,Regular,East,Tier 3,35-44,Male,2024-12-20,12
+CUST-02127,Regular,West,Tier 1,25-34,Female,2023-06-28,30
+CUST-02128,Regular,South,Tier 1,25-34,Male,2022-11-19,37
+CUST-02129,Regular,North,Tier 3,55+,Female,2022-06-15,42
+CUST-02130,Regular,South,Tier 1,35-44,Male,2024-05-04,19
+CUST-02131,Regular,South,Tier 1,35-44,Male,2025-10-08,2
+CUST-02132,New,South,Tier 2,55+,Female,2025-08-06,4
+CUST-02133,Frequent Returner,South,Tier 1,25-34,Female,2022-10-18,38
+CUST-02134,New,South,Tier 1,25-34,Male,2025-12-13,0
+CUST-02135,Prime/VIP,East,Tier 1,35-44,Male,2021-07-08,53
+CUST-02136,Prime/VIP,North,Tier 2,18-24,Male,2021-09-19,51
+CUST-02137,Regular,South,Tier 1,25-34,Male,2022-05-05,43
+CUST-02138,New,West,Tier 1,35-44,Male,2025-11-08,1
+CUST-02139,New,North,Tier 2,35-44,Male,2025-11-05,1
+CUST-02140,New,North,Tier 1,25-34,Male,2025-12-27,0
+CUST-02141,New,North,Tier 1,35-44,Female,2025-11-15,1
+CUST-02142,Regular,North,Tier 2,18-24,Male,2022-08-28,40
+CUST-02143,New,South,Tier 2,45-54,Male,2025-10-15,2
+CUST-02144,New,North,Tier 1,18-24,Female,2025-07-25,5
+CUST-02145,Regular,South,Tier 3,45-54,Female,2022-11-15,37
+CUST-02146,New,Central,Tier 2,25-34,Female,2025-12-01,0
+CUST-02147,Regular,Central,Tier 1,25-34,Female,2021-12-04,48
+CUST-02148,Frequent Returner,North,Tier 2,25-34,Male,2024-05-27,19
+CUST-02149,New,South,Tier 2,18-24,Female,2025-07-30,5
+CUST-02150,Regular,South,Tier 2,25-34,Male,2023-09-15,27
+CUST-02151,Prime/VIP,West,Tier 2,45-54,Female,2025-05-06,7
+CUST-02152,Regular,West,Tier 2,35-44,Male,2025-02-22,10
+CUST-02153,New,North,Tier 3,18-24,Male,2025-08-06,4
+CUST-02154,New,North,Tier 2,35-44,Male,2025-12-03,0
+CUST-02155,Prime/VIP,South,Tier 3,45-54,Male,2021-03-30,57
+CUST-02156,New,West,Tier 2,35-44,Female,2025-11-15,1
+CUST-02157,Regular,West,Tier 3,25-34,Male,2025-12-20,0
+CUST-02158,Regular,North,Tier 3,18-24,Male,2025-04-15,8
+CUST-02159,Regular,East,Tier 1,45-54,Female,2023-05-21,31
+CUST-02160,Regular,North,Tier 1,25-34,Prefer Not to Say,2022-05-27,43
+CUST-02161,Regular,West,Tier 2,25-34,Female,2021-11-15,49
+CUST-02162,Regular,Central,Tier 1,35-44,Male,2022-11-09,37
+CUST-02163,Regular,South,Tier 2,25-34,Female,2022-09-03,39
+CUST-02164,Regular,North,Tier 2,45-54,Male,2022-05-19,43
+CUST-02165,New,East,Tier 3,18-24,Female,2025-10-10,2
+CUST-02166,Regular,South,Tier 1,35-44,Female,2024-04-18,20
+CUST-02167,New,West,Tier 2,55+,Female,2025-07-15,5
+CUST-02168,Regular,South,Tier 1,55+,Prefer Not to Say,2024-03-12,21
+CUST-02169,Regular,West,Tier 2,45-54,Female,2024-07-10,17
+CUST-02170,Prime/VIP,South,Tier 1,45-54,Male,2023-08-12,28
+CUST-02171,Regular,North,Tier 2,25-34,Male,2025-09-24,3
+CUST-02172,Regular,South,Tier 2,55+,Male,2025-10-29,2
+CUST-02173,Prime/VIP,North,Tier 2,45-54,Female,2023-02-28,34
+CUST-02174,Regular,South,Tier 2,25-34,Male,2023-05-12,31
+CUST-02175,Regular,West,Tier 1,25-34,Male,2022-02-01,46
+CUST-02176,Prime/VIP,North,Tier 1,18-24,Female,2024-12-01,12
+CUST-02177,Regular,North,Tier 1,25-34,Female,2025-08-27,4
+CUST-02178,New,North,Tier 3,35-44,Male,2025-08-12,4
+CUST-02179,Regular,North,Tier 3,25-34,Female,2022-01-02,47
+CUST-02180,Frequent Returner,West,Tier 1,25-34,Female,2023-08-04,28
+CUST-02181,New,Central,Tier 1,25-34,Female,2025-07-10,5
+CUST-02182,Frequent Returner,North,Tier 1,18-24,Male,2021-03-18,57
+CUST-02183,New,West,,55+,Male,2025-11-05,1
+CUST-02184,Regular,West,Tier 1,25-34,Male,2024-04-14,20
+CUST-02185,Prime/VIP,Central,Tier 1,18-24,Male,2023-09-07,27
+CUST-02186,Regular,South,Tier 1,18-24,Female,2024-03-18,21
+CUST-02187,New,South,Tier 1,45-54,Female,2025-07-21,5
+CUST-02188,Prime/VIP,South,Tier 1,45-54,Female,2021-08-16,52
+CUST-02189,Regular,West,Tier 1,18-24,Female,2023-11-08,25
+CUST-02190,New,West,Tier 2,18-24,Female,2025-07-12,5
+CUST-02191,Regular,South,Tier 2,25-34,Male,2025-02-09,10
+CUST-02192,Prime/VIP,North,Tier 1,18-24,Female,2023-05-03,31
+CUST-02193,Prime/VIP,West,Tier 2,35-44,Female,2025-12-26,0
+CUST-02194,Regular,West,Tier 2,18-24,Female,2022-08-15,40
+CUST-02195,Prime/VIP,South,Tier 2,25-34,Female,2023-03-16,33
+CUST-02196,New,West,Tier 3,25-34,Female,2025-09-15,3
+CUST-02197,Regular,South,Tier 1,25-34,Female,2023-03-13,33
+CUST-02198,Prime/VIP,South,Tier 3,25-34,Female,2022-09-19,39
+CUST-02199,Regular,East,Tier 2,18-24,Male,2023-10-12,26
+CUST-02200,Prime/VIP,West,Tier 2,25-34,Male,2024-02-09,22
+CUST-02201,Regular,Central,Tier 1,18-24,Male,2025-11-06,1
+CUST-02202,Frequent Returner,South,Tier 1,18-24,Male,2024-02-02,22
+CUST-02203,New,South,Tier 1,55+,Male,2025-12-04,0
+CUST-02204,Regular,South,Tier 3,25-34,Male,2021-04-07,56
+CUST-02205,Regular,North,Tier 2,25-34,Male,2025-11-01,1
+CUST-02206,Prime/VIP,South,Tier 1,18-24,Male,2023-02-11,34
+CUST-02207,Prime/VIP,North,Tier 2,35-44,Female,2022-01-03,47
+CUST-02208,Regular,South,Tier 1,45-54,Female,2022-02-11,46
+CUST-02209,Regular,North,,35-44,Female,2021-07-13,53
+CUST-02210,Regular,South,Tier 2,35-44,Female,2021-12-31,48
+CUST-02211,Frequent Returner,West,Tier 2,35-44,Male,2024-11-24,13
+CUST-02212,Regular,North,Tier 2,25-34,Female,2024-04-10,20
+CUST-02213,New,East,Tier 2,45-54,Male,2025-11-13,1
+CUST-02214,Regular,Central,Tier 2,35-44,Male,2021-01-21,59
+CUST-02215,New,East,Tier 3,18-24,Male,2025-12-08,0
+CUST-02216,Regular,North,Tier 1,25-34,Female,2025-11-04,1
+CUST-02217,Regular,South,Tier 2,25-34,Female,2025-08-12,4
+CUST-02218,New,East,Tier 2,18-24,Female,2025-08-08,4
+CUST-02219,Frequent Returner,South,Tier 1,45-54,Prefer Not to Say,2024-01-01,23
+CUST-02220,Regular,North,Tier 1,18-24,Male,2022-06-30,42
+CUST-02221,Regular,South,Tier 1,35-44,Male,2025-06-10,6
+CUST-02222,Regular,East,Tier 1,55+,Male,2025-08-06,4
+CUST-02223,Regular,South,Tier 2,25-34,Male,2022-02-12,46
+CUST-02224,Regular,East,Tier 1,25-34,Male,2023-06-08,30
+CUST-02225,New,North,Tier 2,35-44,Female,2025-11-05,1
+CUST-02226,Regular,South,Tier 1,35-44,Female,2024-01-27,23
+CUST-02227,Prime/VIP,West,Tier 1,25-34,Female,2022-06-19,42
+CUST-02228,Regular,North,Tier 1,25-34,Male,2024-06-23,18
+CUST-02229,Regular,East,Tier 1,35-44,Male,2025-11-27,1
+CUST-02230,Prime/VIP,South,Tier 3,45-54,Male,2025-05-10,7
+CUST-02231,Regular,South,Tier 1,25-34,Male,2021-11-29,49
+CUST-02232,Prime/VIP,Central,Tier 1,25-34,Male,2021-08-25,52
+CUST-02233,Regular,South,Tier 1,55+,Female,2025-01-26,11
+CUST-02234,Frequent Returner,North,Tier 1,18-24,Female,2021-05-30,55
+CUST-02235,New,Central,Tier 2,18-24,Male,2025-08-27,4
+CUST-02236,New,West,Tier 2,25-34,Male,2025-11-13,1
+CUST-02237,Regular,West,Tier 1,18-24,Male,2023-03-29,33
+CUST-02238,Regular,North,Tier 2,18-24,Female,2021-01-17,59
+CUST-02239,Regular,North,Tier 2,35-44,Non-Binary,2025-11-15,1
+CUST-02240,Prime/VIP,East,Tier 3,35-44,Male,2024-07-16,17
+CUST-02241,Regular,North,Tier 2,25-34,Male,2022-08-27,40
+CUST-02242,Regular,North,Tier 1,25-34,Female,2024-01-21,23
+CUST-02243,Regular,West,Tier 2,25-34,Male,2024-01-23,23
+CUST-02244,Regular,South,Tier 3,35-44,Male,2023-10-06,26
+CUST-02245,Regular,North,Tier 2,35-44,Male,2025-10-20,2
+CUST-02246,Regular,North,Tier 3,35-44,Male,2024-12-05,12
+CUST-02247,Regular,South,Tier 3,35-44,Male,2022-04-18,44
+CUST-02248,Prime/VIP,East,Tier 1,45-54,Male,2025-12-17,0
+CUST-02249,Regular,West,Tier 2,45-54,Male,2025-10-23,2
+CUST-02250,Regular,North,Tier 2,18-24,Female,2021-03-27,57
+CUST-02251,Prime/VIP,North,Tier 2,55+,Female,2022-06-27,42
+CUST-02252,New,East,Tier 2,45-54,Female,2025-07-09,5
+CUST-02253,Regular,South,Tier 3,25-34,Male,2025-05-22,7
+CUST-02254,Prime/VIP,South,Tier 2,18-24,Female,2024-08-01,16
+CUST-02255,Frequent Returner,Central,Tier 2,35-44,Female,2023-11-14,25
+CUST-02256,Prime/VIP,East,Tier 1,25-34,Male,2022-07-13,41
+CUST-02257,New,South,Tier 1,35-44,Male,2025-08-14,4
+CUST-02258,New,Central,Tier 3,25-34,Female,2025-10-25,2
+CUST-02259,Regular,North,Tier 2,18-24,Female,2023-08-31,28
+CUST-02260,Regular,Central,Tier 1,25-34,Male,2023-04-15,32
+CUST-02261,Prime/VIP,South,Tier 3,45-54,Female,2025-11-24,1
+CUST-02262,Frequent Returner,South,Tier 3,18-24,Female,2021-10-28,50
+CUST-02263,Regular,Central,Tier 2,35-44,Female,2022-04-09,44
+CUST-02264,Regular,South,Tier 1,25-34,Female,2025-04-09,8
+CUST-02265,Prime/VIP,South,Tier 2,25-34,Male,2022-06-03,42
+CUST-02266,Regular,South,Tier 1,25-34,Female,2025-09-17,3
+CUST-02267,New,East,Tier 1,25-34,Male,2025-10-07,2
+CUST-02268,Prime/VIP,East,Tier 2,35-44,Female,2021-07-01,53
+CUST-02269,Prime/VIP,North,Tier 3,35-44,Female,2023-04-16,32
+CUST-02270,New,West,Tier 1,18-24,Female,2025-12-21,0
+CUST-02271,Prime/VIP,East,Tier 3,25-34,Male,2023-06-13,30
+CUST-02272,Prime/VIP,South,Tier 3,35-44,Female,2022-01-28,47
+CUST-02273,New,North,Tier 1,35-44,Female,2025-12-07,0
+CUST-02274,New,South,Tier 1,25-34,Female,2025-07-05,5
+CUST-02275,New,North,Tier 2,35-44,Male,2025-08-07,4
+CUST-02276,Regular,North,Tier 2,18-24,Female,2022-04-21,44
+CUST-02277,Prime/VIP,South,Tier 1,18-24,Male,2022-07-05,41
+CUST-02278,Regular,North,Tier 2,35-44,Male,2025-04-10,8
+CUST-02279,New,South,Tier 2,35-44,Male,2025-08-03,4
+CUST-02280,Prime/VIP,East,Tier 2,35-44,Male,2021-09-15,51
+CUST-02281,Regular,South,Tier 2,18-24,Female,2021-06-01,54
+CUST-02282,Regular,Central,Tier 1,25-34,Male,2021-08-27,52
+CUST-02283,Regular,Central,Tier 1,35-44,Male,2022-07-27,41
+CUST-02284,Prime/VIP,East,Tier 1,25-34,Female,2024-09-10,15
+CUST-02285,Regular,Central,Tier 3,25-34,Male,2021-04-01,56
+CUST-02286,Regular,West,Tier 3,35-44,Female,2023-01-12,35
+CUST-02287,New,South,Tier 2,18-24,Male,2025-09-07,3
+CUST-02288,New,West,Tier 1,25-34,Male,2025-11-22,1
+CUST-02289,Regular,North,Tier 2,18-24,Male,2021-04-17,56
+CUST-02290,Regular,West,Tier 1,45-54,Female,2022-02-24,46
+CUST-02291,Frequent Returner,South,Tier 1,25-34,Male,2021-10-05,50
+CUST-02292,Prime/VIP,North,Tier 1,18-24,Male,2024-12-21,12
+CUST-02293,Prime/VIP,South,Tier 3,18-24,Female,2025-07-31,5
+CUST-02294,Regular,Central,Tier 1,18-24,Male,2024-02-12,22
+CUST-02295,Regular,South,Tier 2,18-24,Male,2024-10-16,14
+CUST-02296,Regular,North,Tier 3,35-44,Male,2024-10-20,14
+CUST-02297,Prime/VIP,North,Tier 2,18-24,Prefer Not to Say,2025-05-21,7
+CUST-02298,Regular,South,Tier 1,25-34,Female,2021-06-28,54
+CUST-02299,Regular,West,Tier 3,18-24,Female,2025-12-25,0
+CUST-02300,Prime/VIP,West,Tier 2,25-34,Female,2023-04-17,32
+CUST-02301,Frequent Returner,South,Tier 1,18-24,Female,2023-09-18,27
+CUST-02302,New,North,Tier 2,35-44,Female,2025-12-13,0
+CUST-02303,Regular,North,Tier 3,35-44,Male,2023-06-21,30
+CUST-02304,Regular,South,Tier 2,35-44,Female,2022-05-01,43
+CUST-02305,Regular,West,Tier 2,25-34,Male,2021-02-04,58
+CUST-02306,Regular,West,Tier 1,45-54,Female,2021-11-05,49
+CUST-02307,Prime/VIP,South,Tier 1,35-44,Female,2021-06-03,54
+CUST-02308,Regular,East,Tier 2,18-24,Male,2022-11-28,37
+CUST-02309,Prime/VIP,South,Tier 1,25-34,Male,2024-11-22,13
+CUST-02310,New,East,Tier 1,35-44,Female,2025-08-23,4
+CUST-02311,Frequent Returner,East,Tier 1,25-34,Male,2023-12-27,24
+CUST-02312,Regular,West,Tier 1,25-34,Male,2021-12-05,48
+CUST-02313,Regular,South,Tier 1,35-44,Female,2023-12-14,24
+CUST-02314,Regular,Central,Tier 2,18-24,Male,2025-10-07,2
+CUST-02315,Regular,South,Tier 1,55+,Male,2022-07-30,41
+CUST-02316,Regular,North,Tier 1,18-24,Female,2023-06-01,30
+CUST-02317,Regular,North,Tier 3,18-24,Male,2025-10-24,2
+CUST-02318,New,South,Tier 3,18-24,Male,2025-11-02,1
+CUST-02319,Regular,East,Tier 1,25-34,Female,2022-12-30,36
+CUST-02320,New,East,Tier 1,45-54,Male,2025-12-31,0
+CUST-02321,Regular,West,Tier 1,35-44,Female,2025-09-07,3
+CUST-02322,Regular,South,Tier 1,45-54,Female,2024-01-19,23
+CUST-02323,Regular,West,Tier 1,25-34,Female,2021-04-15,56
+CUST-02324,Regular,West,Tier 3,25-34,Female,2023-10-11,26
+CUST-02325,Regular,South,Tier 2,25-34,Female,2025-11-03,1
+CUST-02326,Frequent Returner,South,Tier 1,18-24,Female,2025-08-28,4
+CUST-02327,Regular,North,Tier 3,45-54,Male,2021-12-24,48
+CUST-02328,Regular,South,Tier 1,25-34,Female,2023-01-23,35
+CUST-02329,Prime/VIP,West,Tier 1,25-34,Female,2025-12-06,0
+CUST-02330,Regular,Central,Tier 1,25-34,Male,2024-11-28,13
+CUST-02331,Prime/VIP,East,tier-1,35-44,Female,2023-10-20,26
+CUST-02332,Regular,South,Tier 3,25-34,Male,2022-07-10,41
+CUST-02333,New,West,Tier 1,35-44,Male,2025-12-27,0
+CUST-02334,Regular,West,Tier 2,35-44,Female,2023-11-23,25
+CUST-02335,Regular,South,Tier 1,45-54,Female,2023-08-15,28
+CUST-02336,Prime/VIP,West,Tier 3,18-24,Male,2025-08-19,4
+CUST-02337,New,North,Tier 2,18-24,Female,2025-09-22,3
+CUST-02338,Regular,North,Tier 2,25-34,Male,2024-02-15,22
+CUST-02339,Prime/VIP,North,Tier 1,45-54,Male,2021-03-21,57
+CUST-02340,Regular,North,Tier 3,55+,Male,2024-07-21,17
+CUST-02341,Regular,West,Tier 2,25-34,Female,2023-09-26,27
+CUST-02342,Regular,South,Tier 1,18-24,Male,2025-05-18,7
+CUST-02343,Prime/VIP,South,Tier 3,18-24,Female,2022-08-31,40
+CUST-02344,Regular,South,Tier 1,35-44,Male,2025-08-16,4
+CUST-02345,Prime/VIP,South,Tier 1,18-24,Male,2023-11-17,25
+CUST-02346,Regular,South,Tier 2,25-34,Female,2022-01-16,47
+CUST-02347,New,North,Tier 1,45-54,Female,2025-08-02,4
+CUST-02348,New,East,Tier 2,25-34,Female,2025-10-27,2
+CUST-02349,Regular,North,Tier 1,25-34,Male,2022-07-06,41
+CUST-02350,Regular,West,Tier 1,18-24,Female,2023-10-02,26
+CUST-02351,Regular,North,Tier 1,25-34,Male,2025-05-04,7
+CUST-02352,New,West,Tier 1,35-44,Male,2025-07-05,5
+CUST-02353,Regular,West,Tier 3,25-34,Female,2024-05-22,19
+CUST-02354,Prime/VIP,North,Tier 2,18-24,Male,2023-06-14,30
+CUST-02355,Regular,North,Tier 2,18-24,Female,2024-01-25,23
+CUST-02356,New,Central,Tier 1,18-24,Female,2025-10-24,2
+CUST-02357,Regular,South,Tier 2,35-44,Male,2022-03-23,45
+CUST-02358,Prime/VIP,East,Tier 1,35-44,Female,2023-09-08,27
+CUST-02359,Frequent Returner,North,Tier 1,25-34,Male,2025-02-19,10
+CUST-02360,Regular,South,Tier 2,25-34,Prefer Not to Say,2021-04-28,56
+CUST-02361,New,South,Tier 2,18-24,Female,2025-08-22,4
+CUST-02362,Regular,West,Tier 2,25-34,Male,2021-11-20,49
+CUST-02363,Regular,South,Tier 3,18-24,Female,2022-01-19,47
+CUST-02364,New,West,Tier 3,45-54,Male,2025-11-17,1
+CUST-02365,Prime/VIP,West,Tier 1,18-24,Prefer Not to Say,2021-08-26,52
+CUST-02366,Prime/VIP,North,Tier 1,25-34,Male,2021-02-20,58
+CUST-02367,Regular,South,Tier 1,18-24,Male,2022-09-28,39
+CUST-02368,Regular,North,Tier 2,35-44,Female,2024-08-11,16
+CUST-02369,Regular,South,Tier 3,18-24,Male,2021-10-14,50
+CUST-02370,Prime/VIP,East,Tier 3,45-54,Female,2022-08-17,40
+CUST-02371,Regular,South,Tier 1,18-24,Male,2025-11-12,1
+CUST-02372,Regular,North,Tier 3,35-44,Female,2021-11-04,49
+CUST-02373,Regular,West,Tier 2,35-44,Female,2025-12-07,0
+CUST-02374,Regular,East,Tier 3,25-34,Female,2023-07-24,29
+CUST-02375,Regular,East,Tier 2,18-24,Female,2024-08-14,16
+CUST-02376,Regular,East,Tier 1,25-34,Female,2022-08-14,40
+CUST-02377,New,North,Tier 1,35-44,Female,2025-09-13,3
+CUST-02378,Prime/VIP,West,Tier 3,45-54,Male,2022-12-19,36
+CUST-02379,Regular,South,Tier 1,18-24,Male,2021-08-22,52
+CUST-02380,Prime/VIP,South,Tier 1,25-34,Female,2022-07-30,41
+CUST-02381,New,North,Tier 1,25-34,Male,2025-11-12,1
+CUST-02382,Regular,East,Tier 1,18-24,Female,2021-01-08,59
+CUST-02383,Regular,East,Tier 3,35-44,Male,2023-11-11,25
+CUST-02384,Regular,South,Tier 1,25-34,Female,2024-06-10,18
+CUST-02385,Regular,West,Tier 1,25-34,Male,2021-09-16,51
+CUST-02386,New,West,Tier 2,45-54,Female,2025-08-13,4
+CUST-02387,Frequent Returner,North,Tier 2,35-44,Female,2023-10-06,26
+CUST-02388,Regular,West,Tier 1,35-44,Male,2022-02-04,46
+CUST-02389,New,South,Tier 1,18-24,Male,2025-10-11,2
+CUST-02390,Regular,Central,Tier 1,45-54,Male,2021-12-14,48
+CUST-02391,Prime/VIP,North,Tier 1,25-34,Female,2021-08-27,52
+CUST-02392,New,South,Tier 1,25-34,Male,2025-12-24,0
+CUST-02393,Regular,South,Tier 1,18-24,Male,2022-08-29,40
+CUST-02394,Regular,South,Tier 2,45-54,Female,2021-10-20,50
+CUST-02395,Prime/VIP,West,Tier 3,25-34,Female,2024-04-28,20
+CUST-02396,Frequent Returner,South,Tier 3,35-44,Female,2022-09-26,39
+CUST-02397,Regular,North,Tier 1,35-44,Female,2023-08-20,28
+CUST-02398,Regular,South,Tier 1,35-44,Female,2022-03-20,45
+CUST-02399,Regular,West,Tier 3,35-44,Female,2021-06-26,54
+CUST-02400,Prime/VIP,West,Tier 2,45-54,Male,2021-04-22,56
+CUST-02401,Prime/VIP,South,Tier 2,25-34,Male,2021-04-07,56
+CUST-02402,New,South,,18-24,Male,2025-11-17,1
+CUST-02403,New,North,Tier 1,35-44,Male,2025-10-29,2
+CUST-02404,New,West,Tier 2,25-34,Female,2025-10-09,2
+CUST-02405,New,West,Tier 2,25-34,Male,2025-11-13,1
+CUST-02406,Regular,East,Tier 1,35-44,Male,2021-06-23,54
+CUST-02407,Prime/VIP,West,Tier 3,25-34,Male,2024-01-02,23
+CUST-02408,Regular,North,Tier 2,35-44,Female,2023-08-10,28
+CUST-02409,Regular,West,Tier 2,25-34,Male,2024-12-15,12
+CUST-02410,Frequent Returner,North,Tier 1,45-54,Male,2021-08-13,52
+CUST-02411,Prime/VIP,North,Tier 2,18-24,Male,2021-02-01,58
+CUST-02412,Frequent Returner,South,Tier 2,35-44,Male,2024-11-11,13
+CUST-02413,Regular,South,Tier 1,45-54,Male,2022-11-07,37
+CUST-02414,Prime/VIP,Central,Tier 2,25-34,Male,2021-04-23,56
+CUST-02415,Regular,South,Tier 2,25-34,Male,2023-10-13,26
+CUST-02416,Regular,West,Tier 3,25-34,Non-Binary,2023-04-28,32
+CUST-02417,Regular,West,Tier 1,25-34,Male,2025-10-02,2
+CUST-02418,Prime/VIP,West,Tier 3,25-34,Female,2025-09-19,3
+CUST-02419,Regular,Central,Tier 2,18-24,Male,2023-09-11,27
+CUST-02420,Frequent Returner,South,Tier 1,45-54,Female,2021-10-18,50
+CUST-02421,Regular,South,Tier 1,18-24,Female,2024-09-26,15
+CUST-02422,Regular,North,Tier 1,25-34,Female,2022-01-03,47
+CUST-02423,New,South,Tier 1,25-34,Male,2025-09-19,3
+CUST-02424,Regular,West,Tier 2,18-24,Female,2024-01-01,23
+CUST-02425,New,South,Tier 2,18-24,Female,2025-07-11,5
+CUST-02426,Prime/VIP,South,Tier 1,55+,Female,2025-11-24,1
+CUST-02427,Regular,North,Tier 3,35-44,Male,2023-07-28,29
+CUST-02428,Prime/VIP,South,Tier 1,18-24,Male,2022-12-06,36
+CUST-02429,Prime/VIP,West,Tier 2,35-44,Prefer Not to Say,2021-12-11,48
+CUST-02430,New,South,Tier 3,25-34,Female,2025-08-25,4
+CUST-02431,New,West,Tier 3,18-24,Female,2025-11-05,1
+CUST-02432,Prime/VIP,East,Tier 2,35-44,Male,2021-10-05,50
+CUST-02433,Prime/VIP,West,Tier 2,25-34,Female,2021-08-04,52
+CUST-02434,Regular,North,Tier 1,18-24,Non-Binary,2024-03-16,21
+CUST-02435,Prime/VIP,East,Tier 1,45-54,Male,2025-08-08,4
+CUST-02436,Frequent Returner,North,Tier 1,25-34,Male,2022-04-07,44
+CUST-02437,Prime/VIP,South,Tier 1,25-34,Female,2022-02-01,46
+CUST-02438,Prime/VIP,West,Tier 1,25-34,Female,2024-01-25,23
+CUST-02439,Regular,East,Tier 1,35-44,Male,2021-09-18,51
+CUST-02440,New,North,Tier 3,35-44,Female,2025-09-01,3
+CUST-02441,Frequent Returner,West,Tier 3,45-54,Male,2024-03-09,21
+CUST-02442,Regular,North,Tier 3,25-34,Male,2023-08-17,28
+CUST-02443,Regular,East,Tier 2,35-44,Female,2021-02-22,58
+CUST-02444,Prime/VIP,Central,Tier 1,25-34,Female,2022-03-10,45
+CUST-02445,Regular,East,Tier 1,25-34,Male,2021-12-29,48
+CUST-02446,Prime/VIP,West,Tier 2,18-24,Female,2024-05-29,19
+CUST-02447,Regular,East,Tier 2,35-44,Male,2024-04-29,20
+CUST-02448,Regular,West,Tier 1,25-34,Male,2024-09-26,15
+CUST-02449,Prime/VIP,East,Tier 2,35-44,Male,2021-07-01,53
+CUST-02450,Prime/VIP,West,Tier 2,25-34,Female,2025-03-28,9
+CUST-02451,Prime/VIP,North,Tier 1,18-24,Female,2022-01-17,47
+CUST-02452,Prime/VIP,West,Tier 1,55+,Male,2025-12-17,0
+CUST-02453,Prime/VIP,North,Tier 1,35-44,Male,2025-05-11,7
+CUST-02454,New,Central,Tier 2,25-34,Male,2025-07-10,5
+CUST-02455,Prime/VIP,North,Tier 3,35-44,Male,2024-12-04,12
+CUST-02456,Prime/VIP,North,Tier 2,25-34,Male,2024-05-08,19
+CUST-02457,Prime/VIP,West,Tier 2,35-44,Female,2024-11-12,13
+CUST-02458,Regular,North,Tier 3,18-24,Female,2021-02-03,58
+CUST-02459,Regular,South,Tier 1,25-34,Male,2021-06-03,54
+CUST-02460,Prime/VIP,West,Tier 2,25-34,Female,2025-07-10,5
+CUST-02461,New,North,Tier 2,25-34,Male,2025-11-18,1
+CUST-02462,Prime/VIP,North,Tier 2,25-34,Female,2024-01-29,23
+CUST-02463,Regular,South,Tier 1,18-24,Female,2022-07-25,41
+CUST-02464,Prime/VIP,North,Tier 3,55+,Female,2023-02-08,34
+CUST-02465,Regular,North,Tier 3,18-24,Male,2022-12-19,36
+CUST-02466,New,North,Tier 1,18-24,Male,2025-11-20,1
+CUST-02467,New,South,Tier 1,25-34,Female,2025-12-24,0
+CUST-02468,Prime/VIP,South,Tier 1,35-44,Female,2024-10-15,14
+CUST-02469,Prime/VIP,North,Tier 2,18-24,Female,2022-12-02,36
+CUST-02470,Regular,East,Tier 2,25-34,Female,2025-03-02,9
+CUST-02471,Regular,East,Tier 1,35-44,Male,2021-06-15,54
+CUST-02472,New,North,Tier 3,18-24,Female,2025-08-02,4
+CUST-02473,Prime/VIP,South,Tier 1,55+,Female,2024-05-19,19
+CUST-02474,Prime/VIP,West,Tier 2,25-34,Female,2023-07-21,29
+CUST-02475,Regular,East,Tier 1,35-44,Male,2022-11-16,37
+CUST-02476,Regular,South,Tier 2,18-24,Male,2022-11-09,37
+CUST-02477,Regular,South,Tier 2,35-44,Male,2022-10-20,38
+CUST-02478,Regular,North,Tier 1,45-54,Male,2025-09-22,3
+CUST-02479,Regular,West,Tier 1,18-24,Non-Binary,2021-02-18,58
+CUST-02480,Frequent Returner,Central,Tier 3,18-24,Female,2024-03-03,21
+CUST-02481,Prime/VIP,Central,Tier 2,25-34,Male,2025-12-11,0
+CUST-02482,Regular,North,Tier 3,18-24,Male,2023-09-20,27
+CUST-02483,Regular,South,Tier 2,55+,Female,2024-03-12,21
+CUST-02484,Regular,North,Tier 2,25-34,Male,2023-12-28,24
+CUST-02485,New,South,Tier 1,35-44,Male,2025-08-04,4
+CUST-02486,Regular,South,Tier 2,55+,Male,2024-02-24,22
+CUST-02487,New,East,Tier 1,45-54,Female,2025-10-18,2
+CUST-02488,New,North,Tier 1,35-44,Female,2025-07-27,5
+CUST-02489,Regular,Central,Tier 1,25-34,Male,2025-03-31,9
+CUST-02490,Prime/VIP,North,Tier 1,25-34,Female,2023-10-07,26
+CUST-02491,Frequent Returner,North,Tier 3,25-34,Female,2024-11-12,13
+CUST-02492,Regular,West,Tier 3,25-34,Female,2025-05-17,7
+CUST-02493,Regular,West,Tier 2,25-34,Male,2022-01-22,47
+CUST-02494,New,Mars,Tier 1,18-24,Male,2025-09-05,3
+CUST-02495,New,East,Tier 3,25-34,Male,2025-07-08,5
+CUST-02496,Prime/VIP,North,Tier 2,25-34,Male,2023-03-19,33
+CUST-02497,Prime/VIP,North,Tier 1,25-34,Female,2024-11-13,13
+CUST-02498,Regular,South,Tier 2,18-24,Female,2021-11-04,49
+CUST-02499,New,South,Tier 2,25-34,Female,2025-07-18,5
+CUST-02500,Regular,East,Tier 1,25-34,Female,2023-11-19,25

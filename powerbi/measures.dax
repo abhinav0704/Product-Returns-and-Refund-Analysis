@@ -1,0 +1,159 @@
+// =============================================================================
+// Power BI DAX Measures Library
+// Project: Product Returns and Refund Analysis (VeloCart Retail Pvt. Ltd.)
+// Author: Abhinav Yadav
+// Model Tables:
+//   DIM_DATE, DIM_CUSTOMER, DIM_PRODUCT, DIM_WAREHOUSE, DIM_RETURN_REASON,
+//   DIM_ORDER, FACT_ORDER_RETURNS, FACT_REFUND_TRANSACTIONS
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. Core Volume & Revenue Measures
+// -----------------------------------------------------------------------------
+Total Ordered Items =
+COUNTROWS ( FACT_ORDER_RETURNS )
+
+Total Delivered Items =
+CALCULATE (
+    COUNTROWS ( FACT_ORDER_RETURNS ),
+    DIM_ORDER[order_status] = "Delivered"
+)
+
+Outcome Count (Returned Items) =
+CALCULATE (
+    COUNTROWS ( FACT_ORDER_RETURNS ),
+    DIM_ORDER[order_status] = "Delivered",
+    FACT_ORDER_RETURNS[is_returned] = 1
+)
+
+Gross Sales Revenue (INR) =
+CALCULATE (
+    SUM ( FACT_ORDER_RETURNS[net_sales_amount] ),
+    DIM_ORDER[order_status] = "Delivered"
+)
+
+// -----------------------------------------------------------------------------
+// 2. Primary Outcome Rate & Revenue Leakage
+// -----------------------------------------------------------------------------
+Outcome Rate (Return Rate %) =
+DIVIDE (
+    [Outcome Count (Returned Items)],
+    [Total Delivered Items],
+    0
+)
+
+Total Completed Refund Amount (INR) =
+CALCULATE (
+    SUM ( FACT_REFUND_TRANSACTIONS[approved_refund_amount] ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+)
+
+Refund Rate (% of Revenue) =
+DIVIDE (
+    [Total Completed Refund Amount (INR)],
+    [Gross Sales Revenue (INR)],
+    0
+)
+
+Average Refund Amount (INR) =
+CALCULATE (
+    AVERAGE ( FACT_REFUND_TRANSACTIONS[approved_refund_amount] ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+)
+
+Median Refund Amount (INR) =
+CALCULATE (
+    MEDIAN ( FACT_REFUND_TRANSACTIONS[approved_refund_amount] ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+)
+
+Net Return Financial Loss (INR) =
+CALCULATE (
+    SUM ( FACT_REFUND_TRANSACTIONS[net_financial_loss] ),
+    NOT ( ISBLANK ( FACT_REFUND_TRANSACTIONS[net_financial_loss] ) )
+)
+
+Total Reverse Shipping Cost (INR) =
+SUM ( FACT_REFUND_TRANSACTIONS[reverse_shipping_cost] )
+
+Total Restocking Fee Recovered (INR) =
+SUM ( FACT_REFUND_TRANSACTIONS[restocking_fee] )
+
+// -----------------------------------------------------------------------------
+// 3. Time Intelligence (Previous Period & MoM Growth %)
+// -----------------------------------------------------------------------------
+Previous Period Return Rate % =
+CALCULATE (
+    [Outcome Rate (Return Rate %)],
+    DATEADD ( DIM_DATE[full_date], -1, MONTH )
+)
+
+Return Rate MoM Change (pp) =
+[Outcome Rate (Return Rate %)] - [Previous Period Return Rate %]
+
+Previous Period Refund Amount (INR) =
+CALCULATE (
+    [Total Completed Refund Amount (INR)],
+    DATEADD ( DIM_DATE[full_date], -1, MONTH )
+)
+
+Refund Amount MoM Growth % =
+DIVIDE (
+    [Total Completed Refund Amount (INR)] - [Previous Period Refund Amount (INR)],
+    [Previous Period Refund Amount (INR)],
+    BLANK ()
+)
+
+// -----------------------------------------------------------------------------
+// 4. Topic-Specific Operational & SLA KPIs
+// -----------------------------------------------------------------------------
+Preventable Returned Items =
+CALCULATE (
+    [Outcome Count (Returned Items)],
+    DIM_RETURN_REASON[is_preventable] = 1
+)
+
+Preventable Return Share % =
+DIVIDE (
+    [Preventable Returned Items],
+    [Outcome Count (Returned Items)],
+    0
+)
+
+Average Refund Turnaround (Days) =
+CALCULATE (
+    AVERAGE ( FACT_REFUND_TRANSACTIONS[refund_turnaround_days] ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+)
+
+Median Refund Turnaround (Days) =
+CALCULATE (
+    MEDIAN ( FACT_REFUND_TRANSACTIONS[refund_turnaround_days] ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+)
+
+Pending Refund Count =
+CALCULATE (
+    COUNTROWS ( FACT_REFUND_TRANSACTIONS ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Pending"
+)
+
+Rejected Refund Count =
+CALCULATE (
+    COUNTROWS ( FACT_REFUND_TRANSACTIONS ),
+    FACT_REFUND_TRANSACTIONS[refund_status] = "Rejected"
+)
+
+Refund Approval Rate % =
+VAR CompletedCnt =
+    CALCULATE (
+        COUNTROWS ( FACT_REFUND_TRANSACTIONS ),
+        FACT_REFUND_TRANSACTIONS[refund_status] = "Completed"
+    )
+VAR ResolvedCnt =
+    CALCULATE (
+        COUNTROWS ( FACT_REFUND_TRANSACTIONS ),
+        FACT_REFUND_TRANSACTIONS[refund_status] IN { "Completed", "Rejected" }
+    )
+RETURN
+    DIVIDE ( CompletedCnt, ResolvedCnt, 0 )

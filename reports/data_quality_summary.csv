@@ -1,0 +1,8 @@
+table_name,original_rows,cleaned_rows,duplicates_removed,missing_values_detected,invalid_values_corrected,records_excluded,exclusion_reason
+customers,2500,2500,0,30,47,0,None
+products,180,180,0,15,75,0,None
+warehouses,10,10,0,0,0,0,None
+return_reasons,12,12,0,0,4,0,None
+orders,12000,12000,0,40,170,0,None
+order_items_returns,18182,18122,45,0,166,15,"Orphan FK (e.g., PROD-9999)"
+refund_transactions,3664,3630,20,25,68,14,Orphan FK (ITEM-999999 or cascaded from excluded item)

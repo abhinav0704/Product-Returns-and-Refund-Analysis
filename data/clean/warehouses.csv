@@ -1,0 +1,11 @@
+warehouse_id,warehouse_name,region,courier_partner,dispatch_sla_hours,qc_capacity_daily
+WH-01,Delhi NCR Kundli Hub,North,BlueDart Express,18,520
+WH-02,Jaipur Logistics Park,North,QuickHaul,30,280
+WH-03,Bengaluru Hoskote FC,South,Delhivery,18,600
+WH-04,Chennai Sriperumbudur FC,South,Ecom Express,24,410
+WH-05,Mumbai Bhiwandi Hub,West,BlueDart Express,16,650
+WH-06,Ahmedabad Sanand FC,West,MetroLink,28,320
+WH-07,Kolkata Dankuni Hub,East,Ecom Express,26,360
+WH-08,Bhubaneswar Fulfilment FC,East,QuickHaul,36,240
+WH-09,Indore Pithampur FC,Central,Delhivery,24,310
+WH-10,Nagpur MIHAN Hub,Central,MetroLink,32,270

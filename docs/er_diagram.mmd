@@ -1,0 +1,122 @@
+erDiagram
+    DIM_DATE {
+        NUMBER date_key PK
+        DATE full_date
+        NUMBER year_num
+        NUMBER quarter_num
+        NUMBER month_num
+        VARCHAR2 month_name
+        VARCHAR2 year_month
+        VARCHAR2 day_of_week
+        VARCHAR2 season_tag
+    }
+
+    DIM_CUSTOMER {
+        VARCHAR2 customer_id PK
+        VARCHAR2 customer_segment
+        VARCHAR2 region
+        VARCHAR2 city_tier
+        VARCHAR2 age_group
+        VARCHAR2 gender
+        DATE signup_date
+        NUMBER account_tenure_months
+    }
+
+    DIM_PRODUCT {
+        VARCHAR2 product_id PK
+        VARCHAR2 sku_code
+        VARCHAR2 product_name
+        VARCHAR2 category
+        VARCHAR2 sub_category
+        VARCHAR2 brand
+        NUMBER unit_price
+        NUMBER unit_cost
+        NUMBER avg_rating
+        NUMBER is_fragile
+        NUMBER return_window_days
+    }
+
+    DIM_WAREHOUSE {
+        VARCHAR2 warehouse_id PK
+        VARCHAR2 warehouse_name
+        VARCHAR2 region
+        VARCHAR2 courier_partner
+        NUMBER dispatch_sla_hours
+        NUMBER qc_capacity_daily
+    }
+
+    DIM_RETURN_REASON {
+        VARCHAR2 return_reason_id PK
+        VARCHAR2 reason_code
+        VARCHAR2 reason_category
+        VARCHAR2 reason_description
+        NUMBER is_preventable
+        VARCHAR2 fault_owner
+    }
+
+    DIM_ORDER {
+        VARCHAR2 order_id PK
+        VARCHAR2 customer_id FK
+        VARCHAR2 warehouse_id FK
+        DATE order_date
+        DATE promised_delivery_date
+        DATE actual_delivery_date
+        VARCHAR2 sales_channel
+        VARCHAR2 payment_method
+        NUMBER discount_pct
+        VARCHAR2 order_status
+    }
+
+    FACT_ORDER_RETURNS {
+        VARCHAR2 order_item_id PK
+        VARCHAR2 order_id FK
+        VARCHAR2 customer_id FK
+        VARCHAR2 product_id FK
+        VARCHAR2 warehouse_id FK
+        VARCHAR2 return_reason_id FK
+        NUMBER order_date_key FK
+        NUMBER delivery_date_key FK
+        NUMBER return_request_date_key FK
+        NUMBER quantity
+        NUMBER gross_sales_amount
+        NUMBER discount_amount
+        NUMBER net_sales_amount
+        NUMBER cogs_amount
+        NUMBER delivery_delay_days
+        NUMBER is_returned
+        VARCHAR2 return_status
+        NUMBER days_to_return
+        VARCHAR2 item_condition_qc
+    }
+
+    FACT_REFUND_TRANSACTIONS {
+        VARCHAR2 refund_id PK
+        VARCHAR2 order_item_id FK
+        VARCHAR2 customer_id FK
+        VARCHAR2 product_id FK
+        VARCHAR2 return_reason_id FK
+        NUMBER refund_initiated_date_key FK
+        NUMBER refund_completed_date_key FK
+        VARCHAR2 refund_method
+        VARCHAR2 refund_status
+        NUMBER requested_refund_amount
+        NUMBER approved_refund_amount
+        NUMBER restocking_fee
+        NUMBER reverse_shipping_cost
+        NUMBER refund_turnaround_days
+        NUMBER net_financial_loss
+    }
+
+    DIM_CUSTOMER ||--o{ DIM_ORDER : "places"
+    DIM_WAREHOUSE ||--o{ DIM_ORDER : "fulfills"
+    DIM_ORDER ||--|{ FACT_ORDER_RETURNS : "contains"
+    DIM_CUSTOMER ||--o{ FACT_ORDER_RETURNS : "ordered_by"
+    DIM_PRODUCT ||--o{ FACT_ORDER_RETURNS : "item_is"
+    DIM_WAREHOUSE ||--o{ FACT_ORDER_RETURNS : "dispatched_from"
+    DIM_RETURN_REASON |o--o{ FACT_ORDER_RETURNS : "returned_for"
+    DIM_DATE ||--o{ FACT_ORDER_RETURNS : "order_delivery_return_dates"
+    FACT_ORDER_RETURNS ||--o| FACT_REFUND_TRANSACTIONS : "triggers"
+    DIM_CUSTOMER ||--o{ FACT_REFUND_TRANSACTIONS : "receives"
+    DIM_PRODUCT ||--o{ FACT_REFUND_TRANSACTIONS : "refunded_for"
+    DIM_RETURN_REASON ||--o{ FACT_REFUND_TRANSACTIONS : "categorized_by"
+    DIM_DATE ||--o{ FACT_REFUND_TRANSACTIONS : "initiated_completed_dates"

@@ -1,0 +1,31 @@
+table_name,issue,rule_applied,rows_affected
+customers,inconsistent_category_labels,Standardized city_tier casing/hyphens (e.g. tier-1 -> Tier 1),35
+customers,missing_non_key_fields,Filled missing city_tier with 'Unknown',30
+customers,invalid_categorical_values,Replaced invalid region values (e.g. Mars) with 'Unknown',12
+products,inconsistent_category_labels,"Normalized category whitespace, '&' vs 'and', typos, and casing",24
+products,impossible_numeric_values,Replaced unit_price <= 0 with unit_cost * 1.65 fallback,6
+products,missing_non_key_fields,Imputed missing avg_rating with category median,15
+products,impossible_numeric_values,Imputed out-of-range avg_rating (>5 or <1) with category median,5
+products,inconsistent_flag_encodings,Standardized is_fragile Y/N/Yes/No/True/False to 1/0,40
+return_reasons,inconsistent_flag_encodings,Standardized is_preventable Y/N flags to 1/0,4
+orders,inconsistent_category_labels,Normalized payment_method casing/underscores/abbreviations (cod -> Cash on Delivery),55
+orders,invalid_categorical_values,Replaced invalid payment_method ('Cryptocurrency') with 'Unknown',15
+orders,missing_non_key_fields,Filled missing sales_channel with 'Unknown',40
+orders,invalid_categorical_values,Replaced invalid sales_channel ('Unknown_Channel') with 'Unknown',22
+orders,incorrect_date_formats,"Converted mixed DD/MM/YYYY, MM-DD-YYYY, DD-Mon-YYYY order_date to ISO YYYY-MM-DD",60
+orders,negative_durations_inverted_dates,Corrected actual_delivery_date < order_date to promised_delivery_date,18
+orders,legitimately_empty_values_preserved,Preserved NULL actual_delivery_date for Cancelled and In Transit orders,1019
+order_items_returns,duplicate_order_items,Removed exact duplicate order_item_id rows (keep='first'),45
+order_items_returns,orphan_foreign_keys,"Excluded rows with unresolved orphan foreign keys (e.g., PROD-9999) to preserve referential integrity",15
+order_items_returns,inconsistent_flag_encodings,Standardized is_returned Y/N/Yes/No/True/False flags to 1/0 (preserving NULL for non-delivered),50
+order_items_returns,incorrect_date_formats,Normalized mixed order_date formats to ISO YYYY-MM-DD,60
+order_items_returns,negative_durations_inverted_dates,Corrected return_request_date < delivery_date using refund_initiated_date / +3d fallback and recomputed days_to_return,22
+order_items_returns,impossible_numeric_values,Recovered invalid quantity (<=0 or 999) from gross_sales_amount / unit_price,18
+order_items_returns,impossible_numeric_values,Recomputed negative net_sales_amount as gross_sales_amount - discount_amount,16
+refund_transactions,duplicate_refund_transactions,Removed exact duplicate refund_id rows (keep='first'),20
+refund_transactions,orphan_foreign_keys,"Excluded refund rows referencing missing/excluded order_item_id (e.g., ITEM-999999)",14
+refund_transactions,missing_non_key_fields,Filled missing refund_method with 'Unknown',25
+refund_transactions,incorrect_date_formats,Normalized mixed refund_initiated_date formats to ISO YYYY-MM-DD,34
+refund_transactions,negative_durations_inverted_dates,Corrected refund_completed_date < refund_initiated_date using +5d median turnaround,16
+refund_transactions,impossible_numeric_values,Recomputed invalid approved_refund_amount (<0 or >requested) as requested_refund_amount - restocking_fee,18
+refund_transactions,legitimately_empty_values_preserved,Preserved NULL completion/approved/turnaround/loss fields for Pending refunds,364

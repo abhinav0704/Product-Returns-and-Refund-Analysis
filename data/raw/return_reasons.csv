@@ -1,0 +1,13 @@
+return_reason_id,reason_code,reason_category,reason_description,is_preventable,fault_owner
+RSN-01,SIZE_TOO_SMALL,Sizing & Fit,Item runs smaller than published size chart,1,Vendor/Catalog
+RSN-02,SIZE_TOO_LARGE,Sizing & Fit,Item runs larger or looser than expected fit,1,Vendor/Catalog
+RSN-03,COLOR_STYLE_DIFF,Expectation Mismatch,Product color or finish differs from listing photos,Y,Vendor/Catalog
+RSN-04,SPEC_MISMATCH,Expectation Mismatch,Features or dimensions did not match catalog description,1,Vendor/Catalog
+RSN-05,DEFECTIVE_ITEM,Product Defect,Item arrived non-functional or with manufacturing fault,Y,Vendor/Catalog
+RSN-06,MISSING_PARTS,Product Defect,Accessories or components missing from sealed package,1,Warehouse QC
+RSN-07,TRANSIT_DAMAGE,Logistics Damage,Outer box crushed or product broken during shipping,1,Logistics/Courier
+RSN-08,LATE_DELIVERY_REFUSED,Logistics Damage,Delivered well past promised SLA; customer refused/returned,Y,Logistics/Courier
+RSN-09,WRONG_ITEM_SENT,Product Defect,Incorrect SKU or variant packed at fulfillment hub,1,Warehouse QC
+RSN-10,NO_LONGER_NEEDED,Buyer Remorse,Customer changed mind or found alternative locally,0,Customer
+RSN-11,IMPULSE_PURCHASE,Buyer Remorse,Discount impulse order returned unused,0,Customer
+RSN-12,SUSPECTED_WARDROBING,Policy Abuse Suspected,"Signs of prior usage, missing tags, or swapped unit",N,Customer

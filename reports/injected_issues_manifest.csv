@@ -1,0 +1,12 @@
+issue,table_name,rows_injected,notes
+duplicate_order_items,order_items_returns,45,Exact duplicate order_item_id rows appended
+duplicate_refund_transactions,refund_transactions,20,Exact duplicate refund_id rows appended
+missing_non_key_fields,multiple,110,"NaN in city_tier(30), avg_rating(15), sales_channel(40), refund_method(25)"
+inconsistent_category_labels,"products,orders,customers",114,"Case/whitespace/spelling variants in category(24), payment_method(55), city_tier(35)"
+invalid_categorical_values,"orders,customers",49,"Unknown_Channel(22), Cryptocurrency(15), Mars region(12)"
+incorrect_date_formats,"orders,order_items_returns,refund_transactions",155,"Mixed DD/MM/YYYY, MM-DD-YYYY, DD-Mon-YYYY formats"
+negative_durations_inverted_dates,"orders,order_items_returns,refund_transactions",56,"actual_delivery<order(18), return_request<delivery(22), refund_completed<initiated(16)"
+impossible_numeric_values,"products,order_items_returns,refund_transactions",63,"Negative prices/amounts, rating=9.5, qty=-2/999, approved>12x requested"
+orphan_foreign_keys,"order_items_returns,refund_transactions",27,"PROD-9999(15) in items, ITEM-999999(12) in refunds"
+inconsistent_flag_encodings,"products,return_reasons,order_items_returns",94,Mixed Y/N/Yes/No/True/False encodings
+legitimately_empty_values_preserved,"orders,order_items_returns,refund_transactions",1384,Cancelled/In-Transit orders and Pending refunds legitimately lack completion fields (must NOT be dropped or zero-filled)
